@@ -1,0 +1,517 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+     ______        __    _   ____       ___
+    /_  __/  ___  / /__ (_) / __ \___  / (_)__  ___
+     / / _ `/ _ \/  '_// / / /_/ / _ \/ / / _ \/ -_)
+    /_/\_,_/_//_/_/\_\/_/  \____/_//_/_/_/_//_/\__/
+      First multiplayer 3D-action on Flash
+
+    Пока ты смотришь исходники - враг качается!
+
+-->
+<html xmlns="//www.w3.org/1999/xhtml" dir="ltr" lang="ru-RU"  xmlns:fb="//www.facebook.com/2008/fbml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta type="description" content="Танки Онлайн — первый многопользовательский 3D-боевик на Flash. Прими участие в бешеных танковых боях &#8211; круши вражеские танки, помогай своей команде, развивай свой танк, строй военную карьеру! Множество видов вооружения, несколько режимов игры и только реальные игроки." />
+    <title>В разработке  —   Танки Онлайн &#8211; бесплатная онлайн игра</title>
+    <link rel="pingback" href="../xmlrpc.php" />
+    <link href="../wp-content/themes/tanki_new/css/all.css?v17" rel="stylesheet" type="text/css" media="all"/>
+    <!--[if lt IE 8]>
+      <style type="text/css" media="screen">@import "../wp-content/themes/tanki_new/css/ie.css";</style>
+      <script type="text/javascript" src="../wp-content/themes/tanki_new/js/png-fix.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+
+      if ((self.parent && !(self.parent===self)) && (self.parent.frames.length != 0)){
+        self.parent.location = document.location;
+      }
+
+      var lang="ru";
+      var barNormal="../wp-content/themes/tanki_new/images/item1.gif";
+      var barOver="../wp-content/themes/tanki_new/images/item1-over.gif";
+      var barOff="../wp-content/themes/tanki_new/images/item1-off.gif";
+      var stat = {"total":8203047,"nodes":{"c24.tankionline.com":{"load":"50","online":170,"inbattles":55},"c13.tankionline.com":{"load":"50","online":298,"inbattles":113},"c20.tankionline.com":{"load":"50","online":140,"inbattles":41},"c10.tankionline.com":{"load":"50","online":361,"inbattles":151},"c21.tankionline.com":{"load":"50","online":132,"inbattles":36},"c15.tankionline.com":{"load":"50","online":257,"inbattles":77},"c16.tankionline.com":{"load":"50","online":181,"inbattles":55},"c12.tankionline.com":{"load":"50","online":249,"inbattles":71},"c25.tankionline.com":{"load":"50","online":136,"inbattles":39},"c9.tankionline.com":{"load":"50","online":405,"inbattles":159},"c19.tankionline.com":{"load":"50","online":194,"inbattles":59},"c2.tankionline.com":{"load":"50","online":1827,"inbattles":1151},"c4.tankionline.com":{"load":"50","online":1310,"inbattles":784},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c11.tankionline.com":{"load":"50","online":380,"inbattles":147},"c18.tankionline.com":{"load":"50","online":157,"inbattles":54},"c23.tankionline.com":{"load":"50","online":155,"inbattles":46},"c8.tankionline.com":{"load":"50","online":414,"inbattles":169},"c1.tankionline.com":{"load":"50","online":1555,"inbattles":905},"c26.tankionline.com":{"load":"50","online":153,"inbattles":39},"c7.tankionline.com":{"load":"50","online":511,"inbattles":236},"c14.tankionline.com":{"load":"50","online":273,"inbattles":70},"c17.tankionline.com":{"load":"50","online":143,"inbattles":35},"c6.tankionline.com":{"load":"50","online":629,"inbattles":289},"c3.tankionline.com":{"load":"50","online":1672,"inbattles":1128},"c22.tankionline.com":{"load":"50","online":154,"inbattles":54}}};
+    </script>
+    <script type="text/javascript" src="../../js/jquery.min.js"></script>
+    <script type="text/javascript" src="../../site.js?v16"></script>
+    <script type="text/javascript" src="../wp-content/themes/tanki_new/js/common.js?v3"></script>
+    <script type="text/javascript" src="../wp-content/themes/tanki_new/js/styled.js?v3"></script>
+        <link rel="alternate" type="application/rss+xml" title="Танки Онлайн - бесплатная онлайн игра &raquo; Лента" href="../feed/" />
+<link rel="alternate" type="application/rss+xml" title="Танки Онлайн - бесплатная онлайн игра &raquo; Лента комментариев" href="../comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Танки Онлайн - бесплатная онлайн игра &raquo; Лента комментариев к &laquo;В разработке&raquo;" href="../plans/feed/" />
+<link rel='stylesheet' id='NextGEN-css'  href='../wp-content/plugins/nextgen-gallery/css/Tanki_Online.css?ver=1.0.0' type='text/css' media='screen' />
+<link rel='stylesheet' id='wp-polls-css'  href='../wp-content/plugins/wp-polls/polls-css.css?ver=2.50' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='../wp-content/plugins/contact-form-7/styles.css?ver=3.0' type='text/css' media='all' />
+<script type='text/javascript' src='../wp-includes/js/l10n.js?ver=20101110'></script>
+<script type='text/javascript' src='../wp-includes/js/jquery/jquery.js?ver=1.6.1'></script>
+<script type='text/javascript' src='../wp-content/plugins/nextgen-gallery/js/jquery.cycle.all.min.js?ver=2.9995'></script>
+<script type='text/javascript' src='../wp-content/plugins/nextgen-gallery/js/ngg.slideshow.min.js?ver=1.05'></script>
+<script type='text/javascript' src='../wp-includes/js/comment-reply.js?ver=20090102'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='Танки Онлайн &#8211; бесплатная онлайн игра' href='../' />
+<link rel='prev' title='Как приглашать друзей и зачем это нужно' href='../invite/' />
+<link rel='next' title='Творчество наших танкистов' href='../creation/' />
+<meta name="generator" content="WordPress 3.2.1" />
+<link rel='canonical' href='../plans/' />
+<!-- <meta name="NextGEN" version="1.9.0" /> -->
+<style type="text/css">
+.wp-polls .pollbar {
+	margin: 1px;
+	font-size: -2px;
+	line-height: 0px;
+	height: 0px;
+	background-image: url('../wp-content/plugins/wp-polls/images/tanki/pollbg.gif');
+}
+</style>
+    
+      <script type="text/javascript" src="../wp-content/themes/tanki_new/js/jquery.colorbox-inner.js"></script>
+      <link media="all" type="text/css" href="../wp-content/themes/tanki_new/css/colorbox-inner.css" rel="stylesheet" />
+      <script type="text/javascript">jQuery(document).ready(function(){
+        jQuery("a[rel='innergal']").colorbox({
+          opacity: 0.75,
+          scalePhotos: false,
+          initialWidth: "400px",
+          initialHeight: "300px",
+          current: false,
+          slideshow: false,
+          slideshowAuto: false,
+          overlayClose: false,
+          loop: false,
+          transition: 'elastic'
+        });
+      });
+      </script>
+        </head>
+  <body class="inner">
+    <div id="main"  class="winter">
+      <div id="header">
+        <div class="header">
+          <ul class="icons">
+            <li><img src="../wp-content/themes/tanki_new/images/ico02.gif" alt="ico" /></li>
+            <li><a href="../../en/"><img src="../wp-content/themes/tanki_new/images/ico01.gif" alt="ico" /></a></li>
+            <li><a href="../../de/"><img src="../wp-content/themes/tanki_new/images/ico05.gif" alt="ico" /></a></li>
+          </ul>
+          <ul id="menu">
+            <li><a href="../howtostart/" title="Помощь" class="btn-help">Помощь</a></li>
+            <li><a href="../community/" title="Сообщество" class="btn-community">Сообщество</a></li>
+            <li><a href="../forum/" title="Форум" class="btn-forum">Форум</a></li>
+            <li><a href="../game/" title="Об игре" class="btn-game">Об игре</a></li>
+            <li class="active"><a href="../plans/" title="В разработке" class="btn-plans">В разработке</a></li>
+          </ul>
+          <h1 class="logo"><a href="../">Танки Online</a></h1>
+          <div class="info">
+            <div class="server">
+              <div class="btn-not">Серверы недоступны</div>
+              <a href="/battle-ru1.html" id="startButton" class="btn">Начать игру</a>
+              <div class="item">
+                <strong class="title">Сервер</strong>
+                <div class="part">
+                  <div id="currentServer" onclick="showServerList(this);">
+                    <span>1</span>
+                    <ul>
+                      <li><img src="../wp-content/themes/tanki_new/images/item1-over.gif" alt="" /></li>
+                      <li><img src="../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                    </ul>
+                    <a href="#" class="play players"></a>
+                  </div>
+                  <table id="serversList">
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="all">
+              <ul>
+                <li>
+                  <strong class="text-all"><!--Всего игроков--></strong>
+                  <p id="statTotal"></p>
+                </li>
+                <li>
+                  <strong class="text-online"><!--В онлайне--></strong>
+                  <p id="statOnline"></p>
+                </li>
+                <li>
+                  <strong class="text-battle"><!--В битвах--></strong>
+                  <p id="statInBattles"></p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <script type="text/javascript"> initServers(); </script>
+        <div class="holder">
+          <strong class="slogan"><!--Многопользовательский браузерный боевик--></strong>
+          <div class="box">
+            <div class="t">&nbsp;</div>
+            <div class="c">
+              <div class="text">
+                <p>Танки Онлайн &#151; первый многопользовательский 3D-боевик на Flash.
+                  Прими участие в бешеных танковых боях — круши вражеские танки,
+                  помогай своей команде, развивай свой танк, строй военную карьеру!
+                  Множество видов вооружения, несколько режимов игры и только реальные игроки.
+                  <a href="../game/">Подробнее</a>                </p>
+              </div>
+            </div>
+            <div class="b">&nbsp;</div>
+          </div>
+        </div>
+      </div>
+			<div id="content" class="textbox">
+				<div class="content">
+								<h2>В разработке</h2>
+					<h2>Танки Онлайн 1.0</h2>
+<ul>
+<li>Повышение FPS, за счет перехода на FP11.</li>
+<li>Индикация взятия золотого ящика.</li>
+<li>Доработка античита.</li>
+<li>Блокировка внешних ссылок.</li>
+<li>Повышение точности резистов.</li>
+</ul>
+<h2>Танки Онлайн 2.0</h2>
+<h4>Демонстрация геймплея «Танков Онлайн 2.0»</h4>
+<p><object width="640" height="385" classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="//download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=6,0,40,0"><param name="allowFullScreen" value="true" /><param name="allowScriptAccess" value="always" /><param name="src" value="//www.youtube.com/v/CSp2ZIlkjhs&amp;color1=0xd6d6d6&amp;color2=0xf0f0f0&amp;hl=en_US&amp;feature=player_embedded&amp;fs=1" /><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><embed width="640" height="385" type="application/x-shockwave-flash" src="//www.youtube.com/v/CSp2ZIlkjhs&amp;color1=0xd6d6d6&amp;color2=0xf0f0f0&amp;hl=en_US&amp;feature=player_embedded&amp;fs=1" allowFullScreen="true" allowScriptAccess="always" allowfullscreen="true" allowscriptaccess="always" /></object></p>
+<ul>
+<li>Интерактивная демонстрация на примере карты <a href="//alternativaplatform.com/ru/demos/arena/" target="_blank">«Арена»</a>.</li>
+<li>Интерактивная демонстрация на примере карты <a href="//alternativaplatform.com/ru/demos/crash/" target="_blank">«Крушение»</a>.</li>
+</ul>
+<p>Для работы демонстраций требуется Flash Player 11.<br />
+Вы можете загрузить FP11 с сайта <a href="//get.adobe.com/ru/flashplayer/" target="_blank">adobe.com</a>.</p>
+<h4>Переход с «Танков Онлайн» на «Танки Онлайн 2.0»</h4>
+<ul>
+<li>После выхода «Танков Онлайн 2.0» первая версия еще будет работать некоторое время, однако новые пользователи зарегистрироваться в ней не смогут.</li>
+<li>Всем игрокам будет <a href="//feedback.tankionline.com/feedback/3641-search/" rel="nofollow">предложен добровольный переход в «Танки Онлайн 2.0»</a>с переносом припасов обналичиванием остального имущества. Таким образом, можно будет повторно купить нужные вещи, а средства, полученные взамен ненужных, потратить с пользой:
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/5569-search/" rel="nofollow">Корпуса, пушки и краски будут проданы по ценам 1.0</a>;</li>
+<li><a href="//feedback.tankionline.com/feedback/7254-/" rel="nofollow">Оставшееся время действия абонементов будет компенсировано в виде кристаллов</a> по остаточной цене 1.0 (цена*количество оставшихся дней/31);</li>
+<li>Припасы будут просто перенесены.</li>
+</ul>
+</li>
+<li>Кристаллы, очки, звания, показатели уничтоженных/подбитых и <a href="//feedback.tankionline.com/feedback/4449-search/" rel="nofollow">реферальные связи (если, конечно, ваши рефералы перешли в 2.0)</a> также будут перенесены.</li>
+<li>Купленные кристаллы будут перенесены в «Танки Онлайн 2.0» как рубины.
+<ul>
+<li>Игроки которые не покупали кристаллы, также получат некоторое количество рубинов вместо кристаллов.</li>
+</ul>
+</li>
+<li>После перехода будет бесплатно предоставлена возможность <a href="//feedback.tankionline.com/feedback/583-search/" rel="nofollow">сменить ник</a>.</li>
+<li>Ники из первой базы будут зарезервированы до закрытия, т.е. перехватить ваш ник не смогут.</li>
+<li>В «Танках Онлайн 2.0» вводится награждение игрока по достижении каждого нового ранга, поэтому при переходе игроку сразу будет начислена сумма за все полученные ранее ранги.</li>
+<li>Если по каким либо причинам игрок не перешёл вовремя, можно будет это сделать позже в частном порядке (все данные 1.0 будут сохранены).</li>
+</ul>
+<p><strong>Игровая механика</strong></p>
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/934-/" rel="nofollow">Подарки за повышение ранга</a>.</li>
+<li><a href="//feedback.tankionline.com/topic/11230-/" rel="nofollow">Награды</a> и <a href="//feedback.tankionline.com/feedback/3511-/" rel="nofollow">улучшения</a> за достижения (например, уничтожить 500 танков из Рельсы и т.п.).</li>
+<li>Цены будут учитывать дополнительный доход в виде <a href="//feedback.tankionline.com/feedback/934-search/" rel="nofollow">награды за ранги и достижения</a>, и, в целом, станут доступнее.</li>
+<li>Доступность пушек и апгрейдов по рангам будет изменена &#8211; появляться пушки будут раньше, но модификации будут «растянуты» по рангам.</li>
+<li>Характеристики пушек будут выровнены (разница с ростом ранга будет, но значительно меньше), разные пушки одинаковых модификаций будут соизмеримы по урону.</li>
+<li><a href="//feedback.tankionline.com/feedback/527-bonusyi-za-ubijstvo-tankov-na-pripasah/" rel="nofollow">Начисление дополнительных очков за уничтожение танков с применёнными эффектами</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/596-ogranichenie-odnovremennogo-ispolzovaniya-pripasov/" rel="nofollow">Зависимые кулдауны</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/695-pozdravleniya-s-dnyom-rozhdeniya-i-podarki/" rel="nofollow">Подарки на день рождения</a>.</li>
+<li>Сделать подарок другу.</li>
+</ul>
+<h4>Графика и звук</h4>
+<ul>
+<li>Система освещения.</li>
+<li>Ночные карты.</li>
+<li>Затенение танка в зависимости от его освещённости.</li>
+<li>Выше производительность движка, игра будет идти быстрее.</li>
+<li>«Неквадратная» геометрия, уровни моделируются произвольно (будут сделаны ремейки популярных карт).</li>
+<li>Больше объектов на карте.</li>
+<li>Изменение детализации по расстоянию.</li>
+<li><a href="//feedback.tankionline.com/feedback/626-gusenitsyi/" rel="nofollow">Анимация гусениц у танков</a>.</li>
+<li>Новая озвучка: <a href="//feedback.tankionline.com/feedback/1659-raznyie-zvuki-dlya-raznyih-tipov-korpusov/" rel="nofollow">разные звуки двигателей</a>, грейдов пушек.</li>
+</ul>
+<h4>Интерфейс</h4>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">
+<ul>
+<li>3D-эффекты интерфейса.</li>
+<li>Новый дизайн интерфейса.</li>
+<li>Гибкое масштабирование интерфейса под разные разрешения, вплоть до мобильных устройств.</li>
+<li>Каждый раздел меню (включая информацию о товаре или профиль) имеет прямой адрес (URL).</li>
+<li>Удобная загрузка:
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/1236-udobnaya-i-ponyatnaya-zagruzka/" rel="nofollow">пакетная загрузка с указанием размера и процентов</a>;</li>
+<li>большие загрузки при входе в меню и в битву, всё остальное подгружается по ходу;</li>
+<li><a href="//feedback.tankionline.com/topic/10303-/" rel="nofollow">собственная система кэширования</a>.</li>
+</ul>
+</li>
+<li>Снятие скриншота с добавлением надписи и последующей публикацией на форуме/фотосервисах/стене/фотоальбоме.</li>
+</ul>
+</td>
+<td style="padding-left: 20px;" valign="top"><a href="../wp-content/uploads/2010/06/interface2.jpeg"><img class="alignnone size-large wp-image-3441" title="interface" src="../wp-content/uploads/2010/06/interface2-1024x541.jpg" alt="" width="450" height="237" /></a></td>
+</tr>
+</tbody>
+</table>
+<h4>Социальные сети</h4>
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/535-integrirovat-igru-s-sotsialnyimi-setyami/" rel="nofollow">Интеграция в социальные сети</a></li>
+<li>Вход и регистрация через соцсеть;</li>
+<li>Приглашение друзей и формирование контакт-листа;</li>
+<li>Переход в профили игроков.</li>
+<li>Возможность играть под одним именем из разных социальных сетей.</li>
+<li>Публикация достижений в социальные сети.</li>
+</ul>
+<h4>Обучение</h4>
+<ul>
+<li>Базовое обучение (туториал) новичка.</li>
+<li><a href="//feedback.tankionline.com/feedback/3446-zastavka-vo-vremya-zagruzki/" rel="nofollow">Советы во время загрузки</a>.</li>
+<li>Первый бой без регистрации.</li>
+<li>Вспомогательные окна с пояснениями и уведомлениями.</li>
+<li>Всплывающие подсказки (хинты) на все активные элементы.</li>
+</ul>
+<h4>Чат</h4>
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/1650-obschij-chat/" rel="nofollow">Общий чат для всех серверов</a>.</li>
+<li>Свёрнутый режим (отображаются только уведомления о личных сообщениях).</li>
+<li>В боевом чате показываются все сообщения из каналов битвы, команды и личные сообщения из других каналов.</li>
+<li><a href="//feedback.tankionline.com/feedback/474-privat-i-gruppovyie-razgovoryi/" rel="nofollow">Раздельные каналы чата</a>: глобальный, языковой, приватный, <a href="//feedback.tankionline.com/feedback/988-razlichie-chata-obschego-i-komandnogo/" rel="nofollow">боевой, командный</a>, клановый.</li>
+<li><a href="//feedback.tankionline.com/feedback/686-privatnaya-pochta/" rel="nofollow">Приватная почта</a>. Сообщения, отправленные в приват при отсутствии игрока, будут доставлены по его возвращению.</li>
+<li>Отправка одного сообщения нескольким адресатам.</li>
+<li>Фильтрация сообщений</li>
+<li>Замена внутренних ссылок названиями разделов сайта (по аналогии с битвами в 1.0).</li>
+<li>Контекстное меню по клику на сообщение</li>
+<li>Контекстное меню по клику на ник:
+<ul>
+<li>посмотреть профиль;</li>
+<li>отметить как адресата в чате;</li>
+<li>написать в приват (отметить и переключиться);</li>
+<li>добавить в друзья/враги;</li>
+<li>игнорировать (с зачисткой сообщений);</li>
+<li>перейти в битву &#8211; если играет.</li>
+</ul>
+</li>
+<li><a href="//feedback.tankionline.com/feedback/1200-opoveschenie-igrokov-o-bane-drugogo/" rel="nofollow">Ники забаненых игроков &#8211; перечёркнуты</a>.</li>
+<li>История собственных сообщений в чате.</li>
+<li><a href="//feedback.tankionline.com/feedback/2020-dont-let-russian-people-talk-in-the-english-server/" rel="nofollow">Перевод сообщений в чате</a> (через Google Translate, автоопределение языка -&gt; на язык пользователя).</li>
+<li><a href="//feedback.tankionline.com/topic/11140-sistema-byistryih-komand/" rel="nofollow">Быстрые (шаблонные) сообщения в чате</a> и их настройка.</li>
+</ul>
+<h4>Профиль</h4>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">
+<ul>
+<li>Публично доступная <a href="//feedback.tankionline.com/feedback/450-informatsiya-statistika-profil-igroka/" rel="nofollow">страница с информацией о пользователе</a>.</li>
+<li>Информация об игроке: имя, <a href="//feedback.tankionline.com/feedback/452-vozmozhnost-ukazat-pol/" rel="nofollow">пол</a>, <a href="//feedback.tankionline.com/feedback/894-vozmozhnost-ukazat-vozrast/" rel="nofollow">дата рождения</a>, <a href="//feedback.tankionline.com/feedback/1360-indikatsiya-geografii-igrokov/" rel="nofollow">страна, город</a>, фотография, <a href="//feedback.tankionline.com/feedback/821-vozmozhnost-ukazat-telefon-i-kontaktyi/" rel="nofollow">контакты (ICQ, Skype, e-mail)</a>, ссылки на профили в соцсетях.</li>
+<li>Сбор статистических показателей игры
+<ul>
+<li>общие показатели: очки, уничтожено, подбит,</li>
+<li>пушки: любимая пушка, количество выстрелов/времени действия каждой пушки, процент эффективных попаданий, суммарный урон/самоурон, вылечено/вылечен HP;</li>
+<li>корпусы: любимый корпус, проехал метров;</li>
+<li>покрытие: любимое покрытие;</li>
+<li>сколько раз занимал первое место;</li>
+<li>принимал участие (до завершения) в битвах по типам, по картам;</li>
+<li>унесённых с вражеской базы флагов, донесённых до своей базы вражеских флагов, возвращённых флагов, уничтожено флагоносцев;</li>
+<li>количество рефералов.</li>
+<li>и другие.</li>
+</ul>
+</li>
+<li>Просмотр статистики и достижений игроков.</li>
+<li><a href="//feedback.tankionline.com/feedback/583-vozmozhnost-menyat-nik-igrovoe-imya/" rel="nofollow">Платная смена ника</a>.</li>
+<li>Личный счёт:
+<ul>
+<li>пополнение своего счёта;</li>
+</ul>
+</li>
+<li><a href="//feedback.tankionline.com/feedback/571-kontakt-list-poisk-igrokov-druzya-i-vragi/" rel="nofollow">Контакт-лист</a>:
+<ul>
+<li>группы контактов: друзья, враги, игнорируемые, клан, администрация;</li>
+<li>добавление контактов из социальных сетей;</li>
+<li><a href="//feedback.tankionline.com/feedback/749-druzya-spetsialnyim-tsvetom/" rel="nofollow">цвет ников в соответствии с группой</a>;</li>
+<li><a href="//feedback.tankionline.com/feedback/638-spisok-prisutstvuschih-onlajn-igrokov/" rel="nofollow">игроки вне игры &#8211; тёмным цветом</a>.</li>
+</ul>
+</li>
+<li>«Жетоны» (аналог абонементов) с дополнительными преимуществами (бои с ограничением вооружений, повышенный опыт, повышенная ежедневная раздача и т.п.) на день/месяц.</li>
+<li>Журнал операций (пополнение счёта, зарабатывание в игре, покупки в гараже).</li>
+</ul>
+</td>
+<td style="padding-left: 20px;" valign="top"><a href="../wp-content/uploads/2011/05/profil.jpeg" target="_blank"><img class="alignnone size-full wp-image-931" title="Профиль" src="../wp-content/uploads/2011/05/profil.jpeg" alt="" width="400" height="330" /></a></td>
+</tr>
+</tbody>
+</table>
+<h4>Гараж</h4>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">
+<ul>
+<li><a href="//feedback.tankionline.com/feedback/449-garazh-sdelat-udobnee/" rel="nofollow">Подгруппы товаров</a>: пушки, корпуса, краски, модули, припасы.</li>
+<li><a href="//feedback.tankionline.com/feedback/470-primerka-v-garazhe/" rel="nofollow">Примерка вещей</a> и демонстрационные видеоролики.</li>
+<li><a href="//feedback.tankionline.com/feedback/466-sravnitelnyie-harakteristiki-vooruzhenij/" rel="nofollow">Сравнение пушек и корпусов</a>.</li>
+<li><a href="//feedback.tankionline.com/topic/1665-prodazha-imuschestva-oruzhiya-korpusov-pokryitij/" rel="nofollow">Продажа имущества</a> (оружия, корпусов, покрытий, устройств) с частичной (25%) компенсацией его стоимости.</li>
+<li><a href="//feedback.tankionline.com/feedback/548-sistema-skidok/" rel="nofollow">Система скидок</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/728-smena-zamena-tanka-pushki-i-korpusa-vo-vremya-boya/" rel="nofollow">Смена пушки и корпуса, покупка в гараже во время боя</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/3670-ogranichennoe-kollichestvo-ustrojstv/" rel="nofollow">Ограниченное количество слотов модулей и припасов</a> для конкретного звания.</li>
+<li>Демонстрационные видеоролики вещей в гараже.</li>
+<li><a href="//feedback.tankionline.com/feedback/625-simvol-nomer-na-tanke/" rel="nofollow">Эмблемы/надписи на танках на специальных местах (крыша, зад, бок)</a>.</li>
+<li><a href="//feedback.tankionline.com/topic/11071-ustrojstvo-ratsiya-golosovoj-chat-obschenie/" rel="nofollow">Голосовой чат</a> и другие устройства</li>
+<li><a href="//feedback.tankionline.com/feedback/2374-ustrojstvo-zatochka-nebolshoe-uvelichenie-harakteristik-veschi/" rel="nofollow">Рисковое улучшение оборудования</a> (увеличение характеристик, чем больше, тем выше шанс лишиться уже достигнутых улучшений).</li>
+<li>Визуальное улучшение своего гаража.</li>
+<li>Аукцион эксклюзивных товаров.</li>
+</ul>
+</td>
+<td style="padding-left: 20px;" valign="top"><a href="../wp-content/uploads/2010/06/garage.jpg"><img class="alignnone size-large wp-image-3442" title="garage" src="../wp-content/uploads/2010/06/garage-1024x785.jpg" alt="" width="450" height="344" /></a></td>
+</tr>
+</tbody>
+</table>
+<h4>Битвы</h4>
+<table border="0" cellspacing="0" cellpadding="0">
+<tbody>
+<tr>
+<td valign="top">
+<ul>
+<li><a href="//feedback.tankionline.com/topic/11189-sortirovka-filtratsiya-poisk-bitv/" rel="nofollow">Общий список битв для всех серверов</a>.</li>
+<li><a href="//feedback.tankionline.com/topic/11189-sortirovka-filtratsiya-poisk-bitv/" rel="nofollow">Поиск битв</a> по типу, по ключевому слову в названии.</li>
+<li>В результатах поиска в первую очередь выдаются наиболее близкие по ранг-лимитам бои, а также те, где играет больше всего знакомых.</li>
+<li><a href="//feedback.tankionline.com/feedback/857-pokazyivat-fond-v-informatsii-bitvyi/" rel="nofollow">Отображение фонда в информации о битве</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/641-kolichestvo-prinesyonnyih-flagov-v-statistike-bitvyi/" rel="nofollow">Отображение количества принесенных флагов в статистике битвы</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/1884-smena-komandyi-posle-boya/" rel="nofollow">Смена команды после и во время битвы</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/1713-indikatsiya-samounichtozheniya/" rel="nofollow">Индикация самоуничтожения видна союзникам</a>.</li>
+<li><a href="//feedback.tankionline.com/list/225-obschij/?category=746">Новые режимы игры</a>.</li>
+<li><a href="//forum.tankionline.com/posts/list/26445.page">Новые карты</a> и старые с улучшенной графикой.</li>
+<li>Демонстрационные видеоролики карт.</li>
+<li><a href="//feedback.tankionline.com/feedback/754-statistika-provedennyih-boyov/" rel="nofollow">История боёв</a> (ссылки на битвы, в которых участвовал игрок &#8211; у каждого раунда свой URL).</li>
+<li><a href="//feedback.tankionline.com/feedback/2220-rezhim-ozhidaniya-svobodnogo-mesta-v-bitve/" rel="nofollow">Режим ожидания свободного места в битве</a>.</li>
+<li>Расширенный поиск битв</li>
+<li><a href="//feedback.tankionline.com/feedback/553-ozhidanie-protivnika/" rel="nofollow">Ожидание противника</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/462-filtr-vooruzheniya-pri-sozdanii-bitv/" rel="nofollow">Режим ограничения вооружений</a> (пушки, корпуса, припасы), как расширение битв без припасов.</li>
+<li><a href="//feedback.tankionline.com/feedback/536-optsiya-nablyudat-za-boem-prosmotr-boya-zriteli/" rel="nofollow">Режим наблюдателя</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/485-vvesti-vozmozhnost-udaleniya-igroka-iz-bitvyi/" rel="nofollow">Голосование на кик из битвы</a>.</li>
+<li>Сохранение записи битвы.</li>
+</ul>
+</td>
+<td style="padding-left: 20px;" valign="top"><a href="../wp-content/uploads/2010/06/battels.jpg"><img class="alignnone size-large wp-image-3443" title="battels" src="../wp-content/uploads/2010/06/battels-1024x785.jpg" alt="" width="450" height="344" /></a></td>
+</tr>
+</tbody>
+</table>
+<h4>Сообщество</h4>
+<ul>
+<li>Поиск игрока по нику, имени, полу, возрасту, городу.</li>
+<li>Текущие места и <a href="//feedback.tankionline.com/feedback/1525-luchshij-igrok/" rel="nofollow">победы в рейтингах</a>.</li>
+<li><a href="//feedback.tankionline.com/feedback/968-klanyi/" rel="nofollow">Кланы</a>:
+<ul>
+<li>отдельная страница клана;</li>
+<li>информация о клане и условия приёма;</li>
+<li>список членов клана;</li>
+<li>назначение должностей;</li>
+<li>подача заявки на вступление;</li>
+<li>членство в клане указано в профиле;</li>
+<li><a href="//feedback.tankionline.com/feedback/1146-logotip-klana-ryadom-s-imenem/" rel="nofollow">значок клана рядом с ником</a>;</li>
+<li>отдельный форум;</li>
+<li><a href="//feedback.tankionline.com/feedback/1255-seach/" rel="nofollow">общий фонд клана</a>.</li>
+</ul>
+</li>
+<li>Рейтинги по различным показателям за периоды:
+<ul>
+<li>за всё время;</li>
+<li>за текущие сутки/неделю/месяц/год;</li>
+<li>хранение истории предыдущих дней/недель/месяцев/лет.</li>
+</ul>
+</li>
+<li>Встроенный в игру форум (единые профили, ники, права доступа, модерация).
+<ul>
+<li>Голосования на форуме.</li>
+</ul>
+</li>
+<li>База знаний по игре (обучающие статьи, энциклопедия).</li>
+<li><a href="//feedback.tankionline.com/feedback/475-narodnaya-moderatsiya-chata/" rel="nofollow">Народная модерация</a>.
+<ul>
+<li>Функция одобрить/осудить игрока (развитие системы репутации).</li>
+<li><a href="//feedback.tankionline.com/feedback/2004-reputatsiya-karma-igroka/" rel="nofollow">Репутация (карма)</a>.</li>
+<li>Сообщение о проблемной битве (нарушение правил в названии, кач, боты) в систему модерации.</li>
+</ul>
+</li>
+</ul>
+<div style="margin-top: 40px; text-align: center;"><a href="//feedback.tankionline.com"><img class="alignnone size-full wp-image-3201" title="Поделись идеей!" src="../wp-content/uploads/2011/10/feedback.png" alt="" width="596" height="88" /></a></div>
+				
+	
+<!-- You can start editing here. -->
+
+
+			<!-- If comments are closed. -->
+
+	
+
+				</div>
+
+			</div>
+
+			<div id="footer">
+				<div class="footer">
+					<div class="holder">
+						<div class="copy">
+							<p>&copy; ООО &laquo;Танки Онлайн&raquo; 2010-2012. Все права защищены.<br>По всем вопросам следует писать на <a href="mailto:help@tankionline.com">help@tankionline.com</a></p>
+							<ul>
+								<li><a href="../pr/">Реклама в проекте</a></li>
+								<li><a href="../partnership/">Партнерство</a></li>
+								<li><a href="../presskit.zip">Пресс-пакет</a></li>
+							</ul>
+						</div>
+						<div class="item">
+							<a href="//alternativaplatform.com" class="logotype">alternativaplatforma</a>
+							<p><a href="//alternativaplatform.com">AlternativaPlatform</a> &#151; компания, создающая и поддерживающая инновационные решения для разработчиков многопользовательских браузерных проектов.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script type='text/javascript'>
+/* <![CDATA[ */
+var wpBannerizeMainL10n = {
+	ajaxURL: "../wp-content/plugins/wp-bannerize/ajax_clickcounter.php"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/wp-bannerize/js/wp_bannerize_frontend.js?ver=1.4'></script>
+<script type='text/javascript' src='../wp-content/plugins/contact-form-7/jquery.form.js?ver=2.52'></script>
+<script type='text/javascript' src='../wp-content/plugins/contact-form-7/scripts.js?ver=3.0'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var pollsL10n = {
+	ajax_url: "../wp-content/plugins/wp-polls/wp-polls.php",
+	text_wait: "Ваш последний запрос все еще обрабатывается. Пожалуйста, подождите&hellip;",
+	text_valid: "Пожалуйста, выберите допустимый вариант ответа.",
+	text_multiple: "Максимальное разрешённое количество выбираемых вариантов:",
+	show_loading: "1",
+	show_fading: "1"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../wp-content/plugins/wp-polls/polls-js.js?ver=2.65'></script>
+<script type="text/javascript">
+//<![CDATA[
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "//www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+//]]>
+</script><script type="text/javascript">
+//<![CDATA[
+try {
+var pageTracker = _gat._getTracker("UA-2354052-9");
+pageTracker._trackPageview();
+} catch(err) {}
+//]]>
+</script>
+
+<!-- Yandex.Metrika counter -->
+<div style="display:none;"><script type="text/javascript">
+(function(w, c) {
+    (w[c] = w[c] || []).push(function() {
+        try {
+            w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:true});
+        }
+        catch(e) { }
+    });
+})(window, "yandex_metrika_callbacks");
+</script></div>
+<script src="//mc.yandex.ru/metrika/watch_visor.js" type="text/javascript" defer="defer"></script>
+<noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+	</body>
+</html>

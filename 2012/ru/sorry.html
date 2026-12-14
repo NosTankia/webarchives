@@ -1,0 +1,84 @@
+<html>
+  <head>
+<html xmlns="//www.w3.org/1999/xhtml" dir="ltr" lang="ru-RU"  xmlns:fb="//www.facebook.com/2008/fbml">  
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta type="description" content="Танки Онлайн — первый многопользовательский 3D-боевик на Flash. Прими участие в бешеных танковых боях &#8211; круши вражеские танки, помогай своей команде, развивай свой танк, строй военную карьеру! Множество видов вооружения, несколько режимов игры и только реальные игроки." />
+    <title> Танки Онлайн &#8211; бесплатная онлайн игра</title>
+    <!--[if IE]>
+    <script type="text/javascript" src="wp-content/themes/tanki_new/js/png-fix.js"></script>
+    <![endif]-->
+    <link href="wp-content/themes/tanki_new/css/all.css?v3" rel="stylesheet" type="text/css" media="all"/>
+    <script type="text/javascript">
+    <script type="text/javascript">
+
+      if ((self.parent && !(self.parent===self)) && (self.parent.frames.length != 0)){
+        self.parent.location = document.location;
+      }
+
+      var lang="ru";
+      var barNormal="wp-content/themes/tanki_new/images/item1.gif";
+      var barOver="wp-content/themes/tanki_new/images/item1-over.gif";
+      var barOff="wp-content/themes/tanki_new/images/item1-off.gif";
+      var stat = {"total":10964185,"nodes":{"c13.tankionline.com":{"load":"50","online":2040,"inbattles":1407},"c24.tankionline.com":{"load":"50","online":1277,"inbattles":885},"c20.tankionline.com":{"load":"50","online":1693,"inbattles":1195},"c10.tankionline.com":{"load":"50","online":2162,"inbattles":1284},"c21.tankionline.com":{"load":"50","online":1708,"inbattles":1219},"c15.tankionline.com":{"load":"50","online":1902,"inbattles":1266},"c16.tankionline.com":{"load":"50","online":1730,"inbattles":1155},"c12.tankionline.com":{"load":"50","online":1805,"inbattles":1191},"c25.tankionline.com":{"load":"50","online":1429,"inbattles":1008},"c9.tankionline.com":{"load":"50","online":2026,"inbattles":1226},"c19.tankionline.com":{"load":"50","online":1631,"inbattles":1103},"c2.tankionline.com":{"load":"50","online":2831,"inbattles":1745},"c4.tankionline.com":{"load":"50","online":2495,"inbattles":1603},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c5.tankionline.com":{"load":"50","online":1782,"inbattles":1106},"c11.tankionline.com":{"load":"50","online":2127,"inbattles":1445},"c23.tankionline.com":{"load":"50","online":1313,"inbattles":898},"c18.tankionline.com":{"load":"50","online":2077,"inbattles":1479},"c8.tankionline.com":{"load":"50","online":1896,"inbattles":1208},"c1.tankionline.com":{"load":"50","online":2186,"inbattles":1295},"c26.tankionline.com":{"load":"50","online":1388,"inbattles":971},"c7.tankionline.com":{"load":"50","online":2176,"inbattles":1362},"c17.tankionline.com":{"load":"50","online":1868,"inbattles":1359},"c14.tankionline.com":{"load":"50","online":1858,"inbattles":1264},"c3.tankionline.com":{"load":"50","online":2579,"inbattles":1646},"c6.tankionline.com":{"load":"50","online":1992,"inbattles":1292},"c22.tankionline.com":{"load":"50","online":1282,"inbattles":848}}};
+    </script>
+    <script type="text/javascript" src="../js/jquery.min.js"></script>
+    <script type="text/javascript" src="../site.js?v14"></script>
+    <style type="text/css">
+      * {
+        margin: 0px;
+        padding: 0px;
+        border: 0 none;
+      }
+      #closed {
+        background:#100906 url(wp-content/themes/tanki_new/images/texture.png) repeat;
+        width: 100%;
+        height: 100%;
+      }
+      #closed .header {
+        background:url(wp-content/themes/tanki_new/images/sorry.png) top left no-repeat;
+        width: 560px;
+        height: 430px;
+        padding: 0px;
+        position: absolute;
+        top:50%;
+        left:50%;
+        margin: -200px 0 0 -280px;
+      }
+      #closed .header .info {
+        margin: 94px 25px 0 0;
+        //margin: 97px 25px 0 0;
+        -margin:97px 12px 0 0;
+      }
+      #serversList {
+        left: 148px !important;
+      }
+    </style>
+  </head>
+  <body id="closed">
+  <div id="header" class="header">
+      <div class="info">
+            <div class="server">
+              <div class="btn-not">Серверы недоступны</div>
+              <a href="../battle-ru1.html" id="startButton" class="btn">Начать игру</a>
+              <div class="item">
+                <strong class="title">Сервер</strong>
+                <div class="part">
+                  <div id="currentServer" onclick="showServerList(this);">
+                    <span>1</span>
+                    <ul>
+                      <li><img src="wp-content/themes/tanki_new/images/item1-over.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                    </ul>
+                    <a href="#" class="play players"></a>
+				</div>
+              <table id="serversList">
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

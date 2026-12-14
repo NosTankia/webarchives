@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /pages/
+Disallow: /pages
+Disallow: /pages/*
+Disallow: /pages/miniclip/
+Disallow: /pages/prototype/
+Disallow: /pages/support/

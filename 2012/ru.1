@@ -1,0 +1,476 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+     ______        __    _   ____       ___
+    /_  __/  ___  / /__ (_) / __ \___  / (_)__  ___
+     / / _ `/ _ \/  '_// / / /_/ / _ \/ / / _ \/ -_)
+    /_/\_,_/_//_/_/\_\/_/  \____/_//_/_/_/_//_/\__/
+      First multiplayer 3D-action on Flash
+
+    Пока ты смотришь исходники - враг качается!
+
+-->
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="ru-RU"  xmlns:fb="http://www.facebook.com/2008/fbml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta type="description" content="Танки Онлайн — первый многопользовательский 3D-боевик на Flash. Прими участие в бешеных танковых боях &#8211; круши вражеские танки, помогай своей команде, развивай свой танк, строй военную карьеру! Множество видов вооружения, несколько режимов игры и только реальные игроки." />
+    <title> Танки Онлайн &#8211; бесплатная онлайн игра</title>
+    <link rel="pingback" href="http://atanksonline.ru/ru/xmlrpc.php" />
+    <link href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/css/all.css?v=23" rel="stylesheet" type="text/css" media="all"/>
+    <!--[if lt IE 8]>
+      <style type="text/css" media="screen">@import "http://atanksonline.ru/ru/wp-content/themes/tanki_new/css/ie.css";</style>
+      <script type="text/javascript" src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/js/png-fix.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+
+      if ((self.parent && !(self.parent===self)) && (self.parent.frames.length != 0)){
+        self.parent.location = document.location;
+      }
+
+      var lang="ru";
+      var barNormal="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1.gif";
+      var barOver="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1-over.gif";
+      var barOff="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1-off.gif";
+      var stat = {"total":10964185,"nodes":{"c13.tankionline.com":{"load":"50","online":2040,"inbattles":1407},"c24.tankionline.com":{"load":"50","online":1277,"inbattles":885},"c20.tankionline.com":{"load":"50","online":1693,"inbattles":1195},"c10.tankionline.com":{"load":"50","online":2162,"inbattles":1284},"c21.tankionline.com":{"load":"50","online":1708,"inbattles":1219},"c15.tankionline.com":{"load":"50","online":1902,"inbattles":1266},"c16.tankionline.com":{"load":"50","online":1730,"inbattles":1155},"c12.tankionline.com":{"load":"50","online":1805,"inbattles":1191},"c25.tankionline.com":{"load":"50","online":1429,"inbattles":1008},"c9.tankionline.com":{"load":"50","online":2026,"inbattles":1226},"c19.tankionline.com":{"load":"50","online":1631,"inbattles":1103},"c2.tankionline.com":{"load":"50","online":2831,"inbattles":1745},"c4.tankionline.com":{"load":"50","online":2495,"inbattles":1603},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c5.tankionline.com":{"load":"50","online":1782,"inbattles":1106},"c11.tankionline.com":{"load":"50","online":2127,"inbattles":1445},"c23.tankionline.com":{"load":"50","online":1313,"inbattles":898},"c18.tankionline.com":{"load":"50","online":2077,"inbattles":1479},"c8.tankionline.com":{"load":"50","online":1896,"inbattles":1208},"c1.tankionline.com":{"load":"50","online":2186,"inbattles":1295},"c26.tankionline.com":{"load":"50","online":1388,"inbattles":971},"c7.tankionline.com":{"load":"50","online":2176,"inbattles":1362},"c17.tankionline.com":{"load":"50","online":1868,"inbattles":1359},"c14.tankionline.com":{"load":"50","online":1858,"inbattles":1264},"c3.tankionline.com":{"load":"50","online":2579,"inbattles":1646},"c6.tankionline.com":{"load":"50","online":1992,"inbattles":1292},"c22.tankionline.com":{"load":"50","online":1282,"inbattles":848}}};
+    </script>
+    <script type="text/javascript" src="/js/jquery.min.js"></script>
+    <script type="text/javascript" src="/site.js?v14"></script>
+    <script type="text/javascript" src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/js/common.js?v3"></script>
+    <script type="text/javascript" src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/js/styled.js?v3"></script>
+        <link rel="alternate" type="application/rss+xml" title="Танки Онлайн - бесплатная онлайн игра &raquo; Лента" href="http://atanksonline.ru/ru/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Танки Онлайн - бесплатная онлайн игра &raquo; Лента комментариев" href="http://atanksonline.ru/ru/comments/feed/" />
+<link rel='stylesheet' id='NextGEN-css'  href='http://atanksonline.ru/ru/wp-content/plugins/nextgen-gallery/css/Tanki_Online.css?ver=1.0.0' type='text/css' media='screen' />
+<link rel='stylesheet' id='contact-form-7-css'  href='http://atanksonline.ru/ru/wp-content/plugins/contact-form-7/styles.css?ver=3.1.1' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-polls-css'  href='http://atanksonline.ru/ru/wp-content/plugins/wp-polls/polls-css.css?ver=2.50' type='text/css' media='all' />
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-includes/js/l10n.js?ver=20101110'></script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-includes/js/jquery/jquery.js?ver=1.6.1'></script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/nextgen-gallery/js/jquery.cycle.all.min.js?ver=2.9995'></script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/nextgen-gallery/js/ngg.slideshow.min.js?ver=1.06'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://atanksonline.ru/ru/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://atanksonline.ru/ru/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='Танки Онлайн &#8211; бесплатная онлайн игра' href='http://atanksonline.ru/ru/' />
+<meta name="generator" content="WordPress 3.2.1" />
+<!-- <meta name="NextGEN" version="1.9.3" /> -->
+<style type="text/css">
+.wp-polls .pollbar {
+	margin: 1px;
+	font-size: -2px;
+	line-height: 0px;
+	height: 0px;
+	background-image: url('http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/tanki/pollbg.gif');
+}
+</style>
+    
+      <script type="text/javascript" src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/js/jquery.colorbox-my.js"></script>
+      <link media="all" type="text/css" href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/css/colorbox.css?v1" rel="stylesheet" />
+      <script type="text/javascript">
+        jQuery(document).ready(function(){
+          SSSliderBind();
+          jQuery("a[rel='gal']").colorbox({
+            opacity: 0.75,
+            scalePhotos: true,
+            width: "1063px",
+            height: "560px",
+            initialWidth: "1063px",
+            initialHeight: "560px",
+            current: false,
+            slideshow: false,
+            slideshowAuto: false,
+            overlayClose: false,
+            loop: false,
+            transition: 'none'
+          });
+        });
+      </script>
+
+        </head>
+  <body class="home">
+    <div id="main" >
+      <div id="header">
+        <div class="header">
+          <ul class="icons">
+            <li><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/ico02.gif" alt="ico" /></li>
+            <li><a href="/en/"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/ico01.gif" alt="ico" /></a></li>
+            <li><a href="/de/"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/ico05.gif" alt="ico" /></a></li>
+          </ul>
+          <ul id="menu">
+            <li><a href="/ru/help/" title="Помощь" class="btn-help">Помощь</a></li>
+            <li><a href="/ru/community/" title="Сообщество" class="btn-community">Сообщество</a></li>
+            <li><a href="http://forum.tankionline.com" title="Форум" class="btn-forum">Форум</a></li>
+            <li><a href="/ru/game/" title="Об игре" class="btn-game">Об игре</a></li>
+            <li><a href="/ru/plans/" title="В разработке" class="btn-plans">В разработке</a></li>
+          </ul>
+          <h1 class="logo"><a href="/ru/">Танки Online</a></h1>
+          <div class="info">
+            <div class="server">
+              <div class="btn-not">Серверы недоступны</div>
+              <a href="/battle-ru1.html" id="startButton" class="btn">Начать игру</a>
+              <div class="item">
+                <strong class="title">Сервер</strong>
+                <div class="part">
+                  <div id="currentServer" onclick="showServerList(this);">
+                    <span>1</span>
+                    <ul>
+                      <li><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1-over.gif" alt="" /></li>
+                      <li><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                    </ul>
+                    <a href="#" class="play players"></a>
+                  </div>
+                  <table id="serversList">
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="all">
+              <ul>
+                <li>
+                  <strong class="text-all"><!--Всего игроков--></strong>
+                  <p id="statTotal"></p>
+                </li>
+                <li>
+                  <strong class="text-online"><!--В онлайне--></strong>
+                  <p id="statOnline"></p>
+                </li>
+                <li>
+                  <strong class="text-battle"><!--В битвах--></strong>
+                  <p id="statInBattles"></p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <script type="text/javascript">
+        delete nodeNames[26];        initServers();
+        </script>
+        <div class="holder">
+          <strong class="slogan"><!--Многопользовательский браузерный боевик--></strong>
+          <div class="box">
+            <div class="t">&nbsp;</div>
+            <div class="c">
+              <div class="text">
+                <p>Танки Онлайн — первый многопользовательский 3D-боевик на Flash. Прими участие в бешеных танковых боях — круши вражеские танки, помогай своей команде, развивай свой танк, строй военную карьеру! Множество видов вооружения, несколько режимов игры и только реальные игроки.
+<a href="/ru/game/">Подробнее</a>                </p>
+              </div>
+            </div>
+            <div class="b">&nbsp;</div>
+          </div>
+        </div>
+      </div>
+<script type="text/javascript">
+  var sOnPage  = 3;
+  var sSpeed   = 150;
+  var sStepPX  = 185;
+  var sCurrent = 0;
+  var sTotal   = 21;
+</script>
+
+<div id="content">
+  <div class="content">
+        <div id="sWrapper">
+      <div id="scont">
+        <a id="prev">««</a>
+        <a id="next">»»</a>
+        <div id="screens" style="width:3890px; margin-right: 5px;">
+                      <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/05.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/05.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/08.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/08.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/12.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/12.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/06.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/06.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/20.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/20.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/18.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/18.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/01.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/01.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/13.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/13.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/14.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/14.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/03.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/03.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/11.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/11.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/17.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/17.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/07.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/07.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/16.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/16.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/02.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/02.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/19.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/19.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/10.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/10.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/04.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/04.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/15.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/15.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/21.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/21.jpg" alt="" /></a>
+            </span>
+                        <span class="screen">
+              <a href="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/big/09.jpg" rel="gal"><img src="http://atanksonline.ru/ru/wp-content/themes/tanki_new/images/screenshots/small/09.jpg" alt="" /></a>
+            </span>
+                    </div>
+      </div>
+    </div>
+
+    <div class="video-box">
+      <div class="photo" align="center" valign="middle">
+        <object width="587" height="368">
+          <param name="movie" value="http://www.youtube.com/v/Cx4E_lb3Piw&hl=ru_RU&fs=1&rel=0&color1=0x3a3a3a&color2=0x999999&nocache=1"></param>
+          <param name="allowFullScreen" value="true"></param>
+          <param name="allowscriptaccess" value="always"></param>
+          <param name="wmode" value="transparent"></param>
+          <embed src="http://www.youtube.com/v/Cx4E_lb3Piw&hl=ru_RU&fs=1&rel=0&color1=0x3a3a3a&color2=0x999999&nocache=1" type="application/x-shockwave-flash" allowscriptaccess="always" wmode="transparent"  allowfullscreen="true" width="587" height="368"></embed>
+        </object>
+      </div>
+    </div>
+
+
+    <div class="boxes">
+      <div class="box important">
+        <h2>ГРАФИК ЗАГРУЗКИ СЕРВЕРОВ</h2>
+        <div class="photo">
+          <div class="holder">
+            <object width="263" height="167">
+              <param name="movie" value="/ru/graphic.swf"></param>
+              <param name="allowFullScreen" value="true"></param>
+              <param name="allowscriptaccess" value="always"></param>
+              <param name="wmode" value="transparent"></param>
+              <embed src="/ru/graphic.swf" wmode="transparent" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="false" menu="false" width="263" height="167"></embed>
+            </object>
+          </div>
+        </div>
+      </div>
+      <div class="community">
+        <h2>Сообщество</h2>
+        <div id="cBannerHolder">
+          <div class="cBanner"><a rel="nofollow" onclick="SMWPBannerizeJavascript.incrementClickCount(1)"  target="_blank" href="http://forum.tankionline.com/forums/show/38.page"><img width="250" height="253" alt="Вступай в клан" src="http://atanksonline.ru/ru/wp-content/uploads/2012/03/clan_ru.jpg" /></a></div>        </div>
+      </div>
+      <div class="clear"></div>
+            <div class="social2">
+        <h2>Официальные сообщества</h2>
+        <div class="social2-box">
+                      <span class="iconset twitter  left">
+              <a href="http://twitter.com/@tankionline" class="iconlink">Микроблог в Twitter</a>
+            </span>
+                        <span class="iconset vkontakte ">
+              <a href="http://vkontakte.ru/tankionline" class="iconlink">Группа ВКонтакте</a>
+            </span>
+                        <span class="iconset facebook  left">
+              <a href="http://www.facebook.com/tankionline" class="iconlink">Страница на Facebook</a>
+            </span>
+                        <span class="iconset livejournal ">
+              <a href="http://tankionline.livejournal.com" class="iconlink">Блог в LiveJournal</a>
+            </span>
+                    </div>
+      </div>
+    </div>
+  </div>
+  <div class="sidebar">
+    <div id="social_container">
+      <div class="social gvn" style="margin-top:0px;">
+        <a target="_blank" class="mrc__plugin_uber_like_button" href="http://connect.mail.ru/share?share_url=http%3A%2F%2Ftankionline.com" data-mrc-config="{'type' : 'button', 'caption-mm' : '1', 'caption-ok' : '1', 'counter' : 'true', 'text' : 'true', 'width' : '270px'}">Нравится</a>
+        <script src="http://cdn.connect.mail.ru/js/loader.js" type="text/javascript" charset="UTF-8"></script>
+      </div>
+      <div class="social vkontakte">
+        <script type="text/javascript" src="http://vkontakte.ru/js/api/share.js?10" charset="windows-1251"></script>
+        <script type="text/javascript">document.write(VK.Share.button("http://atanksonline.ru/",{type: "button", text: "Сохранить"}));</script>
+      </div>
+      <div class="social facebook">
+        <iframe src="http://www.facebook.com/plugins/like.php?locale=ru_RU&href=http%3A%2F%2Ftankionline.com&layout=button_count&show_faces=true&width=160&action=like&colorscheme=light&amp;height=21" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:144px; height:21px;" allowTransparency="true"></iframe>
+      </div>
+      <div class="social twitter">
+        <a href="http://twitter.com/share" class="twitter-share-button" data-hashtags="tankionline" data-lang="ru" data-related="tankionline"  data-count="horisontal" data-url="http://atanksonline.ru" data-text="Я играю в бесплатный онлайн-экшн «Танки Онлайн»! Присоединяйся!">Tweet</a>
+        <script type="text/javascript" src="http://platform.twitter.com/widgets.js"></script>
+      </div>
+      <div class="social plusone">
+        <script type="text/javascript" src="https://apis.google.com/js/plusone.js">{lang: "ru"}</script>
+        <g:plusone size="medium" href="http://atanksonline.ru/"></g:plusone>
+      </div>
+    </div>
+    <div class="clear"></div>
+    <div class="news-box">
+                <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="http://atanksonline.ru/ru/wp-content/uploads/2012/04/Hands_crys.png" alt="Делим конфискат" />
+                  </td>
+                                  <td>
+                  <div class="news-title" style="color:#CC9933;">Делим конфискат</div>
+                                    <div class="news-date"><em class="date">18.04.2012</em></div>
+                  <div class="clear">
+
+
+
+Друзья, за последние две недели античит-системой было выявлено и заблокировано более 20 000 аккаунтов. После массовых наказаний в наших руках оказались внушительные запасы конфискованных кристаллов, которые мы решили раздать всем добропорядочным танкистам. С 05:00 утра 19 апреля по 05:00 утра 24 апреля (время московское) каждый игрок при входе в игру будет наряду с обычным ежедневным подарком получать дополнительно кристаллы - их количество зависит от звания. Спасибо вам за терпение, поддержку и верность "Танкам Онлайн"! Подробности на <a href="http://forum.tankionline.com/posts/list/118970.page" target="_blank">форуме</a>.
+
+
+</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                    <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="http://atanksonline.ru/ru/wp-content/uploads/2012/04/lampochka.png" alt="Общение с разработчиками" />
+                  </td>
+                                  <td>
+                  <div class="news-title" style="color:#CC9933;">Общение с разработчиками</div>
+                                    <div class="news-date"><em class="date">17.04.2012</em></div>
+                  <div class="clear">
+
+
+
+Танкисты и танкистки, мы разместили на форуме специальный раздел <a href="http://forum.tankionline.com/forums/show/143.page" target="_blank"> "Информация от создателей"</a>, в котором будут появляться самые актуальные новости от разработчиков игры. Сегодня в нём уже опубликованы актуальные топики. Добро пожаловать!
+
+
+</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                  <a href="/ru/category/tankinews/" class="readall">Читать все новости</a>
+                <h2 class="clear blog">Блог разработчиков</h2>
+        <div class="item"><table><tr><td class="news-img"><a href="http://blog.tankionline.com/blog/2012/04/davno-ne-videlis/" target="_blank"><img src="http://atanksonline.ru/ru/wp-content/blogs.dir/1/files/2012/04/update.png" alt="Давно не виделись :)" width="70" height="70" /></a></td><td><div class="news-title"><a href="http://blog.tankionline.com/blog/2012/04/davno-ne-videlis/" target="_blank">Давно не виделись :)</a></div><div class="news-date"><em class="date">18.04.2012</em></div><div class="clear">Давненько мы с вами не виделись, не общались в нашем блоге. Сегодня мы с вами поговорим о самых "горячих" событиях в ТО за последнюю неделю... <a href="http://blog.tankionline.com/blog/2012/04/davno-ne-videlis/"> </a></div></td></tr></table></div><div class="item"><table><tr><td class="news-img"><a href="http://blog.tankionline.com/blog/2012/04/pervaya-statistika-po-zachistke-chiterov/" target="_blank"><img src="http://atanksonline.ru/ru/wp-content/blogs.dir/1/files/2012/04/tank-parad.png" alt="Первая статистика по зачистке читеров" width="70" height="70" /></a></td><td><div class="news-title"><a href="http://blog.tankionline.com/blog/2012/04/pervaya-statistika-po-zachistke-chiterov/" target="_blank">Первая статистика по зачистке читеров</a></div><div class="news-date"><em class="date">06.04.2012</em></div><div class="clear">Думаю, вам будет интересно знать, что в последние дни, среди прочих мер, происходил сбор статитистики и анализ активности игроков, чьи показатели гарантированно отличаются от показателей, которые можно получить честной игрой. Проще говоря, выявление 100% читеров. При создании алгоритмов ежедневной зачистки &hellip; <a href="http://blog.tankionline.com/blog/2012/04/pervaya-statistika-po-zachistke-chiterov/"> </a></div></td></tr></table></div>        <a href="http://blog.tankionline.com/" class="readall" target="_blank">Читать все записи</a>
+        
+                <script type="text/javascript">
+            var tnk_wp_polls = {'000__poll': {'cname': 'ru_RUvoted_46','id': '46', 'vote' : '<div id="polls-46" class="wp-polls">  <form id="polls_form_46" class="wp-polls-form" action="/ru/" method="post">   <input type="hidden" name="poll_id" value="46"/>   <p class="pollQuestion">Вы уменьшаете игровое окно, чтобы улучшить производительность игры (клавиши Ctrl+ / Ctrl-)?</p><div id="polls-46-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-221" name="poll_46" value="221" /> <label for="poll-answer-221">Да</label></li>   <li><input type="radio" class="styled" id="poll-answer-222" name="poll_46" value="222" /> <label for="poll-answer-222">Нет</label></li>   <li><input type="radio" class="styled" id="poll-answer-223" name="poll_46" value="223" /> <label for="poll-answer-223">Я не знал о такой возможности</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(46);" /></a></p><p class="pollResult"><a href="/ru/polls/?poll_id=46" onclick="poll_result(46); return false;">Посмотреть результаты</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-46-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> ', 'result' : '<div id="polls-46" class="wp-polls">   <p class="pollQuestion">Вы уменьшаете игровое окно, чтобы улучшить производительность игры (клавиши Ctrl+ / Ctrl-)?</p><div id="polls-46-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">Да</div><div rel="23" class="pollbar" style="width: 23%;" title="Да (23% | 645 голосов)" ></div><div class="paPV"><div>23%</div><span>645 голосов</span></div></li>   <li><div class="paT">Нет</div><div rel="45" class="pollbar" style="width: 45%;" title="Нет (45% | 1 260 голосов)" ></div><div class="paPV"><div>45%</div><span>1 260 голосов</span></div></li>   <li><div class="paT">Я не знал о такой возможности</div><div rel="32" class="pollbar" style="width: 32%;" title="Я не знал о такой возможности (32% | 887 голосов)" ></div><div class="paPV"><div>32%</div><span>887 голосов</span></div></li>   </ul><p class="totalVotes fl">Всего голосов: 2 792</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(46); return false;" title="Принять участие">Принять участие</a></p>  </div> </div> <div id="polls-46-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> '}, '001__poll': {'cname': 'ru_RUvoted_45','id': '45', 'vote' : '<div id="polls-45" class="wp-polls">  <form id="polls_form_45" class="wp-polls-form" action="/ru/" method="post">   <input type="hidden" name="poll_id" value="45"/>   <p class="pollQuestion">Обычно я играю в "Танки Онлайн" на мониторе с диагональю...</p><div id="polls-45-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-217" name="poll_45" value="217" /> <label for="poll-answer-217">До 17"</label></li>   <li><input type="radio" class="styled" id="poll-answer-218" name="poll_45" value="218" /> <label for="poll-answer-218">18"-19"</label></li>   <li><input type="radio" class="styled" id="poll-answer-219" name="poll_45" value="219" /> <label for="poll-answer-219">20"-22"</label></li>   <li><input type="radio" class="styled" id="poll-answer-220" name="poll_45" value="220" /> <label for="poll-answer-220">23" и более</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(45);" /></a></p><p class="pollResult"><a href="/ru/polls/?poll_id=45" onclick="poll_result(45); return false;">Посмотреть результаты</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-45-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> ', 'result' : '<div id="polls-45" class="wp-polls">   <p class="pollQuestion">Обычно я играю в "Танки Онлайн" на мониторе с диагональю...</p><div id="polls-45-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">До 17"</div><div rel="21" class="pollbar" style="width: 21%;" title="До 17&quot; (21% | 5 230 голосов)" ></div><div class="paPV"><div>21%</div><span>5 230 голосов</span></div></li>   <li><div class="paT">18"-19"</div><div rel="23" class="pollbar" style="width: 23%;" title="18&quot;-19&quot; (23% | 5 672 голоса)" ></div><div class="paPV"><div>23%</div><span>5 672 голоса</span></div></li>   <li><div class="paT">20"-22"</div><div rel="20" class="pollbar" style="width: 20%;" title="20&quot;-22&quot; (20% | 4 956 голосов)" ></div><div class="paPV"><div>20%</div><span>4 956 голосов</span></div></li>   <li><div class="paT">23" и более</div><div rel="37" class="pollbar" style="width: 37%;" title="23&quot; и более (37% | 9 190 голосов)" ></div><div class="paPV"><div>37%</div><span>9 190 голосов</span></div></li>   </ul><p class="totalVotes fl">Всего голосов: 25 048</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(45); return false;" title="Принять участие">Принять участие</a></p>  </div> </div> <div id="polls-45-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> '}, '002__poll': {'cname': 'ru_RUvoted_44','id': '44', 'vote' : '<div id="polls-44" class="wp-polls">  <form id="polls_form_44" class="wp-polls-form" action="/ru/" method="post">   <input type="hidden" name="poll_id" value="44"/>   <p class="pollQuestion">С какой целью вы обычно заходите в Гараж?</p><div id="polls-44-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-211" name="poll_44" value="211" /> <label for="poll-answer-211">Сменить конфигурацию танка</label></li>   <li><input type="radio" class="styled" id="poll-answer-212" name="poll_44" value="212" /> <label for="poll-answer-212">Сменить только краску</label></li>   <li><input type="radio" class="styled" id="poll-answer-213" name="poll_44" value="213" /> <label for="poll-answer-213">Узнать конфигурацию танка</label></li>   <li><input type="radio" class="styled" id="poll-answer-214" name="poll_44" value="214" /> <label for="poll-answer-214">Только докупить расходки</label></li>   <li><input type="radio" class="styled" id="poll-answer-215" name="poll_44" value="215" /> <label for="poll-answer-215">Захожу только для покупки или улучшения вещей</label></li>   <li><input type="radio" class="styled" id="poll-answer-216" name="poll_44" value="216" /> <label for="poll-answer-216">Я не пользуюсь Гаражом</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(44);" /></a></p><p class="pollResult"><a href="/ru/polls/?poll_id=44" onclick="poll_result(44); return false;">Посмотреть результаты</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-44-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> ', 'result' : '<div id="polls-44" class="wp-polls">   <p class="pollQuestion">С какой целью вы обычно заходите в Гараж?</p><div id="polls-44-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">Сменить конфигурацию танка</div><div rel="50" class="pollbar" style="width: 50%;" title="Сменить конфигурацию танка (50% | 14 769 голосов)" ></div><div class="paPV"><div>50%</div><span>14 769 голосов</span></div></li>   <li><div class="paT">Сменить только краску</div><div rel="2" class="pollbar" style="width: 2%;" title="Сменить только краску (2% | 667 голосов)" ></div><div class="paPV"><div>2%</div><span>667 голосов</span></div></li>   <li><div class="paT">Узнать конфигурацию танка</div><div rel="7" class="pollbar" style="width: 7%;" title="Узнать конфигурацию танка (7% | 2 036 голосов)" ></div><div class="paPV"><div>7%</div><span>2 036 голосов</span></div></li>   <li><div class="paT">Только докупить расходки</div><div rel="2" class="pollbar" style="width: 2%;" title="Только докупить расходки (2% | 579 голосов)" ></div><div class="paPV"><div>2%</div><span>579 голосов</span></div></li>   <li><div class="paT">Захожу только для покупки или улучшения вещей</div><div rel="35" class="pollbar" style="width: 35%;" title="Захожу только для покупки или улучшения вещей (35% | 10 353 голоса)" ></div><div class="paPV"><div>35%</div><span>10 353 голоса</span></div></li>   <li><div class="paT">Я не пользуюсь Гаражом</div><div rel="3" class="pollbar" style="width: 3%;" title="Я не пользуюсь Гаражом (3% | 973 голоса)" ></div><div class="paPV"><div>3%</div><span>973 голоса</span></div></li>   </ul><p class="totalVotes fl">Всего голосов: 29 377</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(44); return false;" title="Принять участие">Принять участие</a></p>  </div> </div> <div id="polls-44-loading" class="wp-polls-loading"><img src="http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif" alt="Загрузка ..." title="Загрузка ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Загрузка ...</div></div> '}};
+            var tnk_cookie_prefix = 'ru_RUvoted_';
+          </script>
+          <div class="polls-box" id="polls-box">
+            <h2>Опросы</h2>
+            <span id="tnk_polls_head"></span>
+            <div id="p-load" style="height:20px;  background: url('http://atanksonline.ru/ru/wp-content/plugins/wp-polls/images/loading.gif') no-repeat scroll 50% 50% transparent;"></div>
+            <div class="clear"></div>
+            <p class="archiveURL"><a href="http://atanksonline.ru/ru/polls/">Смотреть все опросы</a></p>          </div>
+          <script type="text/javascript">                
+            jQuery(document).ready(function(){
+              jQuery('#p-load').fadeOut(300, function(){
+                tnk_polls_process();
+                jQuery('#polls-box').find('.wp-polls-ans:first').attr('style', 'display:block').parent().find('.pollQuestion').addClass('active');
+                customInputsF(20);
+                if (bDAMN){      
+                  DD_belatedPNG.fix('*');
+                }
+                polls_slide();
+                jQuery('.wp-polls-ans').each(function(){
+                  reform_ans('#' + jQuery(this).attr("id") + ' > ul > li > div.pollbar');
+                });
+              });
+            });
+          </script>
+              </div>
+  </div>
+</div>
+
+<div id="footer">
+  <div class="footer">
+    <div class="holder">
+      <div class="copy">
+        <p>&copy; ООО &laquo;Танки Онлайн&raquo; 2010-2012. Все права защищены.<br>По всем вопросам следует писать на <a href="mailto:help@tankionline.com">help@tankionline.com</a></p>
+        <ul>          
+          <li><a href="http://forum.tankionline.com/posts/list/26678.page" target="_blank">Лицензионное соглашение</a></li>
+	  <li><a href="http://forum.tankionline.com/posts/list/26676.page" target="_blank">Правила игры</a></li>
+          <li><a href="/ru/partnership/">Партнерство</a></li>
+          <li><a href="/ru/presskit.zip">Пресс-пакет</a></li>
+        </ul>
+      </div>
+      <div class="item">
+        <a href="http://alternativaplatform.com" class="logotype">alternativaplatforma</a>
+        <p><a href="http://alternativaplatform.com">AlternativaPlatform</a> &#151; компания, создающая и поддерживающая инновационные решения для разработчиков многопользовательских браузерных проектов.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpBannerizeMainL10n = {
+	ajaxURL: "http://atanksonline.ru/ru/wp-content/plugins/wp-bannerize/ajax_clickcounter.php"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/wp-bannerize/js/wp_bannerize_frontend.js?ver=1.4'></script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/contact-form-7/jquery.form.js?ver=2.96'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var _wpcf7 = {
+	loaderUrl: "http://atanksonline.ru/ru/wp-content/plugins/contact-form-7/images/ajax-loader.gif",
+	sending: "Отправка..."
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/contact-form-7/scripts.js?ver=3.1.1'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var pollsL10n = {
+	ajax_url: "http://atanksonline.ru/ru/wp-content/plugins/wp-polls/wp-polls.php",
+	text_wait: "Ваш последний запрос все еще обрабатывается. Пожалуйста, подождите&hellip;",
+	text_valid: "Пожалуйста, выберите допустимый вариант ответа.",
+	text_multiple: "Максимальное разрешённое количество выбираемых вариантов:",
+	show_loading: "1",
+	show_fading: "1"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://atanksonline.ru/ru/wp-content/plugins/wp-polls/polls-js.js?ver=2.65'></script>
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-2354052-9']);
+  _gaq.push(['_setDomainName', '.tankionline.com']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+<!-- Yandex.Metrika counter -->
+<div style="display:none;"><script type="text/javascript">
+  (function(w, c) {
+    (w[c] = w[c] || []).push(function() {
+      try {
+        w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:true});
+      }
+      catch(e) { }
+    });
+  })(window, "yandex_metrika_callbacks");
+  </script></div>
+<script src="//mc.yandex.ru/metrika/watch.js" type="text/javascript" defer="defer"></script>
+<noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+
+</body>
+</html>

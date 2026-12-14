@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tanki Online</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=EmulateIE10"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <link rel="shortcut icon" href="/favicon.ico"/>
+    <link rel="icon" type="image/ico" href="/favicon.ico"/>
+    <!--<link href='//fonts.googleapis.com/css?family=PT+Sans:400,700&subset=latin,cyrillic' rel='stylesheet'-->
+    <!--type='text/css'>-->
+    <link href='//tankionline.com/fontgoogle.css?family=PT+Sans:400,700&subset=latin,cyrillic' rel='stylesheet' type='text/css'>
+    <style type="text/css" media="screen">
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            margin: 0px;
+            padding: 0px;
+            background-image: url(/images/bg.jpg);
+            color: #fff;
+            font-size: 0px;
+        }
+
+        a {
+            color: #fff;
+        }
+
+        #AlternativaLoader {
+            text-align: center;
+            min-width: 1000px;
+            min-height: 600px;
+        }
+
+
+    </style>
+
+
+    <script>
+        var params_check_flash = window
+          .location
+          .search
+          .replace('?','')
+          .split('&')
+          .reduce(
+            function(p,e){
+                var a = e.split('=');
+                p[ decodeURIComponent(a[0])] = decodeURIComponent(a[1]);
+                return p;
+            },
+            {}
+          );
+    </script>
+
+
+
+    <script>
+
+        if ((self.parent && !(self.parent === self)) && (self.parent.frames.length != 0)) {
+            //  self.parent.location = '//tankionline.com'; //document.location;
+        }
+        var globalLang = "br";
+        var locale = globalLang;
+        if (globalLang == 'br') {
+            globalLang = 'pt';
+            locale = 'pt_br';
+        }
+        
+        var cluster = 'us';
+        var stat = {"linkForDownloadAPK":"","maxSupportedAndroidVersion":2147483647,"minSupportedAndroidVersion":0,"nodes":{"us-main.c1":{"endpoint":{"host":"c1.us.tankionline.com","status":"NORMAL","tcpPorts":[5190,5222,5223,4444,5050],"wsPorts":[9090]},"inbattles":0,"online":0,"partners":{}}}};
+        
+    </script>
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/common.js?v=33.15"></script>
+
+    <script>
+        var AVAILABLE_HTML_GRAPHIC = ['nvidia titan rtx','nvidia geforce rtx 2080 ti','nvidia geforce rtx 2080','nvidia titan xp','amd radeon vii','nvidia geforce gtx 1080 ti','nvidia geforce rtx 2070','amd radeon rx vega 64 liquid cooling','nvidia geforce gtx 1080','nvidia geforce rtx 2060','amd radeon rx vega 64','nvidia geforce gtx 1070 ti','amd radeon vega frontier edition','amd radeon rx vega 56','nvidia geforce gtx 1660 ti','nvidia geforce gtx 1070','nvidia geforce gtx titan x','nvidia geforce gtx 980 ti','nvidia quadro p5000 mobile','nvidia geforce gtx 1660','amd radeon r9 295x2','amd radeon rx 590','amd radeon r9 fury x','amd radeon r9 fury','nvidia geforce gtx 1060 6gb','nvidia quadro p4000 mobile','nvidia geforce gtx 980','amd radeon r9 nano','amd radeon rx 580','nvidia quadro p3200 mobile','nvidia geforce gtx 690','amd radeon hd 7990','amd radeon r9 390x','nvidia geforce gtx 1060 3gb','amd radeon rx 480','nvidia geforce gtx 780 ti','nvidia geforce gtx titan','nvidia geforce gtx 970','amd radeon r9 290x','amd radeon r9 390','nvidia geforce gtx 980m','amd radeon r9 290','amd radeon rx 570','amd radeon rx 470','nvidia geforce gtx 1650','nvidia geforce gtx 780','nvidia quadro p3000 mobile','amd radeon rx 470d','nvidia geforce gtx 590','nvidia geforce gtx 1050 ti','amd radeon r9 380x','amd radeon r9 280x','nvidia geforce gtx 970m','amd radeon hd 6990','nvidia geforce gtx 770','amd radeon r9 m295x','nvidia geforce gtx 1050 3gb','amd radeon rx 560','nvidia geforce gtx 680','amd radeon rx vega m gh','amd radeon hd 7970','nvidia geforce gtx 1050','amd radeon r9 285','amd radeon r9 380','amd radeon rx 560 2gb','nvidia quadro p2000 mobile','nvidia quadro m5000m','amd radeon r9 280','amd radeon rx 460 1024sp','nvidia geforce gtx 960','amd radeon r9 m395x','nvidia geforce gtx 670','nvidia geforce gtx 880m','nvidia geforce gtx 960 2gb','nvidia quadro m3000m','nvidia quadro m4000m','nvidia geforce gtx 760','nvidia geforce gtx 780m','amd radeon rx 460','amd radeon hd 7950','nvidia geforce gtx 580','nvidia geforce gtx 660 ti','nvidia quadro m2200','amd radeon r9 270x','nvidia geforce gtx 870m','amd radeon hd 7870 xt','nvidia geforce gtx 965m','amd radeon hd 7870','nvidia geforce gtx 950','amd firepro w7170m','amd radeon pro 560x','amd radeon rx 560m','amd radeon r9 370','amd radeon hd 8970m','amd radeon r9 m290x','amd radeon r9 270','nvidia quadro k5100m','amd radeon pro 460','nvidia geforce gtx 680mx','nvidia geforce gtx 570','nvidia geforce gtx 660','amd radeon r7 370','amd radeon rx vega m gl','amd radeon r7 265','amd radeon hd 6970','amd radeon rx 460 mobile','nvidia geforce gtx 480','nvidia geforce gtx 560 ti 448 cores','nvidia geforce gtx 680m','amd radeon hd 7850','nvidia geforce gtx 650 ti boost','amd radeon hd 6950','nvidia geforce gtx 750 ti','amd radeon rx 560x mobile','amd radeon pro 555','nvidia quadro m1200','nvidia quadro p1000 mobile','nvidia geforce gtx 560 ti','amd radeon pro 455','nvidia geforce gtx 960m','amd radeon r7 260x (2gb)','amd radeon r9 m385x','amd radeon hd 6870','nvidia geforce gtx 860m (gm107)','nvidia geforce gtx 770m','nvidia geforce gtx 470','nvidia geforce gtx 750 v2','amd radeon hd 6930','amd radeon r9 m280x','nvidia quadro m1000m','nvidia quadro m620','amd radeon r7 260x (1gb)','amd radeon hd 7790','amd radeon r9 m385','nvidia geforce gtx 650 ti','amd radeon pro 450','nvidia geforce gtx 560','nvidia geforce gtx 750','nvidia geforce gtx 950m','nvidia geforce gtx 860m (gk104)','nvidia geforce gtx 850m','amd radeon rx 550','amd radeon rx 550 mobile','amd firepro m6100','amd radeon rx 540','amd radeon hd 6850','amd radeon r7 360','nvidia quadro m2000m','nvidia geforce gtx 765m','nvidia geforce gtx 675mx','nvidia quadro p600 mobile','nvidia quadro k5000m','nvidia quadro k4100m','amd radeon r9 m380','nvidia geforce gtx 465','amd radeon r7 260','nvidia geforce gt 1030','nvidia geforce mx250','amd radeon hd 7770','nvidia geforce mx150 (25 w)','amd radeon rx vega 11','nvidia geforce gtx 460','nvidia geforce gtx 460 se','nvidia geforce gtx 460 v2','amd firepro w4300','amd radeon r9 m370x','nvidia geforce gtx 670mx','amd radeon hd 6770','amd radeon hd 7970m','nvidia quadro k4000m','amd radeon r9 m365x','amd firepro w5170m','amd radeon hd 6790','amd radeon rx vega 10','nvidia geforce gtx 560 se','nvidia quadro k3100m','intel iris pro graphics p580','nvidia geforce gtx 760m','intel iris pro graphics 580','ati radeon hd 5830','nvidia geforce 945m','amd radeon r9 m275','amd radeon hd 6990m','nvidia geforce gtx 675m','nvidia geforce gtx 650','amd firepro w5130m','nvidia geforce gtx 550 ti','amd radeon r9 m270x','amd radeon vega 8','nvidia geforce gtx 580m','amd radeon r7 250x','amd radeon hd 7750','amd radeon hd 8870m','nvidia geforce 845m','amd firepro m5100','nvidia quadro 5010m','amd radeon r7 250','amd radeon r9 m375','nvidia geforce mx150 (10 w)','amd radeon hd 6970m','intel iris pro graphics p6300','nvidia geforce gt 755m','intel iris pro graphics 6200','nvidia quadro p500','nvidia geforce gtx 485m','amd firepro m8900','amd radeon hd 7870m','nvidia geforce gtx 670m','amd radeon r7 m370','amd radeon r6 m340dx','amd radeon r9 m265x','amd radeon hd 6750','nvidia geforce mx230','nvidia geforce mx130','nvidia geforce gt 750m','nvidia geforce gts 450','nvidia quadro m600m','nvidia geforce gt 640 gddr5','amd radeon hd 7850m','nvidia geforce 940m','nvidia geforce 940mx','amd radeon hd 6950m','nvidia quadro k620m','nvidia quadro k3000m','nvidia quadro k2100m','amd firepro m6000','nvidia geforce  gtx 570m','amd radeon hd 8850m','nvidia geforce gtx 660m','amd firepro w4100','nvidia geforce 840m','nvidia quadro m520','amd firepro w4170m','amd radeon r7 series','amd radeon r5 m430','nvidia quadro 5000m','nvidia geforce gt 745m','nvidia quadro m500m','nvidia geforce mx110','amd radeon r7 m440','amd radeon r6 m255dx','amd radeon hd 8790m','nvidia geforce gtx 480m','amd radeon r7 m340','amd radeon vega 6','nvidia geforce gt 740 gddr5','amd radeon r7 m445','nvidia geforce gt 650m','nvidia geforce gtx 285m','amd radeon hd 7770m','nvidia quadro 4000m','amd radeon hd 7750m','amd radeon hd 6670','nvidia geforce 930mx','amd radeon hd 6870m','amd radeon 530','nvidia geforce gt 740','nvidia geforce gtx 470m','nvidia geforce 930m','amd radeon r5 series','amd firepro m4000','intel iris plus graphics 650','amd radeon r5 m420','intel iris pro graphics 5200','nvidia geforce 830m','amd radeon r7 series','amd radeon hd 8770m','amd firepro w4190m','intel iris graphics 550','amd radeon r7 m260x','nvidia geforce gt 640','nvidia geforce 920mx','amd radeon r7 m265','nvidia geforce gt 740m','nvidia geforce gt 645m','nvidia quadro k1100m','amd radeon r7 m270','intel iris plus graphics 640','nvidia geforce gtx 560m','amd radeon r7 m460','amd radeon hd 8830m','nvidia quadro k2000m','intel iris graphics 540','amd radeon r5 m335','amd radeon r5 m255','amd radeon r7 m360','intel uhd graphics 630','ati firepro m7820','amd radeon r7 240','nvidia geforce 825m','intel hd graphics p630','ati radeon hd 5670','amd firepro m4100','amd radeon hd 8750m','nvidia geforce gt 640m','intel hd graphics 630','amd radeon r8 m365dx','nvidia geforce gt 735m','intel iris graphics 6100','nvidia geforce 920m','nvidia geforce gt 730m','amd radeon r5 m330','amd radeon r7 m260','intel uhd graphics 620','amd radeon hd 6570','nvidia geforce gtx 460m','intel hd graphics 530','amd radeon r5 m240','amd radeon hd 8690m','amd firepro w2100','amd radeon 520','amd radeon r5 m320','amd radeon hd 8670d','intel hd graphics 620','ati mobility radeon hd 5870','nvidia quadro 3000m','intel hd graphics p530','ati mobility radeon hd 5850','amd radeon hd 7730m','amd radeon hd 6850m','intel hd graphics 6000','nvidia geforce 820m','nvidia geforce gt 440','amd radeon hd 8650d','nvidia geforce gt 630 rev.2','nvidia geforce gt 630','amd radeon hd 8730m','amd radeon hd 7660d','amd radeon hd 8650g','amd firepro m5950','amd radeon hd 7690m xt','amd radeon hd 6770m','amd radeon hd 8550m','nvidia geforce gts 360m','amd radeon hd 8550d','amd radeon hd 8670m','ati radeon hd 5570','nvidia quadro 2000m','nvidia geforce gt 730 gddr5','nvidia geforce gt 640m le','amd radeon hd 8570m','nvidia geforce gt 820m','nvidia geforce gt 430','intel hd graphics 520','ati firepro m5800','intel iris graphics 5100','amd radeon r5 m230','nvidia geforce gt 720m','amd radeon r6 series','amd radeon hd 8590m','amd radeon hd 8550g','amd radeon hd 6750m','amd radeon hd 8570d','nvidia geforce gt 445m','nvidia geforce gt 555m','nvidia quadro k610m','amd radeon hd 6730m','amd radeon hd 7690m','nvidia geforce gt 730','nvidia geforce gt 710','nvidia geforce 910m','nvidia nvs 5400m','nvidia geforce gt 635m','nvidia geforce gt 710m','nvidia quadro k1000m','amd radeon hd 7560d','amd radeon hd 6570m','amd radeon hd 6550d','amd radeon hd 7670m','amd radeon hd 7660g','ati radeon hd 5550','intel hd graphics 4600','ati mobility radeon hd 5730','nvidia geforce gt 630m','amd radeon vega 3','amd radeon hd 6650m','intel hd graphics 615','intel hd graphics 5000','amd radeon hd 8510g','intel hd graphics p4700','intel hd graphics 5600','nvidia nvs 5200m','amd radeon hd 6550m','nvidia geforce gt 220','nvidia geforce gt 550m','intel hd graphics p4600','intel hd graphics 5500','amd radeon hd 7620g','amd radeon hd 7650m','intel hd graphics 515','nvidia quadro 1000m','nvidia geforce gt 625m','nvidia geforce gt 620m','amd radeon hd 8400','amd radeon r5 series','amd radeon hd 8610g','nvidia geforce gt 540m','amd radeon hd 7540d','amd radeon hd 6630m','ati mobility radeon hd 5650','amd radeon hd 8470d','amd radeon hd 6530d','amd firepro m2000','amd radeon hd 7570m','amd radeon r5 series','nvidia geforce gt 435m','nvidia geforce gt 525m','nvidia geforce gt 610','nvidia geforce gt 520','intel uhd graphics 610','intel hd graphics 610','amd radeon r5 series','amd radeon hd 7550m','amd radeon hd 7610m','amd radeon r5 230','intel hd graphics 4400','amd radeon hd 6450','amd radeon r4 series','intel hd graphics 510','amd radeon hd 8400e','intel hd graphics 5300','amd radeon hd 7640g','amd radeon hd 8370d','nvidia geforce gt 420','amd radeon hd 6620g','amd radeon hd 6480g','intel uhd graphics 605','amd radeon hd 7600g','amd radeon r3 series','amd radeon r4 series','amd radeon hd 6490m','nvidia geforce gt 520mx','ati radeon hd 5450','amd radeon hd 7500g','intel hd graphics 505','amd radeon hd 8330e','amd radeon hd 7450m','amd radeon hd 8450g','amd radeon hd 7480d','intel uhd graphics 600','nvidia geforce gt 425m','amd radeon hd 8280e','intel hd graphics 4200','nvidia geforce 705m','amd radeon hd 6470m','nvidia geforce gt 420m','amd radeon hd 8330','nvidia geforce gt 335m','intel hd graphics 4000'];
+
+        function searchNameVC(video_card_name) {
+            for (var j = 0; j < AVAILABLE_HTML_GRAPHIC.length; j++) {
+                if (video_card_name.search( new RegExp('(' + AVAILABLE_HTML_GRAPHIC[j] + ')','i') ) !== -1) {
+                    return AVAILABLE_HTML_GRAPHIC[j];
+                }
+            }
+
+            return video_card_name;
+        }
+
+        function webgl_version() {
+            var canvas  = document.createElement('canvas'),
+              names = ["webgl2", "webgl", "experimental-webgl", "moz-webgl", "webkit-3d"],
+              context = false;
+
+            for (var i = 0; i < names.length; i++) {
+
+                context = canvas.getContext(names[i]);
+                if (context && typeof context.getParameter == 'function') {
+                    return names[i];
+                }
+            }
+            return context;
+        }
+
+        function getCookie(name) {
+            var dc = document.cookie;
+            var prefix = name + "=";
+            var begin = dc.indexOf("; " + prefix);
+            if (begin == -1) {
+                begin = dc.indexOf(prefix);
+                if (begin != 0) return null;
+            }
+            else
+            {
+                begin += 2;
+                var end = document.cookie.indexOf(";", begin);
+                if (end == -1) {
+                    end = dc.length;
+                }
+            }
+            // because unescape has been deprecated, replaced with decodeURI
+            //return unescape(dc.substring(begin + prefix.length, end));
+            return decodeURI(dc.substring(begin + prefix.length, end));
+        }
+
+        function setCookie(name, value, expires, path, domain, secure) {
+            document.cookie = name + "=" + escape(value) +
+              ((expires) ? "; expires=" + expires : "") +
+              ((path) ? "; path=" + path : "") +
+              ((domain) ? "; domain=" + domain : "") +
+              ((secure) ? "; secure" : "");
+        }
+
+        function scriptAdd(arr_scripts) {
+            for (var i = 0; i < arr_scripts.length; i++) {
+                var script_add = document.createElement('script');
+                script_add.src = arr_scripts[i];
+                script_add.async = false;
+                document.head.appendChild(script_add);
+            }
+        }
+    </script>
+
+    <script>
+        var search_war = '';
+
+        if (params_check_flash['flash'] != 'true') {
+            if (navigator.sayswho[0] == 'Chrome' || navigator.sayswho[0] == 'Firefox') {
+                var script_add = document.createElement('script');
+                script_add.src = '/js/chromeDetector.js';
+                script_add.async = false;
+                document.head.appendChild(script_add);
+            }
+        }
+    </script>
+
+<!--    <script src="/js/chromeDetector.js"></script>-->
+    <script src="//tankionline.com/js/swfobject.js"></script>
+    <script src="//tankionline.com/js/swfaddress2.js?v=2"></script>
+    <script src="/nodes.js?v=35"></script>
+
+    <script src="/js/toembedswfHTMLversion.js?v=40"></script>
+    <link href='/js/toembedswf.css?v=7' rel='stylesheet' type='text/css'>
+
+    <script src="/html5/HTML5Domains.js"></script>
+
+    <script src="/js/HTML5redirect.js?v=14"></script>
+    <script src="https://apis.google.com/js/platform.js"></script>
+
+    <!--<script src="/txinvite/TXInvite.js?v=1"></script>-->
+    <!--<link href='/txinvite/TXInvite.css?v=1' rel='stylesheet' type='text/css'/>-->
+
+    <script type="text/javascript">
+            if (window.TNKHTML5Redirect && params_check_flash['flash'] != 'true' && isChrome76_OrLarge() && isAvailableOS()) {
+                // document.location.href = TNKHTML5Redirect +
+                //     document.location.search.replace('?', '&') +
+                //     Cookie.read('TNK_args').replace('?', '&').replace('#', '') +
+                //     document.location.hash.replace('#', '&');
+                if (cluster !== 'us') {
+                    if (document.location.search === "?auth_redirect=war" || document.location.search === "?auth_redirect=war_local" || document.location.search === "?auth_redirect=game_local") {
+                        window.location.href = '/play/' + search_war;
+                    } else {
+                        document.location = "/PLAY/" + search_war + document.location.hash;
+                    }
+                } else {
+                    if (cluster === 'us') {
+                        if (document.location.search === "?auth_redirect=war" || document.location.search === "?auth_redirect=war_local" || document.location.search === "?auth_redirect=game_local") {
+                            window.location.href = '/play/' + search_war;
+                        } else {
+                            if (search_war === '') {
+                                search_war = '?';
+                            } else {
+                                search_war += '&';
+                            }
+                            window.location.href =  '/play/' + search_war + 'config-template=https://c{server}.us.tankionline.com/config.xml&resources=https://s.us.tankionline.com&server=1' + document.location.hash;
+                        }
+                    }
+                }
+            }
+            var nodeId = serversMap[selectProperServer()];
+            var hashArray = parseHash();
+            if (hashArray['server']) {
+                if (serversMap[hashArray['server']]) {
+                    nodeId = serversMap[hashArray['server']];
+                }
+            }
+            var params = {
+                menu: false,
+                seamlesstabbing: false,
+                wmode: "direct",
+                allowFullScreenInteractive: true
+            };
+            var protocol = (location.protocol !== 'https:') ? '//' : 'https://';
+            // var protocol = 'https://';
+            var resources = protocol + "s." + cluster + ".tankionline.com/";
+            var flashvars = {
+                config: protocol + 'c' + nodeId + '.' + cluster + '.tankionline.com' + '/config.xml',
+                resources: resources,
+                lang: locale,
+                locale: locale,
+                log_to_server: 'error:e',
+                serverLogUrl: 'tankionline.com/logcollector/'
+            };
+
+            //        if (navigator.userAgent.toLowerCase().indexOf('firefox') > -1) {
+            if (false) {
+                //flashvars['noswfaddress']=true; // только для FF
+                flashvars['preloadbattleresources'] = true; // только для FF
+                flashvars['baseurl'] = SWFAddress.getBaseURL();
+                flashvars['hashparams'] = SWFAddress.getValue().replace('&', '|');
+            }
+
+            jQuery.extend(flashvars, getParams(1));
+            jQuery.extend(flashvars, getHashParams(1));
+
+            var args = Cookie.read('TNK_args').replace('?', '').replace('#', '');
+
+            var tmp = new Array();
+            var tmp2 = new Array();
+            if (args != '') {
+                tmp = args.split('&');
+                for (var i = 0; i < tmp.length; i++) {
+                    tmp2 = tmp[i].split('=');
+                    if (flashvars[tmp2[0]] == undefined) {
+                        flashvars[tmp2[0]] = tmp2[1];
+                    }
+                }
+            }
+            Cookie.remove('TNK_args', '/', '.tankionline.com');
+            getStat();
+            var attributes = {
+                id: 'TANKI',
+                bgcolor: '#23211F'
+            };
+
+            TOembedSWF.init("/AlternativaLoader.swf?v=31", "AlternativaLoader", "100%", "100%", flashvars, params, attributes);
+
+
+            var _gaq = _gaq || [];
+            _gaq.push(['_setAccount', 'UA-2354052-9']);
+            _gaq.push(['_setDomainName', 'tankionline.com']);
+            _gaq.push(['_trackPageview', '/battle.html']);
+            _gaq.push(['_setVisitorCookieTimeout', 10368000000]); //120 days
+            setTimeout('_gaq.push([\'_trackEvent\', \'NoBounce\', \'Over 15 seconds\'])', 15000);
+            (function () {
+                var ga = document.createElement('script');
+                ga.type = 'text/javascript';
+                ga.async = true;
+                ga.src = ('https:' == document.location.protocol ? 'https://' : '//') + 'stats.g.doubleclick.net/dc.js';
+                //ga.src = ('https:' == document.location.protocol ? 'https://ssl' : '//www') + '.google-analytics.com/ga.js';
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(ga, s);
+            })();
+            jQuery(document).ready(function () {
+                var canvas = document.createElement('canvas');
+                if (canvas.getContext('webgl', {alpha: false, antialias: true})) {
+                    _gaq.push(['_trackEvent', "WebGL", "Enabled"]);
+                } else {
+                    _gaq.push(['_trackEvent', "WebGL", "Disabled"]);
+                }
+                Cookie.write('TNK_Flash', true, 60 * 60 * 24 * 365, '/', '.tankionline.com');
+            });
+    </script>
+</head>
+<body>
+<div id="AlternativaLoader">
+</div>
+<script>
+    (function () {
+        gapi.load("auth2", function() {
+            gapi.auth2.init({
+                client_id: "156495950351-9vvpk8ubf4udrdbrvsma33n01gqm484d.apps.googleusercontent.com"
+            });
+        });
+    })();
+
+    function onGoogleButtonClicked() {
+            gapi.auth2.getAuthInstance().signIn().then(function (user) {
+                document.getElementById("TANKI").onGoogleTokenReceived(user.getAuthResponse().id_token);
+            });
+    }
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function (d, w, c) {
+        (w[c] = w[c] || []).push(function () {
+            try {
+                w.yaCounter10288858 = new Ya.Metrika({
+                    id: 10288858,
+                    clickmap: false,
+                    trackLinks: false,
+                    accurateTrackBounce: true
+                });
+            } catch (e) {
+            }
+        });
+
+        var n = d.getElementsByTagName("script")[0],
+            s = d.createElement("script"),
+            f = function () {
+                n.parentNode.insertBefore(s, n);
+            };
+        s.type = "text/javascript";
+        s.async = true;
+        s.src = "https://mc.yandex.ru/metrika/watch.js";
+
+        if (w.opera == "[object Opera]") {
+            d.addEventListener("DOMContentLoaded", f, false);
+        } else {
+            f();
+        }
+    })(document, window, "yandex_metrika_callbacks");
+
+</script>
+<noscript>
+    <div><img src="https://mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt=""/></div>
+</noscript>
+</body>
+</html>

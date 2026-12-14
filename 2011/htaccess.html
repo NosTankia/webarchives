@@ -1,0 +1,12 @@
+Options +FollowSymLinks
+RewriteEngine On
+
+<IfModule mod_rewrite.c>
+
+	# Страницы пользовательских ошибок
+	ErrorDocument 404 ru/404/index.html
+
+	# 301 Redirect
+	Redirect 301 index.html	ru/index.html
+
+</IfModule>

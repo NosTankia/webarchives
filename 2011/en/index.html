@@ -1,0 +1,307 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="//www.w3.org/1999/xhtml" dir="ltr" lang="en-US" xmlns:fb="//www.facebook.com/2008/fbml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+		<title> Tanki Online &#8211; Massively Multiplayer Online Action Game</title>
+		<link rel="pingback" href="xmlrpc.php"/>
+		<link href="wp-content/themes/tanki/css/all.css?v3" rel="stylesheet" type="text/css" media="all"/>
+		<!--[if lt IE 7]>
+			<style type="text/css" media="screen">@import "wp-content/themes/tanki/css/ie.css";</style>
+			<script type="text/javascript" src="wp-content/themes/tanki/js/png-fix.js"></script>
+		<![endif]-->
+    <script type="text/javascript" src="../js/jquery.min.js"></script>
+		<script type="text/javascript">
+      jQuery(document).ready(function(){
+        jQuery('.iconlink').hover(function(){
+          jQuery(this).parent().addClass('hover');
+        },
+        function(){
+          jQuery(this).parent().removeClass('hover');
+        });
+      });
+
+			var lang="en";
+			var barNormal="wp-content/themes/tanki/images/item1.gif";
+			var barOver="wp-content/themes/tanki/images/item1-over.gif";
+			var barOff="wp-content/themes/tanki/images/item1-off.gif";
+
+			var stat = {"total":4316388,"nodes":{"c13.tankionline.com":{"load":"50","online":13,"inbattles":8},"c10.tankionline.com":{"load":"50","online":17,"inbattles":5},"c12.tankionline.com":{"load":"50","online":63,"inbattles":36},"c9.tankionline.com":{"load":"50","online":16,"inbattles":9},"c2.tankionline.com":{"load":"50","online":871,"inbattles":614},"c4.tankionline.com":{"load":"50","online":46,"inbattles":23},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c5.tankionline.com":{"load":"50","online":24,"inbattles":11},"c11.tankionline.com":{"load":"50","online":15,"inbattles":8},"c8.tankionline.com":{"load":"50","online":19,"inbattles":9},"c1.tankionline.com":{"load":"50","online":1197,"inbattles":895},"c7.tankionline.com":{"load":"50","online":36,"inbattles":23},"c14.tankionline.com":{"load":"50","online":5,"inbattles":1},"c3.tankionline.com":{"load":"50","online":108,"inbattles":79},"c6.tankionline.com":{"load":"50","online":17,"inbattles":9}}};
+		</script>
+		<script type="text/javascript" src="../site.js?v11"></script>
+
+<link rel="alternate" type="application/rss+xml" title="Tanki Online - Massively Multiplayer Online Action Game » Feed" href="feed/"/>
+<link rel="alternate" type="application/rss+xml" title="Tanki Online - Massively Multiplayer Online Action Game » Comments Feed" href="comments/feed/"/>
+<link rel="stylesheet" id="contact-form-7-css" href="wp-content/plugins/contact-form-7/styles.css?ver=2.3.1" type="text/css" media="all"/>
+<script type="text/javascript" src="wp-includes/js/jquery/jquery.js?ver=1.3.2"></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="xmlrpc.php?rsd"/>
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="wp-includes/wlwmanifest.xml"/> 
+<link rel="index" title="Tanki Online - Massively Multiplayer Online Action Game" href="/"/>
+<meta name="generator" content="WordPress 2.9.2"/>
+	</head>
+	<body>
+		<div id="main">
+			<div id="header">
+									<div style="position:absolute; top:0; left:0px; z-index:1;">
+  <a href="https://web.archive.org/web/20110902015442///www.thefwa.com/site/tanki-online" target="_blank"><img src="wp-content/themes/tanki/images/DayTopLeft.png" border="0"/></a>
+  </div>
+				<div class="header">
+					<ul class="icons">
+											<li><img src="wp-content/themes/tanki/images/ico01.gif" alt="en"/></li>
+											<li><a href="../ru/"><img src="wp-content/themes/tanki/images/ico02.gif" alt="ru"/></a></li>
+
+						<!--li><a href="//3dtank.com"><img src="wp-content/themes/tanki/images/ico03.gif" alt="ico" /></a></li-->
+
+					</ul>
+					<ul id="menu">
+						<li><a href="game/" class="btn-about" title="About game">About game</a></li>
+						<li><a href="howtostart/" class="btn-begin" title="How to play">How to play</a></li>
+						<!--<li><a href="articles/" class="btn-article" title="Articles">Articles</a></li>-->
+						<!--<li><a href="#" class="btn-blog" title="Blog">Blog</p></li>-->
+						<li><a href="forum/" class="btn-forum" title="Forum">Forum</a></li>
+					</ul>
+					<h1 class="logo"><a href="/">Tanki Online</a></h1>
+					<div class="info">
+						<div class="server">
+							<div class="btn-not">Not available</div>
+							<a href="../battle-en1.html" id="startButton" class="btn">Start</a>
+							<div class="item">
+								<strong class="title">server</strong>
+								<div class="part">
+									<div id="currentServer" onclick="showServerList(this);">
+										<span>1</span>
+										<ul>
+											<li><img src="wp-content/themes/tanki/images/item1-over.gif" alt=""/></li>
+											<li><img src="wp-content/themes/tanki/images/item1.gif" alt=""/></li>
+											<li><img src="wp-content/themes/tanki/images/item1.gif" alt=""/></li>
+											<li><img src="wp-content/themes/tanki/images/item1.gif" alt=""/></li>
+										</ul>
+										<a href="#" class="play players"></a>
+									</div>
+									<table id="serversList">
+									</table>
+								</div>
+							</div>
+						</div>
+						<div class="all">
+							<ul>
+								<li>
+									<strong class="text-all">Total players</strong>
+									<p id="statTotal"></p>
+								</li>
+								<li>
+									<strong class="text-online">Online</strong>
+									<p id="statOnline"></p>
+								</li>
+								<li>
+									<strong class="text-battle">In battles</strong>
+									<p id="statInBattles"></p>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="holder">
+					<strong class="slogan">Massively Multiplayer Online Action Game</strong>
+					<div class="box">
+						<div class="t">&nbsp;</div>
+						<div class="c">
+							<div class="text">
+								<p>Tanki Online &#151; first multiplayer 3D-action on Flash. Participate in furious battles &#151; destroy enemy tanks, help your team, advance your tank, make your military career! Wide choice of ammunition, several game modes and real players only. </p>
+							</div>
+						</div>
+						<div class="b">&nbsp;</div>
+					</div>
+				</div>
+			</div>
+
+<div id="content">
+  <div class="content">
+    <div class="video-box" style="margin-top:0px;">
+      <!--<h2>Game video</h2><br>-->
+
+      <div class="photo" align="center" valign="middle">
+        <object width="584" height="357"><param name="movie" value="//www.youtube.com/v/Hxw3U42IPr8&amp;hl=en_EN&amp;fs=1&amp;rel=0&amp;color1=0x261e1a&amp;color2=0x261e1a"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="//www.youtube.com/v/Hxw3U42IPr8&amp;hl=en_EN&amp;fs=1&amp;rel=0&amp;color1=0x261e1a&amp;color2=0x261e1a" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="584" height="357"></embed></object>
+      </div>
+    </div>
+    <div class="social-cont">
+      <div class="social facebook">
+        <iframe src="//www.facebook.com/plugins/like.php?locale=en_US&amp;href=http%3A%2F%2Fwww.facebook.com%2FTankiOnline.en&amp;layout=button_count&amp;show_faces=true&amp;width=160&amp;action=like&amp;colorscheme=light&amp;height=21" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:75px; height:21px;" allowtransparency="true"></iframe>
+      </div>
+      <div class="social twitter">
+        <a href="//twitter.com/share" class="twitter-share-button" data-url="//tankionline.com/en/" data-count="horizontal" data-via="tankionline_en">Tweet</a>
+        <script type="text/javascript" src="//platform.twitter.com/widgets.js"></script>
+      </div>
+      <div class="social plusone">
+        <script type="text/javascript" src="https://apis.google.com/js/plusone.js">{lang: 'en'}</script>
+        <g:plusone size="medium" href="/"></g:plusone>
+      </div>
+    </div>
+    <div class="screen-box">
+      <h2 style="padding-bottom:8px;">Screenshots</h2>
+      <ul>
+        <li><a href="wp-content/themes/tanki/images/scr/scr01.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_1.jpg" alt=""/></a></li>
+        <li><a href="wp-content/themes/tanki/images/scr/scr08.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_8.jpg" alt=""/></a></li>
+        <li><a href="wp-content/themes/tanki/images/scr/scr03.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_3.jpg" alt=""/></a></li>
+        <li><a href="wp-content/themes/tanki/images/scr/scr07.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_7.jpg" alt=""/></a></li>
+        <li><a href="wp-content/themes/tanki/images/scr/scr05.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_5.jpg" alt=""/></a></li>
+        <li><a href="wp-content/themes/tanki/images/scr/scr06.jpg" target="_new"><img src="wp-content/themes/tanki/images/scr/scr_6.jpg" alt=""/></a></li>
+      </ul>
+    </div>
+    <div class="boxes" style="margin: 20px 0 0 !important;">
+            <div class="social2">
+        <div class="social2-box">
+                      <span class="iconset twitter  left">
+              <a href="//twitter.com/#!/tankionline_en" class="iconlink">Follow us on Twitter</a>
+            </span>
+                        <span class="iconset facebook ">
+              <a href="//www.facebook.com/TankiOnline.en" class="iconlink">Join us on Facebook</a>
+            </span>
+                    </div>
+      </div>
+
+      <!--<div class="graphic-box">
+        <
+      </div>-->
+      <!--<div class="box klan">
+        <h2>Clans</h2>
+        <ul class="pic-list">
+          <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic01.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/1300.page">Black knives</a></p>
+          </li>
+          <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic02.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/971.page">42nd Tank Division (TD42)</a></p>
+          </li>
+          <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic03.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/2974.page">WTF</a></p>
+          </li>
+                                                                                                <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic06.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/1478.page">Отцы</a></p>
+          </li>
+          <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic04.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/3056.page">Orkz</a></p>
+          </li>
+          <li>
+            <div class="pic">
+              <img src="wp-content/themes/tanki/images/pic05.jpg" alt="" />
+            </div>
+            <p><a href="//forum.tankionline.com/posts/list/965.page">Kolhoz</a></p>
+          </li>
+        </ul>
+      </div>-->
+    </div>
+  </div>
+  <div class="sidebar">
+
+            <!--<div class="ad"><img src="wp-content/themes/tanki/images/pad_6_eng.jpg" alt="" /></div>
+            <div class="ad"><a href="//forum.tankionline.com/posts/list/54059.page"><img src="wp-content/themes/tanki/images/pad_10_eng.jpg" alt="" /></a></div>-->
+        <div class="news-box" style="margin: 0">
+      <h2>News</h2>          <div class="item">
+            <em class="date">01.09.2011 </em>
+            <p><table border="0">
+<tbody>
+<tr>
+<td valign="top"><img class="alignright size-full wp-image-2664" src="../ru/wp-content/uploads/2011/01/update.png" alt="" width="70" height="70"/></td>
+<td style="padding-left: 10px;" valign="top">Dear players, congratulations on the start of autumn and yet another Tanki Online update. It is now possible make payments for crystals through PayPal and a few other corrections &#8211; for more details read the <a href="https://web.archive.org/web/20110902015442///forum.tankionline.com/posts/list/1233.page#11357" target="_blank">&#8220;Update&#8221;</a>.</td>
+</tr>
+</tbody>
+</table>
+</p>
+          </div>
+                    <div class="item">
+            <em class="date">01.09.2011 </em>
+            <p><table border="0">
+<tbody>
+<tr>
+<td valign="top"><img class="alignright size-full wp-image-2664" src="../ru/wp-content/uploads/2011/08/lucky_new1.png" alt="" width="70" height="70"/></td>
+<td style="padding-left: 10px;" valign="top">Happiness is sometimes embodied in quite specific things. For example, a tablet computer, communicators and other useful devices, which go to lucky players on the basis of the competition &#8220;Lucky tankman.&#8221; To know how it all went on, ended and the prize draw, <a href="https://web.archive.org/web/20110902015442///www.youtube.com/watch?v=WDVp1h9t2HQ" target="_blank">watch the video</a> and read in the <a href="https://web.archive.org/web/20110902015442///forum.tankionline.com/posts/list/64255.page" target="_blank">forum</a>.</td>
+</tr>
+</tbody>
+</table>
+</p>
+          </div>
+                    <div class="item">
+            <em class="date">30.08.2011 </em>
+            <p><table border="0">
+<tbody>
+<tr>
+<td valign="top"><img class="alignnone size-full wp-image-782" src="wp-content/uploads/2011/08/skidka.png" alt="" width="70" height="70"/></td>
+<p><span id="__caret"><span> </span></span></p>
+<td style="padding-left: 10px;" valign="top">Tankmen, this is the time to buy crystals at a discount! From 10:00 (UTC +4) the 30th of August till 16:00 (UTC +4) of 2nd of September, you can buy crystals 20% cheaper paying with credit cards in ChronoPay system. Read more in the <a href="https://web.archive.org/web/20110902015442///forum.tankionline.com/posts/list/66751.page" target="_blank">forum</a>.</td>
+</tr>
+</tbody>
+</table>
+</p>
+          </div>
+              </div>
+    <!--
+    <div class="view-box">
+    -->
+    <div class="boxes">
+      <div class="box important">
+        <h2>Shedule of servers load</h2>
+        <div class="photo">
+          <div class="holder">
+            <object width="263" height="167"><param name="movie" value="../ru/graphic.swf"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="../ru/graphic.swf" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="false" menu="false" width="263" height="167"></embed></object>
+          </div>
+        </div>
+        <center><table border="0">
+            <tr><td><a href="plans/"><img src="wp-content/themes/tanki/images/icon_plan.png" alt=""/></a></td><td width="180"><a href="plans/">In the pipeline</a></td></tr>
+          </table></center>
+          <!--<tr><td><a href="change_nick/"><img src="wp-content/themes/tanki/images/icon_change.png" alt="" /></a></td><td width=180><a href="plans/">Roadmap</a><br>Future of game</td></tr>
+          </table></center>-->
+
+      </div>
+    </div>
+
+  </div>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+			<div id="footer">
+				<div class="footer">
+					<div class="holder">
+						<div class="copy">
+							<p>&copy; Tanki Online LLC 2010-2011. All rights reserved.<br>E-mail support: <a href="mailto:help@tankionline.com">help@tankionline.com</a></p>
+							<ul><li><a href="partnership/">Partnership</a></li>
+								<li><a href="presskit.zip">Tanki Online Presskit</a></li>
+							</ul>
+						</div>
+						<div class="item">
+							<a href="//alternativaplatform.com/" class="logotype">alternativaplatforma</a>
+							<p><a href="//alternativaplatform.com/">AlternativaPlatform</a> &#151; creates and supports innovative tech solutions for browsers game developers around the globe.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script type="text/javascript" src="wp-includes/js/jquery/jquery.form.js?ver=2.02m"></script>
+<script type="text/javascript" src="wp-content/plugins/contact-form-7/scripts.js?ver=2.3.1"></script>
+				
+	</body>
+</html>

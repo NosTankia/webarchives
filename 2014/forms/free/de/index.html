@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Anfrage an den Kundendienst von "Tanki Online"</title>
+    <script>
+      var _global = {};
+      _global.badMyCaptcha = 'Dies ist eine Pflichtangabe';
+      _global.username = false;
+      _global.lang = 'de';
+    </script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=10,chrome=1">
+    <link href='//fonts.googleapis.com/css?family=PT+Sans:400,700&subset=latin,cyrillic' rel='stylesheet' type='text/css'>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" type="image/ico" href="/favicon.ico" />
+    <link rel='stylesheet' href='../../css/reset.css' type='text/css' media='all' />
+    <link rel='stylesheet' href='../../css/default.css?vv=1908202203' type='text/css' media='all'/>
+    <link href="../../jquery-ui/jquery-ui.min.css" rel="stylesheet">
+    <script src='//www.google.com/recaptcha/api.js?hl=de'></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery-form-validator/2.2.43/jquery.form-validator.min.js"></script>
+    <script src="../../jquery-ui/jquery-ui.min.js"></script>
+    <script src="../../jquery-ui/datepicker.de.js"></script>
+    <script src="../js/common.js?v=1908202203"></script>
+  </head>
+  <body class="de">
+    <div class="logo">
+      <img src="../../images/logon.png" />
+    </div>
+    <div class="container">
+      <div class="text clearfix">
+        <h1>Anfrage an den Kundendienst von "Tanki Online"</h1>
+                  <form action="./" method="POST" class="auth" enctype="multipart/form-data" id="form">
+            <div class="clearfix">
+              <input type="hidden" name="action" value="submit"/>
+              <input type="hidden" name="ip" id="ip" value=""/>
+              <input type="hidden" name="hostname" id="hostname" value=""/>
+              <input type="hidden" name="city" id="city" value=""/>
+              <input type="hidden" name="region" id="region" value=""/>
+              <input type="hidden" name="country" id="country" value=""/>
+              <input type="hidden" name="org" id="org" value=""/>
+              <input type="hidden" name="username_status" id="username_status" value=""/>
+              <table class="column">
+                <tr>
+                  <td class="head">
+                    Wie ist Ihr Benutzername?<sup>*</sup>
+                  </td>
+                  <td class="head">
+                    Melden Sie bitte Ihre aktuelle E-Mail-Adresse<sup>*</sup>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="text" class="input" name="login" id='username' value=""
+                           data-validation="length required"
+                           data-validation-length="min3"
+                           data-validation-error-msg="Dies ist eine Pflichtangabe"
+                           data-validation-error-msg-required="Dies ist eine Pflichtangabe"
+                           data-sanitize="trim" />
+                    <div class="success" id="username_ok" style="display:none;">Benutzername ist korrekt</div>
+                    <div class="warning" id="username_not_ok" style="display:none;">Benutzername ist inkorrekt</div>
+                  </td>
+                  <td>
+                    <div>
+                      <input type="text" class="input" name="email" value=""
+                             data-validation-length="min4"
+                             data-validation="email required length"
+                             data-validation-error-msg="Geben Sie bitte die korrekte E-Mail-Adresse an"
+                             data-validation-error-msg-required="Geben Sie bitte die korrekte E-Mail-Adresse an" />
+                    </div>
+                    <div class="comment"><p>Wichtig! Machen Sie sich bitte sicher, dass die angegebene E-Mail-Adresse korrekt und aktuell ist.<br>Sobald Ihre Anfrage bearbeitet ist, wird die Benachrichtigung nämlich an diese E-Mail-Adresse zugeschickt.</p></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="head" colspan="2" class="colspan">
+                    Beschreiben Sie bitte Ihr Problem hochdetailliert und legen Sie bitte Screenshots von Ihrem Problem (nach Möglichkeit) bei<sup>*</sup>
+                  </td>
+                </tr>
+                <tr>
+                  <td colspan="2" class="colspan">
+                    <div>
+                      <textarea name="other" class="input textarea_wide"
+                                data-validation="required length"
+                                data-validation-length="min10"
+                                data-validation-error-msg="Dies ist eine Pflichtangabe"
+                                data-validation-error-msg-required="Dies ist eine Pflichtangabe"></textarea>
+                    </div>
+                    <div class="comment"><p>Wichtig! Je ausführlicher Sie das Problem beschreiben, desto schneller wird Ihre Anfrage bearbeitet.</p></div>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="head">
+                    Bestätigen Sie bitte, dass Sie kein Roboter sind<sup>*</sup>
+                  </td>
+                  <td class="head">
+                    Legen Sie bitte Ihre Screenshots bei.                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="g-recaptcha"
+                         data-theme="dark"
+                         data-sitekey="6LeV5AITAAAAAI3U1V8jsU-bsPuSqjKa4th1Zy7a"
+                         data-callback="verifyCallback"
+                         data-expired-callback="expiredCallback"
+                         id='captcha_container'></div>
+                    <input type="hidden" value="" name="captcha_hidden" id="captcha_hidden"
+                           data-validation="my_captcha required"
+                           data-validation-error-msg="Dies ist eine Pflichtangabe"
+                           data-validation-error-msg-required="Dies ist eine Pflichtangabe"
+                           data-validation-error-msg-container="#captcha_error" />
+                    <div id='captcha_error'></div>
+                  </td>
+                  <td>
+                    <div style="position: relative;">
+                      <div class="icon_holder icon_file" id='file_icon'><span class="ui-icon ui-icon-circle-close"></span></div>
+                      <input type="file" name="screens[]" class="input" multiple="multiple" id='file' accept="image/*"
+                             data-validation="mime size"
+                             data-validation-allowing="jpg, png, gif"
+                             data-validation-max-size="2M"
+                             data-validation-error-msg="Hochgeladene Dateien entsprechen den Anforderungen nicht" />
+                    </div>
+                    <div class="comment"><p>Sie können JPG-, PNG- oder GIF-Dateien hochladen.<br>Maximale Dateigröße ist 2 Mb.</p></div>
+                  </td>
+                </tr>
+              </table>
+
+            </div>
+
+            <p class="comment"><sup>*</sup> erforderliche Angaben</p>
+                        <div class="clearfix">
+              <input type="submit" id="button" class="button enabled" value="Absenden"  />
+            </div>
+          </form>
+                </div>
+    </div>
+  <noindex>
+    <div style="display:none;"><script type="text/javascript">
+      var _gaq = _gaq || [];
+      _gaq.push(['_setAccount', 'UA-2354052-9']);
+      _gaq.push(['_setDomainName', 'tankionline.com']);
+      _gaq.push(['_trackPageview', '/free.html']);
+      _gaq.push(['_setVisitorCookieTimeout', 10368000000]); //120 days
+      setTimeout('_gaq.push([\'_trackEvent\', \'NoBounce\', \'Over 15 seconds\'])', 15000);
+      (function () {
+        var ga = document.createElement('script');
+        ga.type = 'text/javascript';
+        ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://' : '//') + 'stats.g.doubleclick.net/dc.js';
+        var s = document.getElementsByTagName('script')[0];
+        s.parentNode.insertBefore(ga, s);
+      })();
+
+      (function (w, c) {
+        (w[c] = w[c] || []).push(function () {
+          try {
+            w.yaCounter10288858 = new Ya.Metrika({id: 10288858, enableAll: true, trackHash: true, webvisor: true});
+          } catch (e) {
+          }
+        });
+      })(window, "yandex_metrika_callbacks");
+      </script></div>
+    <script src="//mc.yandex.ru/metrika/watch.js" defer="defer"></script>
+    <noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  </noindex>
+
+</body>
+</html>

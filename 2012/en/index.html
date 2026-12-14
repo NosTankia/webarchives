@@ -1,0 +1,486 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+     ______        __    _   ____       ___
+    /_  __/  ___  / /__ (_) / __ \___  / (_)__  ___
+     / / _ `/ _ \/  '_// / / /_/ / _ \/ / / _ \/ -_)
+    /_/\_,_/_//_/_/\_\/_/  \____/_//_/_/_/_//_/\__/
+      First multiplayer 3D-action on Flash
+
+    While you watching the sources your enemy is buying a new tank!
+
+-->
+<html xmlns="//www.w3.org/1999/xhtml" dir="ltr" lang="en-US" xmlns:fb="//www.facebook.com/2008/fbml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta type="description" content="Massively Multiplayer Online Action Game"/>
+    <title> Tanki Online &#8211; Free MMO game</title>
+    <link rel="pingback" href="xmlrpc.php"/>
+    <link href="wp-content/themes/tanki_new/css/all.css?v=29" rel="stylesheet" type="text/css" media="all"/>
+    <!--[if lt IE 8]>
+      <style type="text/css" media="screen">@import "wp-content/themes/tanki_new/css/ie.css";</style>
+      <script type="text/javascript" src="wp-content/themes/tanki_new/js/png-fix.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+      if ((self.parent && !(self.parent===self)) && (self.parent.frames.length != 0)){
+        self.parent.location = document.location;
+      }
+      var lang="en";
+      var barNormal="wp-content/themes/tanki_new/images/item1.gif";
+      var barOver="wp-content/themes/tanki_new/images/item1-over.gif";
+      var barOff="wp-content/themes/tanki_new/images/item1-off.gif";
+      /*var stat  = {"total":14381972,"nodes":{}};*/
+      var stat = {"total":14878104,"nodes":{"c13.tankionline.com":{"load":"50","online":1649,"inbattles":1228},"c24.tankionline.com":{"load":"50","online":54,"inbattles":32},"c10.tankionline.com":{"load":"50","online":2174,"inbattles":1467},"c20.tankionline.com":{"load":"50","online":221,"inbattles":138},"c21.tankionline.com":{"load":"50","online":144,"inbattles":91},"c15.tankionline.com":{"load":"50","online":1549,"inbattles":1237},"c16.tankionline.com":{"load":"50","online":1826,"inbattles":1250},"c12.tankionline.com":{"load":"50","online":2076,"inbattles":1474},"c25.tankionline.com":{"load":"50","online":92,"inbattles":50},"c9.tankionline.com":{"load":"50","online":2033,"inbattles":1356},"c19.tankionline.com":{"load":"50","online":243,"inbattles":143},"c2.tankionline.com":{"load":"50","online":2430,"inbattles":1725},"c4.tankionline.com":{"load":"50","online":2219,"inbattles":1244},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c11.tankionline.com":{"load":"50","online":1859,"inbattles":1320},"c23.tankionline.com":{"load":"50","online":71,"inbattles":40},"c18.tankionline.com":{"load":"50","online":255,"inbattles":152},"c8.tankionline.com":{"load":"50","online":1989,"inbattles":1325},"c1.tankionline.com":{"load":"50","online":2471,"inbattles":1397},"c26.tankionline.com":{"load":"50","online":543,"inbattles":381},"c7.tankionline.com":{"load":"50","online":1852,"inbattles":1192},"c17.tankionline.com":{"load":"50","online":320,"inbattles":218},"c14.tankionline.com":{"load":"50","online":1621,"inbattles":1197},"c3.tankionline.com":{"load":"50","online":2645,"inbattles":1732},"c6.tankionline.com":{"load":"50","online":2095,"inbattles":1191},"c22.tankionline.com":{"load":"50","online":94,"inbattles":52}}};
+    </script>
+    <script type="text/javascript" src="../js/jquery.min.js"></script>
+    <script type="text/javascript" src="../site.js?v=20"></script>
+    <script type="text/javascript" src="wp-content/themes/tanki_new/js/common.js?v4>"></script>
+    <script type="text/javascript" src="wp-content/themes/tanki_new/js/styled.js?v2"></script>
+        <link rel="stylesheet" id="wp-polls-css" href="wp-content/plugins/wp-polls/polls-css.css?ver=2.50" type="text/css" media="all"/>
+<link rel="stylesheet" id="contact-form-7-css" href="wp-content/plugins/contact-form-7/styles.css?ver=3.0" type="text/css" media="all"/>
+<script type="text/javascript" src="wp-includes/js/l10n.js?ver=20101110"></script>
+<script type="text/javascript" src="wp-includes/js/jquery/jquery.js?ver=1.6.1"></script>
+<style type="text/css">
+.wp-polls .pollbar {
+	margin: 1px;
+	font-size: -2px;
+	line-height: 0px;
+	height: 0px;
+	background-image: url('wp-content/plugins/wp-polls/images/tanki/pollbg.gif');
+}
+</style>
+  </head>
+  <body class="home">
+  <div id="main" class="summer">
+      <div id="header">
+        <div class="header">
+          <ul class="icons">
+            <li><img src="wp-content/themes/tanki_new/images/ico01.gif" alt="EN"/></li>
+            <li><a href="../ru/"><img src="wp-content/themes/tanki_new/images/ico02.gif" alt="RU"/></a></li>
+            <li><a href="../de/"><img src="wp-content/themes/tanki_new/images/ico05.gif" alt="DE"/></a></li>
+
+          </ul>
+          <ul id="menu">
+            <li><a href="howtostart/" title="Help" class="btn-help">Help</a></li>
+            <li><a href="community/" title="Community" class="btn-community">Community</a></li>
+            <li><a href="forum/" title="Forum" class="btn-forum">Forum</a></li>
+            <li><a href="game/" title="About" class="btn-game">About</a></li>
+            <li><a href="plans/" title="In development" class="btn-plans">In development</a></li>
+          </ul>
+          <h1 class="logo"><a href="">Tanki Online</a></h1>
+          <div class="info">
+            <div class="server">
+              <div class="btn-not">Not available</div>
+              <a href="../battle-en1.html" id="startButton" class="btn">Start</a>
+              <div class="item">
+                <strong class="title">server</strong>
+                <div class="part">
+                  <div id="currentServer" onclick="showServerList(this);">
+                    <span>1</span>
+                    <ul>
+                      <li><img src="wp-content/themes/tanki_new/images/item1-over.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                      <li><img src="wp-content/themes/tanki_new/images/item1.gif" alt=""/></li>
+                    </ul>
+                    <a href="#" class="play players"></a>
+                  </div>
+                  <table id="serversList">
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="all">
+              <ul>
+                <li>
+                  <strong class="text-all">Total players</strong>
+                  <p id="statTotal"></p>
+                </li>
+                <li>
+                  <strong class="text-online">Online</strong>
+                  <p id="statOnline"></p>
+                </li>
+                <li>
+                  <strong class="text-battle">In battles</strong>
+                  <p id="statInBattles"></p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <script type="text/javascript">
+          delete nodeNames[26];          initServers();
+        </script>
+        <div class="holder">
+          <strong class="slogan">Massively Multiplayer Online Action Game</strong>
+          <div class="box">
+            <div class="t">&nbsp;</div>
+            <div class="c">
+              <div class="text">
+                <p>Tanki Online &#151; first multiplayer 3D-action on Flash. Participate in furious battles &#151; destroy enemy tanks, help your team, advance your tank, make your military career! Wide choice of ammunition, several game modes and real players only.
+<a href="game/">More</a></p>
+              </div>
+            </div>
+            <div class="b">&nbsp;</div>
+          </div>
+        </div>
+      </div>
+<script type="text/javascript" src="wp-content/themes/tanki_new/js/jquery.colorbox-my.js"></script>
+<script type="text/javascript">
+  var sOnPage  = 3;
+  var sSpeed   = 150;
+  var sStepPX  = 185;
+  var sCurrent = 0;
+  var sTotal   = 21;
+  jQuery(document).ready(function(){
+    SSSliderBind();
+    jQuery("a[rel='gal']").colorbox({
+      opacity: 0.75,
+      scalePhotos: true,
+      width: "1063px",
+      height: "560px",
+      initialWidth: "1063px",
+      initialHeight: "560px",
+      current: false,
+      slideshow: false,
+      slideshowAuto: false,
+      overlayClose: false,
+      loop: false,
+      transition: 'none'
+    });
+  });
+</script>
+
+<div id="content">
+  <div class="content">
+    <div class="topBanner">
+            <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="596" height="88">
+					<param name="movie" value="wp-content/uploads/2012/08/chrome_en.swf"/>
+					<param value="Transparent" name="wmode"/>
+          <param name="flashvars" value="link1=//forum.tankionline.com/posts/list/146003.page"/>
+					<!--[if !IE]>-->
+						<object data="wp-content/uploads/2012/08/chrome_en.swf" width="596" height="88" type="application/x-shockwave-flash">
+							<param value="Transparent" name="wmode"/>
+              <param name="flashvars" value="link1=//forum.tankionline.com/posts/list/146003.page"/>
+						</object>
+					<!--<![endif]-->
+					</object>
+          </div>    <div id="sWrapper">
+      <div id="scont">
+        <a id="prev">««</a>
+        <a id="next">»»</a>
+        <div id="screens" style="width:3890px; margin-right: 5px;">
+                      <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/19.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/19.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/11.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/11.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/13.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/13.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/10.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/10.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/20.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/20.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/05.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/05.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/15.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/15.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/03.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/03.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/04.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/04.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/17.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/17.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/14.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/14.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/06.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/06.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/12.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/12.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/01.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/01.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/21.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/21.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/18.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/18.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/16.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/16.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/09.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/09.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/02.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/02.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/07.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/07.jpg" alt=""/></a>
+            </span>
+                        <span class="screen">
+              <a href="wp-content/themes/tanki_new/images/screenshots/big/08.jpg" rel="gal"><img src="wp-content/themes/tanki_new/images/screenshots/small/08.jpg" alt=""/></a>
+            </span>
+                    </div>
+      </div>
+    </div>
+    <div class="video-box">
+
+      <div class="photo" align="center" valign="middle">
+        <iframe width="587" height="368" src="//www.youtube.com/embed/n7wtxEYHyEI?rel=0&amp;wmode=opaque&amp;vq=hd1080&amp;autoplay=0" frameborder="0" allowfullscreen></iframe>        
+              </div>
+    </div>
+
+    <div class="boxes">
+      <div class="box important">
+        <h2>Shedule of servers load</h2>
+        <div class="photo">
+          <div class="holder">
+            <object width="263" height="167"><param name="movie" value="/ru/graphic.swf"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="../ru/graphic.swf" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="false" menu="false" width="263" height="167"></embed></object>
+          </div>
+        </div>
+      </div>
+      <div class="community">
+        <h2>Community</h2>
+        <div id="cBannerHolder">
+          <div class="cBanner"><a rel="nofollow" onclick="SMWPBannerizeJavascript.incrementClickCount(1)" target="_blank" href="//forum.tankionline.com/forums/show/43.page"><img width="250" height="253" alt="Join a clan!" src="wp-content/uploads/2012/03/clan_en.jpg"/></a></div>        </div>
+      </div>
+      <div class="clear"></div>
+            <div class="social2">
+        <h2>Official communities</h2>
+        <div class="social2-box">
+                      <span class="iconset twitter  left">
+              <a href="//twitter.com/#!/tankionline_en" class="iconlink">Follow us on Twitter</a>
+            </span>
+                        <span class="iconset facebook ">
+              <a href="//www.facebook.com/TankiOnline.en" class="iconlink">Join us on Facebook</a>
+            </span>
+                    </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="sidebar">
+    <div id="social_container">
+      <div class="social facebook">
+        <iframe src="//www.facebook.com/plugins/like.php?locale=en_US&amp;href=http%3A%2F%2Fwww.facebook.com%2FTankiOnline.en&amp;layout=button_count&amp;show_faces=true&amp;width=160&amp;action=like&amp;colorscheme=light&amp;height=21" scrolling="no" frameborder="0" style="border:none; overflow:hidden; width:75px; height:21px;" allowtransparency="true"></iframe>
+      </div>
+      <div class="social twitter">
+        <a href="//twitter.com/share" class="twitter-share-button" data-url="//tankionline.com/" data-count="horizontal" data-via="tankionline_en">Tweet</a>
+        <script type="text/javascript" src="//platform.twitter.com/widgets.js"></script>
+      </div>
+      <div class="social plusone">
+        <script type="text/javascript" src="https://apis.google.com/js/plusone.js">{lang: 'en'}</script>
+        <g:plusone size="medium" href="//tankionline.com/"></g:plusone>
+      </div>
+    </div>
+    <div class="clear"></div>
+    <div class="news-box">
+                <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="../ru/wp-content/uploads/2011/09/Medals_02.png" alt="Helpers in August"/>
+                  </td>
+                                  <td>
+                  <div class="news-title" style="color:#CC9933;">Helpers in August</div>
+                                    <div class="news-date"><em class="date">04.09.2012</em></div>
+                  <div class="clear">
+
+
+
+School bells are ringing around the world! This means that the last month of summer - August is over. "Tanki Online" announces those who are most active in helping to develop the project in those days. Welcome the top administration helpers in August! Details on the <a href="//forum.tankionline.com/posts/list/137011.page" target="_blank">forum</a>!
+
+
+</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                    <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="wp-content/uploads/2012/04/gazeta.png" alt="Newspaper out!"/>
+                  </td>
+                                  <td>
+                  <div class="news-title" style="color:#CC9933;">Newspaper out!</div>
+                                    <div class="news-date"><em class="date">03.09.2012</em></div>
+                  <div class="clear">
+
+
+<a href="wp-content/uploads/2012/04/gazeta.png"></a>
+Hello Tankmen!
+
+Catch up on the latest stories about clans, dreams and even marriages in the fifth issue of the english community newspaper. Take part in contests and win crystals but for more details visit the <a href="//forum.tankionline.com/forums/show/145.page" target="_blank">forum</a>.
+
+
+
+&nbsp;
+
+&nbsp;</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                  <a href="category/news/" class="readall">Read all news</a>
+                      <h2 class="clear blog">Developers blog</h2>
+                  <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="wp-content/uploads/2011/10/thumb_74943.png" alt="Birthday present"/>
+                  </td>
+                                  <td>
+                  <div class="news-title"><a href="blog/birthday-present/">Birthday present</a></div>
+                  <div class="news-date"><em class="date">28.08.2012</em></div>
+                  <div class="clear">
+
+
+<a href="wp-content/uploads/2011/10/thumb_74943.png"></a>
+Tankmen!
+
+Today we witnessed some team spirit as tankmen gathered to congratulate one of our moderators on his birthday. Everything was recorded on spectator mode for all to see in the video.
+
+
+
+</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                    <div class="item">
+            <table>
+              <tr>
+                                  <td class="news-img">
+                    <img src="wp-content/uploads/2011/10/thumb_73205.png" alt="Tanki Online news blog 15"/>
+                  </td>
+                                  <td>
+                  <div class="news-title"><a href="blog/tanki-online-news-blog-15/">Tanki Online news blog 15</a></div>
+                  <div class="news-date"><em class="date">24.08.2012</em></div>
+                  <div class="clear">
+
+
+<a href="wp-content/uploads/2011/10/thumb_73205.png"></a>
+Hello Tankmen!Its that time of the week again, to catch up on Tanki news! This weeks news blog is filled with interviews from the devs themselves, giving the inside info about the 1.100.0 version which is coming out at the end of August.
+
+
+
+</div>
+                </td>
+              </tr>
+            </table>
+          </div>
+                  <a href="category/blog/" class="readall">Read all posts</a>
+                        <script type="text/javascript">
+            var tnk_wp_polls = {'000__poll': {'cname': 'en_USvoted_67','id': '67', 'vote' : '<div id="polls-67" class="wp-polls">  <form id="polls_form_67" class="wp-polls-form" action="/en/" method="post">   <input type="hidden" name="poll_id" value="67"/>   <p class="pollQuestion">What device do you use to play Tanki Online?</p><div id="polls-67-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-292" name="poll_67" value="292" /> <label for="poll-answer-292">Desktop PC</label></li>   <li><input type="radio" class="styled" id="poll-answer-293" name="poll_67" value="293" /> <label for="poll-answer-293">Notebook, laptop, netbook</label></li>   <li><input type="radio" class="styled" id="poll-answer-294" name="poll_67" value="294" /> <label for="poll-answer-294">Other</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(67);" /></a></p><p class="pollResult"><a href="/en/polls/?poll_id=67" onclick="poll_result(67); return false;">View results</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-67-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> ', 'result' : '<div id="polls-67" class="wp-polls">   <p class="pollQuestion">What device do you use to play Tanki Online?</p><div id="polls-67-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">Desktop PC</div><div rel="52" class="pollbar" style="width: 52%;" title="Desktop PC (52% | 1,802 votes)" ></div><div class="paPV"><div>52%</div><span>1,802 votes</span></div></li>   <li><div class="paT">Notebook, laptop, netbook</div><div rel="41" class="pollbar" style="width: 41%;" title="Notebook, laptop, netbook (41% | 1,437 votes)" ></div><div class="paPV"><div>41%</div><span>1,437 votes</span></div></li>   <li><div class="paT">Other</div><div rel="7" class="pollbar" style="width: 7%;" title="Other (7% | 247 votes)" ></div><div class="paPV"><div>7%</div><span>247 votes</span></div></li>   </ul><p class="totalVotes fl">Total votes: 3,486</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(67); return false;" title="Vote in poll">Vote in the poll</a></p>  </div> </div> <div id="polls-67-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> '}, '001__poll': {'cname': 'en_USvoted_66','id': '66', 'vote' : '<div id="polls-66" class="wp-polls">  <form id="polls_form_66" class="wp-polls-form" action="/en/" method="post">   <input type="hidden" name="poll_id" value="66"/>   <p class="pollQuestion">What is your Internet connection type?</p><div id="polls-66-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-288" name="poll_66" value="288" /> <label for="poll-answer-288">ADSL</label></li>   <li><input type="radio" class="styled" id="poll-answer-289" name="poll_66" value="289" /> <label for="poll-answer-289">Cable</label></li>   <li><input type="radio" class="styled" id="poll-answer-290" name="poll_66" value="290" /> <label for="poll-answer-290">3G</label></li>   <li><input type="radio" class="styled" id="poll-answer-291" name="poll_66" value="291" /> <label for="poll-answer-291">Other</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(66);" /></a></p><p class="pollResult"><a href="/en/polls/?poll_id=66" onclick="poll_result(66); return false;">View results</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-66-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> ', 'result' : '<div id="polls-66" class="wp-polls">   <p class="pollQuestion">What is your Internet connection type?</p><div id="polls-66-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">ADSL</div><div rel="33" class="pollbar" style="width: 33%;" title="ADSL (33% | 1,642 votes)" ></div><div class="paPV"><div>33%</div><span>1,642 votes</span></div></li>   <li><div class="paT">Cable</div><div rel="26" class="pollbar" style="width: 26%;" title="Cable (26% | 1,287 votes)" ></div><div class="paPV"><div>26%</div><span>1,287 votes</span></div></li>   <li><div class="paT">3G</div><div rel="19" class="pollbar" style="width: 19%;" title="3G (19% | 952 votes)" ></div><div class="paPV"><div>19%</div><span>952 votes</span></div></li>   <li><div class="paT">Other</div><div rel="22" class="pollbar" style="width: 22%;" title="Other (22% | 1,085 votes)" ></div><div class="paPV"><div>22%</div><span>1,085 votes</span></div></li>   </ul><p class="totalVotes fl">Total votes: 4,966</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(66); return false;" title="Vote in poll">Vote in the poll</a></p>  </div> </div> <div id="polls-66-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> '}, '002__poll': {'cname': 'en_USvoted_65','id': '65', 'vote' : '<div id="polls-65" class="wp-polls">  <form id="polls_form_65" class="wp-polls-form" action="/en/" method="post">   <input type="hidden" name="poll_id" value="65"/>   <p class="pollQuestion">Do you play in "Battles without supplies"?</p><div id="polls-65-ans" class="wp-polls-ans"><ul class="wp-polls-ul">   <li><input type="radio" class="styled" id="poll-answer-284" name="poll_65" value="284" /> <label for="poll-answer-284">Yes, always</label></li>   <li><input type="radio" class="styled" id="poll-answer-285" name="poll_65" value="285" /> <label for="poll-answer-285">Yes, sometimes</label></li>   <li><input type="radio" class="styled" id="poll-answer-286" name="poll_65" value="286" /> <label for="poll-answer-286">No, I do not play</label></li>   <li><input type="radio" class="styled" id="poll-answer-287" name="poll_65" value="287" /> <label for="poll-answer-287">I do not know what it is</label></li>   </ul><p  class="pollButton"><a name="vote" onclick="poll_vote(65);" /></a></p><p class="pollResult"><a href="/en/polls/?poll_id=65" onclick="poll_result(65); return false;">View results</a></p><div class="clear"></div></div>  </form> </div> <div id="polls-65-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> ', 'result' : '<div id="polls-65" class="wp-polls">   <p class="pollQuestion">Do you play in "Battles without supplies"?</p><div id="polls-65-ans" class="wp-polls-ans"><ul class="wp-polls-ul pollsRes">   <li><div class="paT">Yes, always</div><div rel="18" class="pollbar" style="width: 18%;" title="Yes, always (18% | 824 votes)" ></div><div class="paPV"><div>18%</div><span>824 votes</span></div></li>   <li><div class="paT">Yes, sometimes</div><div rel="33" class="pollbar" style="width: 33%;" title="Yes, sometimes (33% | 1,498 votes)" ></div><div class="paPV"><div>33%</div><span>1,498 votes</span></div></li>   <li><div class="paT">No, I do not play</div><div rel="41" class="pollbar" style="width: 41%;" title="No, I do not play (41% | 1,884 votes)" ></div><div class="paPV"><div>41%</div><span>1,884 votes</span></div></li>   <li><div class="paT">I do not know what it is</div><div rel="7" class="pollbar" style="width: 7%;" title="I do not know what it is (7% | 338 votes)" ></div><div class="paPV"><div>7%</div><span>338 votes</span></div></li>   </ul><p class="totalVotes fl">Total votes: 4,544</p>  <p class="voteInPoll"><a href="#VotePoll" onclick="poll_booth(65); return false;" title="Vote in poll">Vote in the poll</a></p>  </div> </div> <div id="polls-65-loading" class="wp-polls-loading"><img src="wp-content/plugins/wp-polls/images/loading.gif" alt="Loading ..." title="Loading ..." class="wp-polls-image" /><div class="wp-polls-loading-text">Loading ...</div></div> '}};
+            var tnk_cookie_prefix = 'en_USvoted_';
+          </script>
+          <div class="polls-box" id="polls-box">
+            <h2>Polls</h2>
+            <span id="tnk_polls_head"></span>
+            <div id="p-load" style="height:20px;  background: url('wp-content/plugins/wp-polls/images/loading.gif') no-repeat scroll 50% 50% transparent;"></div>
+            <div class="clear"></div>
+            <p class="archiveURL"><a href="polls">View all polls</a></p>          </div>
+          <script type="text/javascript">                
+            jQuery(document).ready(function(){
+              jQuery('#p-load').fadeOut(300, function(){
+                tnk_polls_process();
+                jQuery('#polls-box').find('.wp-polls-ans:first').attr('style', 'display:block').parent().find('.pollQuestion').addClass('active');
+                customInputsF(20);
+                if (bDAMN){      
+                  DD_belatedPNG.fix('*');
+                }
+                polls_slide();
+                jQuery('.wp-polls-ans').each(function(){
+                  reform_ans('#' + jQuery(this).attr("id") + ' > ul > li > div.pollbar');
+                });
+              });
+            });
+          </script>
+              </div>
+  </div>
+</div>
+</div>
+<div id="footer">
+  <div class="footer">
+    <div class="holder">
+      <div class="copy">
+        <p>&copy; Tanki Online LLC 2010-2012. All rights reserved.<br>E-mail support: <a href="mailto:help@tankionline.com">help@tankionline.com</a></p>
+        <ul>
+	  <li><a href="//forum.tankionline.com/posts/list/31764.page" target="_blank">License Agreement</a></li>
+	    <li><a href="//forum.tankionline.com/posts/list/2624.page" target="_blank">Game rules</a></li>
+	   <li><a href="partnership/">Partnership</a></li>
+          <li><a href="presskit.zip">Tanki Online Presskit</a></li>
+        </ul>
+      </div>
+      <div class="item">
+        <a href="//alternativaplatform.com/" class="logotype">alternativaplatforma</a>
+        <p><a href="//alternativaplatform.com/">AlternativaPlatform</a> &#151; creates and supports innovative tech solutions for browsers game developers around the globe.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<script type="text/javascript">
+/* <![CDATA[ */
+var wpBannerizeMainL10n = {
+	ajaxURL: "wp-content/plugins/wp-bannerize/ajax_clickcounter.php"
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="wp-content/plugins/wp-bannerize/js/wp_bannerize_frontend.js?ver=1.4"></script>
+<script type="text/javascript" src="wp-content/plugins/contact-form-7/jquery.form.js?ver=2.52"></script>
+<script type="text/javascript" src="wp-content/plugins/contact-form-7/scripts.js?ver=3.0"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var pollsL10n = {
+	ajax_url: "wp-content/plugins/wp-polls/wp-polls.php",
+	text_wait: "Your last request is still being processed. Please wait a while ...",
+	text_valid: "Please choose a valid poll answer.",
+	text_multiple: "Maximum number of choices allowed: ",
+	show_loading: "1",
+	show_fading: "1"
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="wp-content/plugins/wp-polls/polls-js.js?ver=2.65"></script>
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-2354052-9']);
+  _gaq.push(['_setDomainName', '.tankionline.com']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : '//www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+<!-- Yandex.Metrika counter -->
+<div style="display:none;"><script type="text/javascript">
+  (function(w, c) {
+    (w[c] = w[c] || []).push(function() {
+      try {
+        w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:true});
+      }
+      catch(e) { }
+    });
+  })(window, "yandex_metrika_callbacks");
+  </script></div>
+<script src="//mc.yandex.ru/metrika/watch_visor.js" type="text/javascript" defer="defer"></script>
+<noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt=""/></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>

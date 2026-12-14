@@ -1,0 +1,341 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+     ______        __    _   ____       ___
+    /_  __/  ___  / /__ (_) / __ \___  / (_)__  ___
+     / / _ `/ _ \/  '_// / / /_/ / _ \/ / / _ \/ -_)
+    /_/\_,_/_//_/_/\_\/_/  \____/_//_/_/_/_//_/\__/
+      First multiplayer 3D-action on Flash
+
+    While you are reading this, your enemy is buying a new tank!
+
+-->
+<html xmlns="//www.w3.org/1999/xhtml" dir="ltr" lang="en-US"  xmlns:fb="//www.facebook.com/2008/fbml">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta type="description" content="Massively Multiplayer Online Action Game" />
+    <title>Blog  —   Tanki Online &#8211; Free MMO game</title>
+    <link rel="pingback" href="../../xmlrpc.php" />
+    <link href="../../wp-content/themes/tanki_new/css/all.css?v=22" rel="stylesheet" type="text/css" media="all"/>
+    <!--[if lt IE 8]>
+      <style type="text/css" media="screen">@import "../../wp-content/themes/tanki_new/css/ie.css";</style>
+      <script type="text/javascript" src="../../wp-content/themes/tanki_new/js/png-fix.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+      if ((self.parent && !(self.parent===self)) && (self.parent.frames.length != 0)){
+        self.parent.location = document.location;
+      }
+      var lang="en";
+      var barNormal="../../wp-content/themes/tanki_new/images/item1.gif";
+      var barOver="../../wp-content/themes/tanki_new/images/item1-over.gif";
+      var barOff="../../wp-content/themes/tanki_new/images/item1-off.gif";
+      var stat = {"total":10103628,"nodes":{"c13.tankionline.com":{"load":"50","online":2049,"inbattles":1337},"c24.tankionline.com":{"load":"50","online":1112,"inbattles":725},"c20.tankionline.com":{"load":"50","online":1283,"inbattles":828},"c10.tankionline.com":{"load":"50","online":2077,"inbattles":1283},"c21.tankionline.com":{"load":"50","online":1174,"inbattles":718},"c15.tankionline.com":{"load":"50","online":1853,"inbattles":1224},"c16.tankionline.com":{"load":"50","online":1816,"inbattles":1185},"c12.tankionline.com":{"load":"50","online":1876,"inbattles":1190},"c25.tankionline.com":{"load":"50","online":1101,"inbattles":723},"c19.tankionline.com":{"load":"50","online":1497,"inbattles":1000},"c2.tankionline.com":{"load":"50","online":2989,"inbattles":1685},"c4.tankionline.com":{"load":"50","online":2171,"inbattles":1264},"i1.tankionline.com":{"load":"50","online":0,"inbattles":0},"c5.tankionline.com":{"load":"50","online":1778,"inbattles":996},"c11.tankionline.com":{"load":"50","online":2076,"inbattles":1288},"c23.tankionline.com":{"load":"50","online":1117,"inbattles":723},"c18.tankionline.com":{"load":"50","online":1715,"inbattles":1037},"c8.tankionline.com":{"load":"50","online":2149,"inbattles":1317},"c1.tankionline.com":{"load":"50","online":2523,"inbattles":1260},"c26.tankionline.com":{"load":"50","online":1331,"inbattles":663},"c7.tankionline.com":{"load":"50","online":2010,"inbattles":1297},"c17.tankionline.com":{"load":"50","online":1776,"inbattles":1245},"c14.tankionline.com":{"load":"50","online":1942,"inbattles":1200},"c3.tankionline.com":{"load":"50","online":2463,"inbattles":1308},"c6.tankionline.com":{"load":"50","online":1947,"inbattles":1225},"c22.tankionline.com":{"load":"50","online":1086,"inbattles":639}}};
+    </script>
+    <script type="text/javascript" src="../../../js/jquery.min.js"></script>
+    <script type="text/javascript" src="../../../site.js?v13"></script>
+    <script type="text/javascript" src="../../wp-content/themes/tanki_new/js/common.js?v2>"></script>
+    <script type="text/javascript" src="../../wp-content/themes/tanki_new/js/styled.js?v2"></script>
+        <link rel="alternate" type="application/rss+xml" title="Tanki Online - Free MMO game &raquo; Feed" href="../../feed/" />
+<link rel="alternate" type="application/rss+xml" title="Tanki Online - Free MMO game &raquo; Comments Feed" href="../../comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Tanki Online - Free MMO game &raquo; Blog Category Feed" href="../../category/blog/feed/" />
+<link rel='stylesheet' id='wp-polls-css'  href='../../wp-content/plugins/wp-polls/polls-css.css?ver=2.50' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='../../wp-content/plugins/contact-form-7/styles.css?ver=3.0' type='text/css' media='all' />
+<script type='text/javascript' src='../../wp-includes/js/l10n.js?ver=20101110'></script>
+<script type='text/javascript' src='../../wp-includes/js/jquery/jquery.js?ver=1.6.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="../../xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="../../wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='Tanki Online &#8211; Free MMO game' href='../../' />
+<meta name="generator" content="WordPress 3.2.1" />
+<style type="text/css">
+.wp-polls .pollbar {
+	margin: 1px;
+	font-size: -2px;
+	line-height: 0px;
+	height: 0px;
+	background-image: url('../../wp-content/plugins/wp-polls/images/tanki/pollbg.gif');
+}
+</style>
+  </head>
+  <body class="inner">
+    <div id="main" >
+      <div id="header">
+        <div class="header">
+          <ul class="icons">
+            <li><img src="../../wp-content/themes/tanki_new/images/ico01.gif" alt="ico" /></li>
+            <li><a href="../../../ru/"><img src="../../wp-content/themes/tanki_new/images/ico02.gif" alt="ico" /></a></li>
+            <li><a href="../../../de/"><img src="../../wp-content/themes/tanki_new/images/ico05.gif" alt="ico" /></a></li>
+
+          </ul>
+          <ul id="menu">
+            <li><a href="../../howtostart/" title="Help" class="btn-help">Help</a></li>
+            <li><a href="../../community/" title="Community" class="btn-community">Community</a></li>
+            <li><a href="../../forum/" title="Forum" class="btn-forum">Forum</a></li>
+            <li><a href="../../game/" title="About" class="btn-game">About</a></li>
+            <li><a href="../../plans/" title="In development" class="btn-plans">In development</a></li>
+          </ul>
+          <h1 class="logo"><a href="../../">Tanki Online</a></h1>
+          <div class="info">
+            <div class="server">
+              <div class="btn-not">Not available</div>
+              <a href="../../../battle-en1.html" id="startButton" class="btn">Start</a>
+              <div class="item">
+                <strong class="title">server</strong>
+                <div class="part">
+                  <div id="currentServer" onclick="showServerList(this);">
+                    <span>1</span>
+                    <ul>
+                      <li><img src="../../wp-content/themes/tanki_new/images/item1-over.gif" alt="" /></li>
+                      <li><img src="../../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="../../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                      <li><img src="../../wp-content/themes/tanki_new/images/item1.gif" alt="" /></li>
+                    </ul>
+                    <a href="#" class="play players"></a>
+                  </div>
+                  <table id="serversList">
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div class="all">
+              <ul>
+                <li>
+                  <strong class="text-all">Total players</strong>
+                  <p id="statTotal"></p>
+                </li>
+                <li>
+                  <strong class="text-online">Online</strong>
+                  <p id="statOnline"></p>
+                </li>
+                <li>
+                  <strong class="text-battle">In battles</strong>
+                  <p id="statInBattles"></p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <script type="text/javascript">
+          delete nodeNames[26];          initServers();
+        </script>
+        <div class="holder">
+          <strong class="slogan">Massively Multiplayer Online Action Game</strong>
+          <div class="box">
+            <div class="t">&nbsp;</div>
+            <div class="c">
+              <div class="text">
+                <p>Tanki Online &#151; first multiplayer 3D-action on Flash. Participate in furious battles &#151; destroy enemy tanks, help your team, advance your tank, make your military career! Wide choice of ammunition, several game modes and real players only.
+<a href="../../game/">More</a></p>
+              </div>
+            </div>
+            <div class="b">&nbsp;</div>
+          </div>
+        </div>
+      </div>
+
+<div id="content" >
+  <div class="content">
+    <h2>Blog</h2>
+                      <div class="new">
+          <a href="../../blog/tankmen-creativity-7/"><b>Tankmen creativity 7</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/09/logo.png"><img class="alignnone size-full wp-image-907" title="logo" src="../../wp-content/uploads/2011/09/logo.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen! There is an idea is to have a group of tankmen working on a comics column which will release daily comics whose content is taken from the day to day life in Tanki Online.<br />
+All those who are willing can leave applications in the form of a Tanki comic in the <a href="//forum.tankionline.com/posts/list/109580.page" target="_blank">forum</a>.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/tankmen-creativity-7/#more-2633" class="more-link"> </a></p>
+            <a href="../../blog/tankmen-creativity-7/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/players-enthusiasm/"><b>Players&#8217; enthusiasm</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/12/CD_en.png"><img class="alignnone size-full wp-image-2075" title="CD_en" src="../../wp-content/uploads/2011/12/CD_en.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen! Some of you might have noticed that there is an well organized unofficial <a href="//forum.tankionline.com/posts/list/102972.page" target="_blank">English Clan Tournament</a> going on in the forum. It shows good responsibility that players can organize such an even on their own. Such enthusiasm deserves the spot light!</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/players-enthusiasm/#more-2604" class="more-link"> </a></p>
+            <a href="../../blog/players-enthusiasm/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/ten-tips-to-win-every-time/"><b>Ten tips to win every time!</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/09/tank-parad.png"><img class="alignnone size-full wp-image-895" title="tank-parad" src="../../wp-content/uploads/2011/09/tank-parad.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Hello fellow tankmen!It goes without saying that its survival of the fittest in the battles, but there are some tips to make you win even against the fittest. Here are some A.B.Cs on how to win and get rewarded lots of crystals every time.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/ten-tips-to-win-every-time/#more-2566" class="more-link"> </a></p>
+            <a href="../../blog/ten-tips-to-win-every-time/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/tankmen-creativity-6/"><b>Tankmen creativity 6</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/09/logo.png"><img class="alignnone size-full wp-image-907" title="logo" src="../../wp-content/uploads/2011/09/logo.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen!</p>
+<p>Comics is a language. It&#8217;s a language most people understand intuitively. Comics is a great medium to get a lot of stories out. Here is one of the works from tankmen, really artistic and funny.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/tankmen-creativity-6/#more-2556" class="more-link"> </a></p>
+            <a href="../../blog/tankmen-creativity-6/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/the-next-contest/"><b>The next contest</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/10/box.png"><img class="alignnone size-full wp-image-1374" title="box" src="../../wp-content/uploads/2011/10/box.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen!The on going contest Tanki Online &#8220;Déjà vu&#8221; has seen tankmen divided into real photos and internet &#8220;googled&#8221; photos. This has come to the devs&#8217; attention and they decided to start another contest on these so called &#8220;googled&#8221; photos soon after the current real photo Tanki Online &#8220;Déjà vu&#8221;.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/the-next-contest/#more-2533" class="more-link"> </a></p>
+            <a href="../../blog/the-next-contest/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/game-developers-conference/"><b>Game Developers Conference</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/10/thumb_73205.png"><img class="alignnone size-full wp-image-1411" title="thumb_73205" src="../../wp-content/uploads/2011/10/thumb_73205.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen!Here is an exclusive GDC 2012 Interview with Alex Karpovich, CEO of Tanki Online which brings together game professionals and industry luminaries from across the global community for five days of inspiring industry learning and dialogue.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/game-developers-conference/#more-2534" class="more-link"> </a></p>
+            <a href="../../blog/game-developers-conference/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/future-predictions-of-a-tankmen-trailer/"><b>Future predictions of a tankmen trailer</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/11/20_seconds.png"><img class="alignnone size-full wp-image-1913" title="20_seconds" src="../../wp-content/uploads/2011/11/20_seconds.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen!</p>
+<p>If you remember the tankmen who goes by the username Fak12 has raised a few eyebrows among the developers after his video about future predictions. Well he has done it again with a little teaser trailer from his continuation of the tankmen predictions.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/future-predictions-of-a-tankmen-trailer/#more-2526" class="more-link"> </a></p>
+            <a href="../../blog/future-predictions-of-a-tankmen-trailer/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/who-has-taken-the-gold/"><b>Who has taken the gold?</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><img class="alignnone size-full wp-image-848" title="" src="../../../de/wp-content/uploads/2011/09/update1.png" alt="" width="70" height="70" /></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen.</p>
+<p>A tankman&#8217;s greatest good luck is to have his tank destroyed at the right time, which is after taking the gold. So lets give luck a chance to happen now that all players can see exactly who took the gold box.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/who-has-taken-the-gold/#more-2515" class="more-link"> </a></p>
+            <a href="../../blog/who-has-taken-the-gold/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/the-gold-rush-2/"><b>The gold rush 2!</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/05/crystall.png"><img class="alignnone size-full wp-image-717" title="crystall" src="../../wp-content/uploads/2011/05/crystall.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen! With the battle fund at 700, gold is beginning to be felt. Many people are encamped, some are going and some coming, all full of the gold rush, and each surpassing the other&#8230; but it just that one lucky guy that gets it. Here is a demonstration from a fellow tankmen on what it takes to be lucky.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/the-gold-rush-2/#more-2487" class="more-link"> </a></p>
+            <a href="../../blog/the-gold-rush-2/">More</a>
+          </div>
+                                        <div class="new">
+          <a href="../../blog/tankmen-creativity-5/"><b>Tankmen creativity 5</b></a>
+          <table border="0">
+<tbody>
+<tr>
+<td valign="top"><a href="../../wp-content/uploads/2011/09/logo.png"><img class="alignnone size-full wp-image-907" title="logo" src="../../wp-content/uploads/2011/09/logo.png" alt="" width="70" height="70" /></a></td>
+<td style="padding-left: 10px;" valign="top">Dear Tankmen!Think left and think right and think low and think high. Oh, the thinks you can think up if only you try! Here is one of those thoughts from a tankmen from the forum.</td>
+</tr>
+</tbody>
+</table>
+<p> <a href="../../blog/tankmen-creativity-5/#more-2479" class="more-link"> </a></p>
+            <a href="../../blog/tankmen-creativity-5/">More</a>
+          </div>
+                          <a href="../../category/blog/page/2/" >Next Page &raquo;</a>    &nbsp;</div>
+  <div class="sidebar">
+        </div></div>
+<div id="footer">
+  <div class="footer">
+    <div class="holder">
+      <div class="copy">
+        <p>&copy; Tanki Online LLC 2010-2012. All rights reserved.<br>E-mail support: <a href=mailto:help@tankionline.com>help@tankionline.com</a></p>
+        <ul><li><a href="../../partnership/">Partnership</a></li>
+          <li><a href="../../presskit.zip">Tanki Online Presskit</a></li>
+        </ul>
+      </div>
+      <div class="item">
+        <a href="//alternativaplatform.com" class="logotype">alternativaplatforma</a>
+        <p><a href="//alternativaplatform.com">AlternativaPlatform</a> &#151; creates and supports innovative tech solutions for browsers game developers around the globe.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpBannerizeMainL10n = {
+	ajaxURL: "../../wp-content/plugins/wp-bannerize/ajax_clickcounter.php"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/wp-bannerize/js/wp_bannerize_frontend.js?ver=1.4'></script>
+<script type='text/javascript' src='../../wp-content/plugins/contact-form-7/jquery.form.js?ver=2.52'></script>
+<script type='text/javascript' src='../../wp-content/plugins/contact-form-7/scripts.js?ver=3.0'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var pollsL10n = {
+	ajax_url: "../../wp-content/plugins/wp-polls/wp-polls.php",
+	text_wait: "Your last request is still being processed. Please wait a while ...",
+	text_valid: "Please choose a valid poll answer.",
+	text_multiple: "Maximum number of choices allowed: ",
+	show_loading: "1",
+	show_fading: "1"
+};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/wp-polls/polls-js.js?ver=2.65'></script>
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-2354052-9']);
+  _gaq.push(['_setDomainName', '.tankionline.com']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : '//www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+<!-- Yandex.Metrika counter -->
+<div style="display:none;"><script type="text/javascript">
+  (function(w, c) {
+    (w[c] = w[c] || []).push(function() {
+      try {
+        w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:true});
+      }
+      catch(e) { }
+    });
+  })(window, "yandex_metrika_callbacks");
+  </script></div>
+<script src="//mc.yandex.ru/metrika/watch_visor.js" type="text/javascript" defer="defer"></script>
+<noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>
