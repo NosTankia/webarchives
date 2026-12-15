@@ -2,11 +2,11 @@
 	<map url="data/dxt1/maps/crash-a3d.tara" skybox="Skybox Crash"/>
 
 	<kernelOptions>
-		<option name="fakeMap">true</option>
-		<option name="fakelight">true</option>
+		<!--<option name="fakeMap">true</option>-->
+		<!--<option name="fakelight">true</option>-->
 	</kernelOptions>
 
-	<!-- Fog-->
+	<!-- Fog
 	<console-commands>
 		fog_mode 1
 		fog_near 10
@@ -16,7 +16,7 @@
 		horizon_size 30000
 		horizon_offset -5000
 	</console-commands>
-	
+	-->
 	<!-- atmosphere tint -->
 	<console-commands>
 		fog_mode 1
@@ -37,16 +37,9 @@
 	</user>
 	<tanks>
 		<tank>
-			<xyz>-130 -11005 2000</xyz>
+			<xyz>1430 -11005 2000</xyz>
 			<rotation>-4 3 18</rotation>
 			<hull>Viking M1</hull>
-			<turret>Firebird M1</turret>
-			<coloring>1</coloring>
-		</tank>
-                 <tank>
-			<xyz>6230 -11005 4900</xyz>
-			<rotation>-4 3 18</rotation>
-			<hull>Wasp M2</hull>
 			<turret>Firebird M1</turret>
 			<coloring>1</coloring>
 		</tank>
@@ -56,13 +49,6 @@
 			<hull>Mamont M3</hull>
 			<turret>Thunder M3</turret>
 			<coloring>2</coloring>
-		</tank>
-                 <tank>
-			<xyz>3068 -2171 2500</xyz>
-			<rotation>2 10 60</rotation>
-			<hull>Viking M1</hull>
-			<turret>Thunder M2</turret>
-			<coloring>3</coloring>
 		</tank>
 	</tanks>
 	<effects>
@@ -74,7 +60,6 @@
 		<image file="flora.jpg"/>
 		<image file="swamp.jpg"/>
 		<image file="winter.jpg"/>
-		<image file="desert.jpg"/>
 	</colorings>
 	
 	<sounds baseUrl="data/sound/">
@@ -140,18 +125,6 @@
 			<texture id="tracks_normalmap.atf">tracks_normalmap.atf</texture>
 			<texture id="shadow.atf">shadow.atf</texture>
 		</hull>
-		<hull baseUrl="hulls/viking/m2">
-			<id>Viking M2</id>
-			<modelFile type="dae">main.dae</modelFile>
-			<modelFile type="a3d">hull.a3d</modelFile>
-			<texture id="colormap.atf">colormap.atf</texture>
-			<texture id="diffuse.atf">diffuse.atf</texture>
-			<texture id="normalmap.atf">normalmap.atf</texture>
-			<texture id="surface.atf">surface.atf</texture>
-			<texture id="tracks_diffuse.atf">tracks_diffuse.atf</texture>
-			<texture id="tracks_normalmap.atf">tracks_normalmap.atf</texture>
-			<texture id="shadow.atf">shadow.atf</texture>
-		</hull>
 		<hull baseUrl="hulls/mamont/m3">
 			<id>Mamont M3</id>
 			<modelFile type="dae">main.dae</modelFile>
@@ -166,14 +139,6 @@
 		<turret baseUrl="turrets/smoky/m2">
 			<id>Smoky M2</id>
 			<modelFile type="a3d">turret.a3d</modelFile>
-			<texture id="diffuse.atf">diffuse.atf</texture>
-			<texture id="normalmap.atf">normalmap.atf</texture>
-			<texture id="surface.atf">surface.atf</texture>
-		</turret>
-		<turret baseUrl="turrets/thunder/m2">
-			<id>Thunder M2</id>
-			<modelFile type="a3d">turret.a3d</modelFile>
-			<texture id="colormap.atf">colormap.atf</texture>
 			<texture id="diffuse.atf">diffuse.atf</texture>
 			<texture id="normalmap.atf">normalmap.atf</texture>
 			<texture id="surface.atf">surface.atf</texture>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="750">
+	<hulls>
+		<model file="hulls/Wasp_0123.3ds" lightmap="hulls/Wasp_0_lightmap.jpg" details="hulls/Wasp_0_details.png"/>
+		<model file="hulls/Wasp_0123.3ds" lightmap="hulls/Wasp_1_lightmap.jpg" details="hulls/Wasp_1_details.png"/>
+		<model file="hulls/Wasp_0123.3ds" lightmap="hulls/Wasp_2_lightmap.jpg" details="hulls/Wasp_2_details.png"/>
+		<model file="hulls/Wasp_0123.3ds" lightmap="hulls/Wasp_3_lightmap.jpg" details="hulls/Wasp_3_details.png"/>
+		<model file="hulls/Hunter_0123.3ds" lightmap="hulls/Hunter_0_lightmap.jpg" details="hulls/Hunter_0_details.png"/>
+		<model file="hulls/Hunter_0123.3ds" lightmap="hulls/Hunter_1_lightmap.jpg" details="hulls/Hunter_1_details.png"/>
+		<model file="hulls/Hunter_0123.3ds" lightmap="hulls/Hunter_2_lightmap.jpg" details="hulls/Hunter_2_details.png"/>
+		<model file="hulls/Hunter_0123.3ds" lightmap="hulls/Hunter_3_lightmap.jpg" details="hulls/Hunter_3_details.png"/>	
+		<model file="hulls/Titan_0123.3ds" lightmap="hulls/Titan_0_lightmap.jpg" details="hulls/Titan_0_details.png"/>
+		<model file="hulls/Titan_0123.3ds" lightmap="hulls/Titan_1_lightmap.jpg" details="hulls/Titan_1_details.png"/>
+		<model file="hulls/Titan_0123.3ds" lightmap="hulls/Titan_2_lightmap.jpg" details="hulls/Titan_2_details.png"/>
+		<model file="hulls/Titan_0123.3ds" lightmap="hulls/Titan_3_lightmap.jpg" details="hulls/Titan_3_details.png"/>
+		<model file="hulls/Dictator_012.3ds" lightmap="hulls/Dictator_0_lightmap.jpg" details="hulls/Dictator_0_details.png"/>
+		<model file="hulls/Dictator_012.3ds" lightmap="hulls/Dictator_1_lightmap.jpg" details="hulls/Dictator_1_details.png"/>
+		<model file="hulls/Dictator_012.3ds" lightmap="hulls/Dictator_2_lightmap.jpg" details="hulls/Dictator_2_details.png"/>
+		<model file="hulls/Dictator_3.3ds" lightmap="hulls/Dictator_3_lightmap.jpg" details="hulls/Dictator_3_details.png"/>
+		<model file="hulls/Hornet_0123.3ds" lightmap="hulls/Hornet_0_lightmap.jpg" details="hulls/Hornet_0_details.png"/>
+		<model file="hulls/Hornet_0123.3ds" lightmap="hulls/Hornet_1_lightmap.jpg" details="hulls/Hornet_1_details.png"/>
+		<model file="hulls/Hornet_0123.3ds" lightmap="hulls/Hornet_2_lightmap.jpg" details="hulls/Hornet_2_details.png"/>
+		<model file="hulls/Hornet_0123.3ds" lightmap="hulls/Hornet_3_lightmap.jpg" details="hulls/Hornet_3_details.png"/>
+		<model file="hulls/Viking_0123.3ds" lightmap="hulls/Viking_0_lightmap.jpg" details="hulls/Viking_0_details.png"/>
+		<model file="hulls/Viking_0123.3ds" lightmap="hulls/Viking_1_lightmap.jpg" details="hulls/Viking_1_details.png"/>
+		<model file="hulls/Viking_0123.3ds" lightmap="hulls/Viking_2_lightmap.jpg" details="hulls/Viking_2_details.png"/>
+		<model file="hulls/Viking_0123.3ds" lightmap="hulls/Viking_3_lightmap.jpg" details="hulls/Viking_3_details.png"/>
+		<model file="hulls/Mammoth_0123.3ds" lightmap="hulls/Mammoth_0_lightmap.jpg" details="hulls/Mammoth_0_details.png"/>
+		<model file="hulls/Mammoth_0123.3ds" lightmap="hulls/Mammoth_1_lightmap.jpg" details="hulls/Mammoth_1_details.png"/>
+		<model file="hulls/Mammoth_0123.3ds" lightmap="hulls/Mammoth_2_lightmap.jpg" details="hulls/Mammoth_2_details.png"/>
+		<model file="hulls/Mammoth_0123.3ds" lightmap="hulls/Mammoth_3_lightmap.jpg" details="hulls/Mammoth_3_details.png"/>
+	</hulls>
+
+	<turrets>
+		<model file="turrets/Smoky_01.3ds" lightmap="turrets/Smoky_0_lightmap.jpg" details="turrets/Smoky_0_details.png"/>
+		<model file="turrets/Smoky_01.3ds" lightmap="turrets/Smoky_1_lightmap.jpg" details="turrets/Smoky_1_details.png"/>
+		<model file="turrets/Smoky_23.3ds" lightmap="turrets/Smoky_2_lightmap.jpg" details="turrets/Smoky_2_details.png"/>
+		<model file="turrets/Smoky_23.3ds" lightmap="turrets/Smoky_3_lightmap.jpg" details="turrets/Smoky_3_details.png"/>
+		<model file="turrets/Firebird_012.3ds" lightmap="turrets/Firebird_0_lightmap.jpg" details="turrets/Firebird_0_details.png"/>
+		<model file="turrets/Firebird_012.3ds" lightmap="turrets/Firebird_1_lightmap.jpg" details="turrets/Firebird_1_details.png"/>
+		<model file="turrets/Firebird_012.3ds" lightmap="turrets/Firebird_2_lightmap.jpg" details="turrets/Firebird_2_details.png"/>
+		<model file="turrets/Firebird_3.3ds" lightmap="turrets/Firebird_3_lightmap.jpg" details="turrets/Firebird_3_details.png"/>
+		<model file="turrets/Twins_01.3ds" lightmap="turrets/Twins_0_lightmap.jpg" details="turrets/Twins_0_details.png"/>
+		<model file="turrets/Twins_01.3ds" lightmap="turrets/Twins_1_lightmap.jpg" details="turrets/Twins_1_details.png"/>
+		<model file="turrets/Twins_2.3ds" lightmap="turrets/Twins_2_lightmap.jpg" details="turrets/Twins_2_details.png"/>
+		<model file="turrets/Twins_3.3ds" lightmap="turrets/Twins_3_lightmap.jpg" details="turrets/Twins_3_details.png"/>
+		<model file="turrets/Railgun_012.3ds" lightmap="turrets/Railgun_0_lightmap.jpg" details="turrets/Railgun_0_details.png"/>
+		<model file="turrets/Railgun_012.3ds" lightmap="turrets/Railgun_1_lightmap.jpg" details="turrets/Railgun_1_details.png"/>
+		<model file="turrets/Railgun_012.3ds" lightmap="turrets/Railgun_2_lightmap.jpg" details="turrets/Railgun_2_details.png"/>
+		<model file="turrets/Railgun_3.3ds" lightmap="turrets/Railgun_3_lightmap.jpg" details="turrets/Railgun_3_details.png"/>
+		<model file="turrets/Isida_0123.3ds" lightmap="turrets/Isida_0_lightmap.jpg" details="turrets/Isida_0_details.png"/>
+		<model file="turrets/Isida_0123.3ds" lightmap="turrets/Isida_1_lightmap.jpg" details="turrets/Isida_1_details.png"/>
+		<model file="turrets/Isida_0123.3ds" lightmap="turrets/Isida_2_lightmap.jpg" details="turrets/Isida_2_details.png"/>
+		<model file="turrets/Isida_0123.3ds" lightmap="turrets/Isida_3_lightmap.jpg" details="turrets/Isida_3_details.png"/>
+		<model file="turrets/Thunder_0123.3ds" lightmap="turrets/Thunder_0_lightmap.jpg" details="turrets/Thunder_0_details.png"/>
+		<model file="turrets/Thunder_0123.3ds" lightmap="turrets/Thunder_1_lightmap.jpg" details="turrets/Thunder_1_details.png"/>
+		<model file="turrets/Thunder_0123.3ds" lightmap="turrets/Thunder_2_lightmap.jpg" details="turrets/Thunder_2_details.png"/>
+		<model file="turrets/Thunder_0123.3ds" lightmap="turrets/Thunder_3_lightmap.jpg" details="turrets/Thunder_3_details.png"/>
+		<model file="turrets/Freeze_0123.3ds" lightmap="turrets/Freeze_0_lightmap.jpg" details="turrets/Freeze_0_details.png"/>
+		<model file="turrets/Freeze_0123.3ds" lightmap="turrets/Freeze_1_lightmap.jpg" details="turrets/Freeze_1_details.png"/>
+		<model file="turrets/Freeze_0123.3ds" lightmap="turrets/Freeze_2_lightmap.jpg" details="turrets/Freeze_2_details.png"/>
+		<model file="turrets/Freeze_0123.3ds" lightmap="turrets/Freeze_3_lightmap.jpg" details="turrets/Freeze_3_details.png"/>
+		<model file="turrets/Ricochet_0123.3ds" lightmap="turrets/Ricochet_0_lightmap.jpg" details="turrets/Ricochet_0_details.png"/>
+		<model file="turrets/Ricochet_0123.3ds" lightmap="turrets/Ricochet_1_lightmap.jpg" details="turrets/Ricochet_1_details.png"/>
+		<model file="turrets/Ricochet_0123.3ds" lightmap="turrets/Ricochet_2_lightmap.jpg" details="turrets/Ricochet_2_details.png"/>
+		<model file="turrets/Ricochet_0123.3ds" lightmap="turrets/Ricochet_3_lightmap.jpg" details="turrets/Ricochet_3_details.png"/>
+		<model file="turrets/Shaft_0123.3ds" lightmap="turrets/Shaft_0_lightmap.jpg" details="turrets/Shaft_0_details.png"/>
+		<model file="turrets/Shaft_0123.3ds" lightmap="turrets/Shaft_1_lightmap.jpg" details="turrets/Shaft_1_details.png"/>
+		<model file="turrets/Shaft_0123.3ds" lightmap="turrets/Shaft_2_lightmap.jpg" details="turrets/Shaft_2_details.png"/>
+		<model file="turrets/Shaft_0123.3ds" lightmap="turrets/Shaft_3_lightmap.jpg" details="turrets/Shaft_3_details.png"/>
+
+		<model file="turrets/SmokyXT_0123.3ds" lightmap="turrets/SmokyXT_0123_lightmap.jpg" details="turrets/SmokyXT_0123_details.png"/>	
+		<model file="turrets/Pumpkin.3ds" lightmap="turrets/Pumpkin_lightmap.jpg" details="turrets/Pumpkin_details.jpg"/>
+		<model file="turrets/Snowman.3ds" lightmap="turrets/Snowman_lightmap.jpg" details="turrets/Snowman_details.jpg"/>
+		</turrets>
+
+	<colormaps>
+		<colormap file="colormaps/Green.jpg"/>
+		<colormap file="colormaps/Red.jpg"/>
+		<colormap file="colormaps/Blue.jpg"/>
+		<colormap file="colormaps/Black.jpg"/>
+		<colormap file="colormaps/White.jpg"/>
+		<colormap file="colormaps/Orange.jpg"/>
+		<colormap file="colormaps/Flora.jpg"/>
+		<colormap file="colormaps/In_Love.jpg"/>		
+		<colormap file="colormaps/Metallic.jpg"/>
+		<colormap file="colormaps/Forester.jpg"/>
+		<colormap file="colormaps/Lava.jpg"/>
+		<colormap file="colormaps/Marine.jpg"/>
+		<colormap file="colormaps/Savanna.jpg"/>		
+		<colormap file="colormaps/Urban.jpg"/>
+		<colormap file="colormaps/Desert.jpg"/>
+		<colormap file="colormaps/Dirty.jpg"/>		
+		<colormap file="colormaps/Swamp.jpg"/>
+		<colormap file="colormaps/Carbon.jpg"/>
+		<colormap file="colormaps/Winter.jpg"/>
+		<colormap file="colormaps/Safari.jpg"/>
+		<colormap file="colormaps/Alien.jpg"/>
+		<colormap file="colormaps/Tundra.jpg"/>
+		<colormap file="colormaps/Dragon.jpg"/>
+		<colormap file="colormaps/Roger.jpg"/>		
+		<colormap file="colormaps/Digital.jpg"/>
+		<colormap file="colormaps/Jaguar.jpg"/>		
+		<colormap file="colormaps/Electra.jpg"/>
+		<colormap file="colormaps/Mary.jpg"/>
+		<colormap file="colormaps/Hohloma.jpg"/>
+		<colormap file="colormaps/Rustle.jpg"/>
+		<colormap file="colormaps/Swash.jpg"/>
+		<colormap file="colormaps/Corrosion.jpg"/>
+		<colormap file="colormaps/Storm.jpg"/>
+		<colormap file="colormaps/Loam.jpg"/>
+		<colormap file="colormaps/Python.jpg"/>
+		<colormap file="colormaps/Spark.jpg"/>
+		<colormap file="colormaps/Taiga.jpg"/>
+		<colormap file="colormaps/Sandstone.jpg"/>
+		<colormap file="colormaps/Cedar.jpg"/>
+		<colormap file="colormaps/Lead.jpg"/>
+		<colormap file="colormaps/Prodigi.jpg"/>
+		<colormap file="colormaps/Rock.jpg"/>
+		<colormap file="colormaps/Needle.jpg"/>
+		<colormap file="colormaps/Clay.jpg"/>
+		<colormap file="colormaps/Irbis.jpg"/>
+		<colormap file="colormaps/Inferno.jpg"/>
+		<colormap file="colormaps/Emerald.jpg"/>
+		<colormap file="colormaps/Zeus.jpg"/>
+		<colormap file="colormaps/Jade.jpg"/>
+
+		<colormap file="colormaps/special/Dead.jpg"/>
+		<colormap file="colormaps/special/Lord.jpg"/>
+		<colormap file="colormaps/special/Newspaper.jpg"/>
+		<colormap file="colormaps/special/Champion.jpg"/>
+		<colormap file="colormaps/special/Acid.jpg"/>
+		<colormap file="colormaps/special/Alligator.jpg"/>
+		<colormap file="colormaps/special/Microchip.jpg"/>
+		<colormap file="colormaps/special/1000FootballersPlayer.jpg"/>
+		<colormap file="colormaps/special/1000FootballersDeveloper.jpg"/>
+		<colormap file="colormaps/special/Engineer.jpg"/>
+
+		<colormap file="colormaps/holiday/Standard.jpg"/>	
+		<colormap file="colormaps/holiday/10_Halloween.jpg"/>
+		<colormap file="colormaps/holiday/10_National_Unity_Day.jpg"/>
+		<colormap file="colormaps/holiday/10_Runet_Prize.jpg"/>
+		<colormap file="colormaps/holiday/10_Winter.jpg"/>
+		<colormap file="colormaps/holiday/10_1M_Players.jpg"/>
+		<colormap file="colormaps/holiday/10_Winter_Holidays.jpg"/>
+		<colormap file="colormaps/holiday/11-12_New_Year.jpg"/>
+		<colormap file="colormaps/holiday/11_Cn_New_Year.jpg"/>
+		<colormap file="colormaps/holiday/11-12_Valentine's_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_Iron_Days.jpg"/>
+		<colormap file="colormaps/holiday/11_Women's_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_2M_Players.jpg"/>
+		<colormap file="colormaps/holiday/11_Cosmonautics_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_May_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_Victory_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_Birthday.jpg"/>
+		<colormap file="colormaps/holiday/11_Cn_Dragonboat_Festival.jpg"/>
+		<colormap file="colormaps/holiday/11_Tanker's_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_Cn_Mid-Autumn_Festival.jpg"/>
+		<colormap file="colormaps/holiday/11_Halloween.jpg"/>
+		<colormap file="colormaps/holiday/11_Cn_National_Day.jpg"/>
+		<colormap file="colormaps/holiday/11_Runet_Prize.jpg"/>
+		<colormap file="colormaps/holiday/11_Cn_Winter.jpg"/>
+		<colormap file="colormaps/holiday/12_Iron_Days.jpg"/>
+		<colormap file="colormaps/holiday/12_Women's_Day.jpg"/>
+		<colormap file="colormaps/holiday/12_April_Fools'_Day.jpg"/>
+		<colormap file="colormaps/holiday/12_Cosmonautics_Day.jpg"/>
+		<colormap file="colormaps/holiday/12_May_Day.jpg"/>
+		<colormap file="colormaps/holiday/12_Birthday.jpg"/>
+		<colormap file="colormaps/holiday/12_Cn_Dragonboat_Festival.jpg"/>
+		<colormap file="colormaps/holiday/12_EURO_2012.jpg"/>
+
+		<colormap file="colormaps/custom/01.jpg"/>
+		<colormap file="colormaps/custom/02.jpg"/>
+		<colormap file="colormaps/custom/03.jpg"/>
+
+	</colormaps>
+</config>

@@ -1,0 +1,9 @@
+p {
+  margin: 15px 0px;
+}
+.login, .logint, .word, .key {
+  line-height:30px;
+}
+#footer {
+ /* margin-top: 40px;*/
+}

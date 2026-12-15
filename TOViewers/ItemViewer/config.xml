@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="600">
+	<hulls>
+		<model file="empty.3ds" lightmap="empty.png" details="empty.png"/>
+	</hulls>
+
+	<turrets>
+	
+		<!-- Passive Drones -->
+		
+		<model file="drones/Brutus.3ds" lightmap="drones/Brutus_lightmap.jpg" details="drones/Brutus_details.png"/>
+		<model file="drones/Hyperion.3ds" lightmap="drones/Hyperion_lightmap.jpg" details="drones/Hyperion_details.png"/>
+		<model file="drones/Crisis.3ds" lightmap="drones/Crisis_lightmap.jpg" details="drones/Crisis_details.png"/>
+		
+		<!-- Assault Drones -->
+		
+		<model file="drones/Assault.3ds" lightmap="drones/Assault_lightmap.jpg" details="drones/Assault_details.png"/>
+		<model file="drones/Driver.3ds" lightmap="drones/Driver_lightmap.jpg" details="drones/Driver_details.png"/>
+		<model file="drones/Sprinter.3ds" lightmap="drones/Sprinter_lightmap.jpg" details="drones/Sprinter_details.png"/>
+		<model file="drones/Booster.3ds" lightmap="drones/Booster_lightmap.jpg" details="drones/Booster_details.png"/>
+		<model file="drones/Blaster.3ds" lightmap="drones/Blaster_lightmap.jpg" details="drones/Blaster_details.png"/>
+				
+		<!-- Defensive Drones -->
+		
+		<model file="drones/Trooper.3ds" lightmap="drones/Trooper_lightmap.jpg" details="drones/Trooper_details.png"/>
+		<model file="drones/Miner.3ds" lightmap="drones/Miner_lightmap.jpg" details="drones/Miner_details.png"/>
+		<model file="drones/Defender.3ds" lightmap="drones/Defender_lightmap.jpg" details="drones/Defender_details.png"/>
+		<model file="drones/Lifeguard.3ds" lightmap="drones/Lifeguard_lightmap.jpg" details="drones/Lifeguard_details.png"/>
+		<model file="drones/Saboteur.3ds" lightmap="drones/Saboteur_lightmap.jpg" details="drones/Saboteur_details.png"/>
+		
+		<!-- Support Drones -->
+		
+		<model file="drones/Mechanic.3ds" lightmap="drones/Mechanic_lightmap.jpg" details="drones/Mechanic_details.png"/>
+		<model file="drones/Engineer.3ds" lightmap="drones/Engineer_lightmap.jpg" details="drones/Engineer_details.png"/>
+		<model file="drones/Supplier.3ds" lightmap="drones/Supplier_lightmap.jpg" details="drones/Supplier_details.png"/>
+		<model file="drones/Trickster.3ds" lightmap="drones/Trickster_lightmap.jpg" details="drones/Trickster_details.png"/>
+		<model file="drones/Camper.3ds" lightmap="drones/Camper_lightmap.jpg" details="drones/Camper_details.png"/>
+		
+		<!-- Drone skins -->
+		
+		<model file="drones/holiday/UFO.3ds" lightmap="drones/holiday/UFO_lightmap.jpg" details="drones/holiday/UFO_details.png"/>
+		
+		
+		
+		<!-- Mines -->
+		
+		<model file="mines/Mine_1.3ds" lightmap="mines/Mine_1_green.jpg" details="mines/Mine_1_green.jpg"/>
+		<model file="mines/Mine_1.3ds" lightmap="mines/Mine_1_yellow.jpg" details="mines/Mine_1_yellow.jpg"/>
+		<model file="mines/Mine_1.3ds" lightmap="mines/Mine_1_blue.jpg" details="mines/Mine_1_blue.jpg"/>
+		<model file="mines/Mine_1.3ds" lightmap="mines/Mine_1_red.jpg" details="mines/Mine_1_red.jpg"/>
+		
+		<model file="mines/Mine_2.3ds" lightmap="mines/Mine_2_green.jpg" details="mines/Mine_2_green.jpg"/>
+		<model file="mines/Mine_2.3ds" lightmap="mines/Mine_2_yellow.jpg" details="mines/Mine_2_yellow.jpg"/>
+		<model file="mines/Mine_2.3ds" lightmap="mines/Mine_2_blue.jpg" details="mines/Mine_2_blue.jpg"/>
+		<model file="mines/Mine_2.3ds" lightmap="mines/Mine_2_red.jpg" details="mines/Mine_2_red.jpg"/>
+		
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_green.jpg" details="mines/Mine_3_green.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_yellow.jpg" details="mines/Mine_3_yellow.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_blue.jpg" details="mines/Mine_3_blue.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_red.jpg" details="mines/Mine_3_red.jpg"/>
+		
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_green_NY.jpg" details="mines/Mine_3_green_NY.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_yellow_NY.jpg" details="mines/Mine_3_yellow_NY.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_blue_NY.jpg" details="mines/Mine_3_blue_NY.jpg"/>
+		<model file="mines/Mine_3.3ds" lightmap="mines/Mine_3_red_NY.jpg" details="mines/Mine_3_red_NY.jpg"/>
+		
+		<!-- Flags -->
+		<model file="flag/flag.3ds" lightmap="flag/flag_blue.png" details="flag/flag_blue.png"/>
+		<model file="flag/flag.3ds" lightmap="flag/flag_red.png" details="flag/flag_red.png"/>
+		<model file="flag/flag.3ds" lightmap="flag/flag_green.png" details="flag/flag_green.png"/>
+
+		<!-- Ball -->
+		
+		<model file="ball/ball.3ds" lightmap="ball/ball_blue.jpg" details="ball/ball_blue.jpg"/>
+		<model file="ball/ball.3ds" lightmap="ball/ball_green.jpg" details="ball/ball_green.jpg"/>
+		<model file="ball/easter/ball_egg.3ds" lightmap="ball/easter/ball_egg.jpg" details="ball/easter/ball_egg.jpg"/>
+		
+		<!-- B2N-Bomb -->
+		
+		<model file="overdrives/wasp_bomb/Bomb.3ds" lightmap="overdrives/wasp_bomb/Bomb_lightmap.jpg" details="overdrives/wasp_bomb/Bomb_details_green.png"/>
+		<model file="overdrives/wasp_bomb/Bomb.3ds" lightmap="overdrives/wasp_bomb/Bomb_lightmap.jpg" details="overdrives/wasp_bomb/Bomb_details_blue.png"/>
+		<model file="overdrives/wasp_bomb/Bomb.3ds" lightmap="overdrives/wasp_bomb/Bomb_lightmap.jpg" details="overdrives/wasp_bomb/Bomb_details_red.png"/>
+		
+		<!-- Protective Shield Generator -->
+		
+		<model file="overdrives/titan_generator/Generator.3ds" lightmap="overdrives/titan_generator/Generator_lightmap.jpg" details="overdrives/titan_generator/Generator_details_green.png"/>
+		<model file="overdrives/titan_generator/Generator.3ds" lightmap="overdrives/titan_generator/Generator_lightmap.jpg" details="overdrives/titan_generator/Generator_details_blue.png"/>
+		<model file="overdrives/titan_generator/Generator.3ds" lightmap="overdrives/titan_generator/Generator_lightmap.jpg" details="overdrives/titan_generator/Generator_details_red.png"/>
+		
+		<!-- Icicle -->
+		
+		<model file="overdrives/crusader_icicle/Icicle.3ds" lightmap="overdrives/crusader_icicle/Icicle.jpg" details="overdrives/crusader_icicle/Icicle.jpg"/>
+		
+		<!-- Meteor -->
+		
+		<model file="meteorites/Meteorite.3ds" lightmap="meteorites/Meteorite.jpg" details="meteorites/Meteorite.jpg"/>
+		<model file="meteorites/Christmas_tree.3ds" lightmap="meteorites/Christmas_tree.jpg" details="meteorites/Christmas_tree.jpg"/>
+		<model file="meteorites/Rocket.3ds" lightmap="meteorites/Rocket.jpg" details="meteorites/Rocket.jpg"/>
+		
+	</turrets>
+
+	<colormaps>
+		<colormap file="colormaps/Green.jpg"/>
+
+		<colormap file="colormaps/custom/01.jpg"/>
+		<colormap file="colormaps/custom/02.jpg"/>
+		<colormap file="colormaps/custom/03.jpg"/>
+	</colormaps>
+</config>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="1000" camera-x="0.4" camera-y="-0.9" camera-z="-0.1">
+	<parachutes>
+		<model file="parachutes\model\para_0.3ds" lightmap="colors\Gray.jpg" details="colors\Gray.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para01.jpg" details="parachutes\textures\para01.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para01.jpg" details="parachutes\textures\para01.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para02.jpg" details="parachutes\textures\para02.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para02.jpg" details="parachutes\textures\para02.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para03.jpg" details="parachutes\textures\para03.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para03.jpg" details="parachutes\textures\para03.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para04.jpg" details="parachutes\textures\para04.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para04.jpg" details="parachutes\textures\para04.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para05.jpg" details="parachutes\textures\para05.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para05.jpg" details="parachutes\textures\para05.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para06.jpg" details="parachutes\textures\para06.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para06.jpg" details="parachutes\textures\para06.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para07.jpg" details="parachutes\textures\para07.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para07.jpg" details="parachutes\textures\para07.jpg"/>
+		<model file="parachutes\model\para_1.3ds" lightmap="parachutes\textures\para00.jpg" details="parachutes\textures\para00.jpg"/>
+		<model file="parachutes\model\para_2.3ds" lightmap="parachutes\textures\para00.jpg" details="parachutes\textures\para00.png"/>
+	</parachutes>
+	<boxes>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\01\box.jpg" details="boxes\textures\01\box.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\DA.jpg" details="boxes\textures\15\DA.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\DD.jpg" details="boxes\textures\15\DD.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\SB.jpg" details="boxes\textures\15\SB.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\RK.jpg" details="boxes\textures\15\RK.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\GB_1000_old.jpg" details="boxes\textures\15\GB_1000_old.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\GB_5000.jpg" details="boxes\textures\15\GB_5000.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_1000.jpg" details="boxes\textures\15\GB_1000.jpg"/>
+		<model file="boxes\model\box_3.3ds" lightmap="boxes\textures\15\GB_3000.jpg" details="boxes\textures\15\GB_3000.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\DA_NY.jpg" details="boxes\textures\15\DA_NY.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\DD_NY.jpg" details="boxes\textures\15\DD_NY.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\SB_NY.jpg" details="boxes\textures\15\SB_NY.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\RK_NY.jpg" details="boxes\textures\15\RK_NY.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_1000_NY.jpg" details="boxes\textures\15\GB_1000_NY.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_2015.jpg" details="boxes\textures\15\GB_2015.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_3000_VD.jpg" details="boxes\textures\15\GB_3000_VD.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_3000_M8.jpg" details="boxes\textures\15\GB_3000_M8.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_RND.jpg" details="boxes\textures\15\GB_RND.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_3000_SS.jpg" details="boxes\textures\15\GB_3000_SS.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_5000_SS.jpg" details="boxes\textures\15\GB_5000_SS.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_5000_M5.jpg" details="boxes\textures\15\GB_5000_M5.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_6000_M6.jpg" details="boxes\textures\15\GB_6000_M6.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_7000_M7.jpg" details="boxes\textures\15\GB_7000_M7.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_8000_M8.jpg" details="boxes\textures\15\GB_8000_M8.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_9000_M9.jpg" details="boxes\textures\15\GB_9000_M9.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_6000_I4.jpg" details="boxes\textures\15\GB_6000_I4.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_2000_S8.jpg" details="boxes\textures\15\GB_2000_S8.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_2000_S9.jpg" details="boxes\textures\15\GB_2000_S9.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_4000_S9.jpg" details="boxes\textures\15\GB_4000_S9.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_4000_O4.jpg" details="boxes\textures\15\GB_4000_O4.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_1000_HW.jpg" details="boxes\textures\15\GB_1000_HW.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\15\GB_2016.jpg" details="boxes\textures\15\GB_2016.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\16\GB_3000_VD.jpg" details="boxes\textures\16\GB_3000_VD.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\16\GB_3000_M8.jpg" details="boxes\textures\16\GB_3000_M8.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\16\GB_1000_EB.jpg" details="boxes\textures\16\GB_1000_EB.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\16\GB_A1.jpg" details="boxes\textures\16\GB_A1.jpg"/>
+		<model file="boxes\model\box_2.3ds" lightmap="boxes\textures\16\GB_1000_BD.jpg" details="boxes\textures\16\GB_1000_BD.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0001.jpg" details="boxes\textures\15\CR_0001.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0005.jpg" details="boxes\textures\15\CR_0005.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0010.jpg" details="boxes\textures\15\CR_0010.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0020.jpg" details="boxes\textures\15\CR_0020.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0050.jpg" details="boxes\textures\15\CR_0050.jpg"/>
+		<model file="boxes\model\box_1.3ds" lightmap="boxes\textures\15\CR_0100.jpg" details="boxes\textures\15\CR_0100.jpg"/>
+	</boxes>
+	<colormaps>
+		<colormap file="colors\Green.jpg"/>
+		<colormap file="colors\Red.jpg"/>
+		<colormap file="colors\Blue.jpg"/>
+		<colormap file="colors\Orange.jpg"/>
+		<colormap file="colors\Gray.jpg"/>
+	</colormaps>
+</config>

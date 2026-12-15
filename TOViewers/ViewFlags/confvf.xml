@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="650" camera-x="0.1" camera-y="-0.9" camera-z="-0.2">
+	<flags>
+		<model file="flags\model\flag_01.3ds" lightmap="flags\textures\fgb_01.jpg" details="flags\textures\fgb_01.jpg"/>
+		<model file="flags\model\flag_01.3ds" lightmap="flags\textures\fgr_01.jpg" details="flags\textures\fgr_01.jpg"/>
+		<model file="flags\model\flag_02.3ds" lightmap="flags\textures\fgb_02.jpg" details="flags\textures\fgb_02.jpg"/>
+		<model file="flags\model\flag_02.3ds" lightmap="flags\textures\fgr_02.jpg" details="flags\textures\fgr_02.jpg"/>
+		<model file="flags\model\flag_03.3ds" lightmap="flags\textures\fgb_03.jpg" details="flags\textures\fgb_03.jpg"/>
+		<model file="flags\model\flag_03.3ds" lightmap="flags\textures\fgr_03.jpg" details="flags\textures\fgr_03.jpg"/>
+		<model file="flags\model\flag_04.3ds" lightmap="flags\textures\fgb_04.jpg" details="flags\textures\fgb_04.jpg"/>
+		<model file="flags\model\flag_04.3ds" lightmap="flags\textures\fgr_04.jpg" details="flags\textures\fgr_04.jpg"/>
+		<model file="flags\model\flag_05.3ds" lightmap="flags\textures\fgb_05.jpg" details="flags\textures\fgb_05.jpg"/>
+		<model file="flags\model\flag_05.3ds" lightmap="flags\textures\fgr_05.jpg" details="flags\textures\fgr_05.jpg"/>
+		<model file="flags\model\flag_06.3ds" lightmap="flags\textures\fgb_06.jpg" details="flags\textures\fgb_06.jpg"/>
+		<model file="flags\model\flag_06.3ds" lightmap="flags\textures\fgr_06.jpg" details="flags\textures\fgr_06.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_07.jpg" details="flags\textures\fgb_07.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_07.jpg" details="flags\textures\fgr_07.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_08.jpg" details="flags\textures\fgb_08.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_08.jpg" details="flags\textures\fgr_08.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_09.jpg" details="flags\textures\fgb_09.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_09.jpg" details="flags\textures\fgr_09.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_10.jpg" details="flags\textures\fgb_10.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_10.jpg" details="flags\textures\fgr_10.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_11.jpg" details="flags\textures\fgb_11.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_11.jpg" details="flags\textures\fgr_11.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgb_12.jpg" details="flags\textures\fgb_12.jpg"/>
+		<model file="flags\model\flag_07.3ds" lightmap="flags\textures\fgr_12.jpg" details="flags\textures\fgr_12.jpg"/>
+		<model file="flags\model\flag_08.3ds" lightmap="flags\textures\fgb_13.jpg" details="flags\textures\fgb_13.jpg"/>
+		<model file="flags\model\flag_08.3ds" lightmap="flags\textures\fgr_13.jpg" details="flags\textures\fgr_13.jpg"/>
+		<model file="flags\model\flag_09.3ds" lightmap="flags\textures\fgb_14.jpg" details="flags\textures\fgb_14.jpg"/>
+		<model file="flags\model\flag_09.3ds" lightmap="flags\textures\fgr_14.jpg" details="flags\textures\fgr_14.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgb_f1.jpg" details="flags\textures\fgb_f1.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgb_f2.jpg" details="flags\textures\fgb_f2.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgb_f3.jpg" details="flags\textures\fgb_f3.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgr_f1.jpg" details="flags\textures\fgr_f1.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgr_f2.jpg" details="flags\textures\fgr_f2.jpg"/>
+		<model file="flags\model\flag_10.3ds" lightmap="flags\textures\fgr_f3.jpg" details="flags\textures\fgr_f3.jpg"/>
+		<model file="flags\model\flag_11.3ds" lightmap="flags\textures\fgb_15.jpg" details="flags\textures\fgb_15.jpg"/>
+		<model file="flags\model\flag_11.3ds" lightmap="flags\textures\fgr_15.jpg" details="flags\textures\fgr_15.jpg"/>
+		<model file="flags\model\flag_12.3ds" lightmap="flags\textures\fgb_16.jpg" details="flags\textures\fgb_16.jpg"/>
+		<model file="flags\model\flag_12.3ds" lightmap="flags\textures\fgr_16.jpg" details="flags\textures\fgr_16.jpg"/>
+		<model file="flags\model\flag_13.3ds" lightmap="flags\textures\fgb_17.jpg" details="flags\textures\fgb_17.jpg"/>
+		<model file="flags\model\flag_13.3ds" lightmap="flags\textures\fgr_17.jpg" details="flags\textures\fgr_17.jpg"/>
+	</flags>
+	<stands>
+		<model file="stands\model\fg_stand.3ds" lightmap="stands\textures\fg_blue.jpg" details="stands\textures\fg_blue.jpg"/>
+		<model file="stands\model\fg_stand.3ds" lightmap="stands\textures\fg_red.jpg" details="stands\textures\fg_red.jpg"/>
+		<model file="stands\model\ae_stand.3ds" lightmap="stands\textures\ae_blue.jpg" details="stands\textures\ae_blue.jpg"/>
+		<model file="stands\model\ae_stand.3ds" lightmap="stands\textures\ae_red.jpg" details="stands\textures\ae_red.jpg"/>
+	</stands>
+	<colormaps>
+		<colormap file="colors\Gray.jpg"/>
+	</colormaps>
+</config>

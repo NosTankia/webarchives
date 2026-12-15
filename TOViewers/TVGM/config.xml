@@ -1,0 +1,165 @@
+<config>
+	
+	<hulls>
+		<hull url="data/hulls/wasp/m0/"/>
+		<hull url="data/hulls/wasp/m1/"/>
+		<hull url="data/hulls/wasp/m2/"/>
+		<hull url="data/hulls/wasp/m3/"/>
+		
+		<hull url="data/hulls/hunter/m0/"/>
+		<hull url="data/hulls/hunter/m1/"/>
+		<hull url="data/hulls/hunter/m2/"/>
+		<hull url="data/hulls/hunter/m3/"/>
+		
+		<hull url="data/hulls/titan/m0/"/>
+		<hull url="data/hulls/titan/m1/"/>
+		<hull url="data/hulls/titan/m2/"/>
+		<hull url="data/hulls/titan/m3/"/>
+		
+		<hull url="data/hulls/dictator/m0/"/>
+		<hull url="data/hulls/dictator/m1/"/>
+		<hull url="data/hulls/dictator/m2/"/>
+		<hull url="data/hulls/dictator/m3/"/>
+		
+		<hull url="data/hulls/hornet/m0/"/>
+		<hull url="data/hulls/hornet/m1/"/>
+		<hull url="data/hulls/hornet/m2/"/>
+		<hull url="data/hulls/hornet/m3/"/>
+		
+		<hull url="data/hulls/viking/m0/"/>
+		<hull url="data/hulls/viking/m1/"/>
+		<hull url="data/hulls/viking/m2/"/>
+		<hull url="data/hulls/viking/m3/"/>
+		
+		<hull url="data/hulls/mammoth/m0/"/>
+		<hull url="data/hulls/mammoth/m1/"/>
+		<hull url="data/hulls/mammoth/m2/"/>
+		<hull url="data/hulls/mammoth/m3/"/>
+	</hulls>
+	
+	<turrets>
+		<turret url="data/turrets/smoky/m0/"/>
+		<turret url="data/turrets/smoky/m1/"/>
+		<turret url="data/turrets/smoky/m2/"/>
+		<turret url="data/turrets/smoky/m3/"/>
+		
+		<turret url="data/turrets/flamethrower/m0/"/>
+		<turret url="data/turrets/flamethrower/m1/"/>
+		<turret url="data/turrets/flamethrower/m2/"/>
+		<turret url="data/turrets/flamethrower/m3/"/>
+		
+		<turret url="data/turrets/twins/m0/"/>
+		<turret url="data/turrets/twins/m1/"/>
+		<turret url="data/turrets/twins/m2/"/>
+		<turret url="data/turrets/twins/m3/"/>
+		
+		<turret url="data/turrets/railgun/m0/"/>
+		<turret url="data/turrets/railgun/m1/"/>
+		<turret url="data/turrets/railgun/m2/"/>
+		<turret url="data/turrets/railgun/m3/"/>
+		
+		<turret url="data/turrets/isida/m0/"/>
+		<turret url="data/turrets/isida/m1/"/>
+		<turret url="data/turrets/isida/m2/"/>
+		<turret url="data/turrets/isida/m3/"/>
+		
+		<turret url="data/turrets/thunder/m0/"/>
+		<turret url="data/turrets/thunder/m1/"/>
+		<turret url="data/turrets/thunder/m2/"/>
+		<turret url="data/turrets/thunder/m3/"/>
+		
+		<turret url="data/turrets/freeze/m0/"/>
+		<turret url="data/turrets/freeze/m1/"/>
+		<turret url="data/turrets/freeze/m2/"/>
+		<turret url="data/turrets/freeze/m3/"/>
+		
+		<turret url="data/turrets/ricochet/m0/"/>
+		<turret url="data/turrets/ricochet/m1/"/>
+		<turret url="data/turrets/ricochet/m2/"/>
+		<turret url="data/turrets/ricochet/m3/"/>
+		
+		<turret url="data/turrets/shaft/m0/"/>
+		<turret url="data/turrets/shaft/m1/"/>
+		<turret url="data/turrets/shaft/m2/"/>
+		<turret url="data/turrets/shaft/m3/"/>
+	</turrets>
+	
+	<colormaps>
+		<colormap url="data/colormaps/colormap1.jpg"/>
+		<colormap url="data/colormaps/colormap2.jpg"/>
+		<colormap url="data/colormaps/colormap3.jpg"/>
+		<colormap url="data/colormaps/colormap4.jpg"/>
+		<colormap url="data/colormaps/colormap5.jpg"/>
+		<colormap url="data/colormaps/colormap6.jpg"/>
+		<colormap url="data/colormaps/colormap7.jpg"/>
+		<colormap url="data/colormaps/colormap8.jpg"/>
+		<colormap url="data/colormaps/colormap9.jpg"/>
+		<colormap url="data/colormaps/colormap10.jpg"/>
+		<colormap url="data/colormaps/colormap11.jpg"/>
+		<colormap url="data/colormaps/colormap12.jpg"/>
+		<colormap url="data/colormaps/colormap13.jpg"/>
+		<colormap url="data/colormaps/colormap14.jpg"/>
+		<colormap url="data/colormaps/colormap15.jpg"/>
+		<colormap url="data/colormaps/colormap16.jpg"/>
+		<colormap url="data/colormaps/colormap17.jpg"/>
+		<colormap url="data/colormaps/colormap18.jpg"/>
+		<colormap url="data/colormaps/colormap19.jpg"/>
+		<colormap url="data/colormaps/colormap20.jpg"/>
+		<colormap url="data/colormaps/colormap21.jpg"/>
+		<colormap url="data/colormaps/colormap22.jpg"/>
+		<colormap url="data/colormaps/colormap23.jpg"/>
+		<colormap url="data/colormaps/colormap24.jpg"/>
+		<colormap url="data/colormaps/colormap25.jpg"/>
+		<colormap url="data/colormaps/colormap26.jpg"/>
+		<colormap url="data/colormaps/colormap27.jpg"/>
+		<colormap url="data/colormaps/colormap28.jpg"/>
+		<colormap url="data/colormaps/colormap29.jpg"/>
+		<colormap url="data/colormaps/colormap30.jpg"/>
+		<colormap url="data/colormaps/colormap31.jpg"/>
+		<colormap url="data/colormaps/colormap32.jpg"/>
+		<colormap url="data/colormaps/colormap33.jpg"/>
+		<colormap url="data/colormaps/colormap34.jpg"/>
+		<colormap url="data/colormaps/colormap35.jpg"/>
+		<colormap url="data/colormaps/colormap36.jpg"/>
+		<colormap url="data/colormaps/colormap37.jpg"/>
+		<colormap url="data/colormaps/colormap38.jpg"/>
+		<colormap url="data/colormaps/colormap39.jpg"/>
+		<colormap url="data/colormaps/colormap40.jpg"/>
+		<colormap url="data/colormaps/colormap41.jpg"/>
+		<colormap url="data/colormaps/colormap42.jpg"/>
+		<colormap url="data/colormaps/colormap43.jpg"/>
+		<colormap url="data/colormaps/colormap44.jpg"/>
+		<colormap url="data/colormaps/colormap45.jpg"/>
+		<colormap url="data/colormaps/colormap46.jpg"/>
+		<colormap url="data/colormaps/colormap47.jpg"/>
+		<colormap url="data/colormaps/colormap48.jpg"/>
+		<colormap url="data/colormaps/colormap49.jpg"/>
+		<colormap url="data/colormaps/colormap50.jpg"/>
+		<colormap url="data/colormaps/colormap51.jpg"/>
+		<colormap url="data/colormaps/colormap52.jpg"/>
+		<colormap url="data/colormaps/colormap53.jpg"/>
+		<colormap url="data/colormaps/colormap54.jpg"/>
+		<colormap url="data/colormaps/colormap55.jpg"/>
+		<colormap url="data/colormaps/colormap56.jpg"/>
+		<colormap url="data/colormaps/colormap57.jpg"/>
+		<colormap url="data/colormaps/colormap58.jpg"/>
+		<colormap url="data/colormaps/colormap59.jpg"/>
+		<colormap url="data/colormaps/colormap60.jpg"/>
+		<colormap url="data/colormaps/colormap61.jpg"/>
+		<colormap url="data/colormaps/colormap62.jpg"/>
+		<colormap url="data/colormaps/colormap63.jpg"/>
+		<colormap url="data/colormaps/colormap64.jpg"/>
+		<colormap url="data/colormaps/colormap65.jpg"/>
+		<colormap url="data/colormaps/colormap66.jpg"/>
+		<colormap url="data/colormaps/colormap67.jpg"/>
+		<colormap url="data/colormaps/colormap68.jpg"/>
+		<colormap url="data/colormaps/colormap69.jpg"/>
+		<colormap url="data/colormaps/colormap70.jpg"/>
+		<colormap url="data/colormaps/colormap71.jpg"/>
+		<colormap url="data/colormaps/colormap72.jpg"/>
+		<colormap url="data/colormaps/colormap73.jpg"/>
+		<colormap url="data/colormaps/colormap74.jpg"/>
+		<colormap url="data/colormaps/colormap75.jpg"/>
+	</colormaps>
+	
+</config>

@@ -122,18 +122,6 @@
 			<texture id="tracks_normalmap.atf">tracks_normalmap.atf</texture>
 			<texture id="shadow.atf">shadow.atf</texture>
 		</hull>
-		<hull baseUrl="hulls/viking/m2">
-			<id>Viking M2</id>
-			<modelFile type="dae">main.dae</modelFile>
-			<modelFile type="a3d">hull.a3d</modelFile>
-			<texture id="colormap.atf">colormap.atf</texture>
-			<texture id="diffuse.atf">diffuse.atf</texture>
-			<texture id="normalmap.atf">normalmap.atf</texture>
-			<texture id="surface.atf">surface.atf</texture>
-			<texture id="tracks_diffuse.atf">tracks_diffuse.atf</texture>
-			<texture id="tracks_normalmap.atf">tracks_normalmap.atf</texture>
-			<texture id="shadow.atf">shadow.atf</texture>
-		</hull>
 		<hull baseUrl="hulls/mamont/m3">
 			<id>Mamont M3</id>
 			<modelFile type="dae">main.dae</modelFile>

@@ -16,6 +16,12 @@
     <title> Tanki Online — das erste Multiplayer-Actionspiel in 3D für Flash</title>
     <link rel="pingback" href="xmlrpc.php"/>
     <link href="wp-content/themes/tanki_new/css/all.css?v=24" rel="stylesheet" type="text/css" media="all"/>
+    <script type="module" src="https://unpkg.com/swf2es"></script>
+    <script type="module">
+      import { watchFlash } from "https://unpkg.com/swf2es";
+
+      watchFlash();
+    </script>
     <!--[if lt IE 8]>
       <style type="text/css" media="screen">@import "wp-content/themes/tanki_new/css/ie.css";</style>
       <script type="text/javascript" src="wp-content/themes/tanki_new/js/png-fix.js"></script>
@@ -278,7 +284,7 @@
     <div class="video-box">
 
       <div class="photo" align="center" valign="middle">
-        <iframe width="587" height="368" src="//www.youtube.com/embed/WXNlkHvt_qM?rel=0&amp;wmode=opaque&amp;vq=hd1080&amp;autoplay=0" frameborder="0" allowfullscreen></iframe>        
+        <iframe width="587" height="368" src="//www.youtube.com/embed/WXNlkHvt_qM?rel=0&amp;wmode=opaque&amp;vq=hd1080&amp;autoplay=0" frameborder="0" allowfullscreen></iframe>
               </div>
     </div>
 
@@ -380,13 +386,13 @@ Guten Tag sehr geehrte Panzerfahrer und Panzerfahrerinen! Etwicklerteam von „T
             <div id="p-load" style="height:20px;  background: url('wp-content/plugins/wp-polls/images/loading.gif') no-repeat scroll 50% 50% transparent;"></div>
             <div class="clear"></div>
             <p class="archiveURL"><a href="polls">Alle Befragungen ansehen</a></p>          </div>
-          <script type="text/javascript">                
+          <script type="text/javascript">
             jQuery(document).ready(function(){
               jQuery('#p-load').fadeOut(300, function(){
                 tnk_polls_process();
                 jQuery('#polls-box').find('.wp-polls-ans:first').attr('style', 'display:block').parent().find('.pollQuestion').addClass('active');
                 customInputsF(20);
-                if (bDAMN){      
+                if (bDAMN){
                   DD_belatedPNG.fix('*');
                 }
                 polls_slide();

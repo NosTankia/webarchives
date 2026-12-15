@@ -1,0 +1,8 @@
+<cross-domain-policy>
+<allow-access-from domain="*.3dtank.com" to-ports="*"/>
+<allow-access-from domain="*.3dtk.youxi567.com" to-ports="*"/>
+<allow-access-from domain="*.3dtk.2144.cn" to-ports="*"/>
+<allow-access-from domain= "*.ifeng.com" to-ports="*"/>
+<allow-access-from domain="*.3dtk.iwan4399.com" to-ports="*"/>
+<allow-access-from domain="*.3dtk.kuaiwan.com" to-ports="*"/>
+</cross-domain-policy>

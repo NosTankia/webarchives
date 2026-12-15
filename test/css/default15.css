@@ -1,0 +1,208 @@
+@import url('reset.css');
+* {
+  font: 13px/17px "Myriad Pro", "PT Sans", "Lucida Grande", "Lucida Sans Unicode", Verdana, Arial, Helvetica, sans-serif;
+  color: #d8d8d8;
+  font-weight: 400;
+}
+body {
+  background: url('../images/n_bg.jpg') no-repeat center 175px #201d18;
+
+}
+#container {
+  padding-top: 45px;
+  width: 1000px;
+  margin: 0 auto;
+}
+#left, #right {
+  width: 330px;
+  float: left;
+
+}
+#left {
+
+}
+#right {
+
+}
+.text-holder p {
+  clear: both;
+}
+#header {
+  float: left;
+  text-align: center;
+  width: 340px;
+}
+#l {
+  width: 24px;
+  height: 10px;
+  position: absolute;
+  top: 338px;
+  left: 50%;
+  margin-left: -13px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: box-shadow 300ms;
+}
+#l:hover {
+  box-shadow: 0px 0px 20px 4px rgb(54, 139, 43);
+}
+#warnWindow {
+  position:absolute;
+  left:0;
+  top:0;
+  display:none;
+  z-index:9999;
+  width: 368px;
+  height: 96px;
+  padding-left: 20px;
+}
+#warnMask {
+  cursor: pointer;
+  position:absolute;
+  left:0;
+  top:0;
+  z-index:9000;
+  background-color: #000;
+  display:none;
+}
+#warnWindow a {
+  display: block;
+  width: 96px;
+  height: 96px;
+  opacity: 0.8;
+  float: left;
+  margin-right: 20px;
+  transition: opacity 300ms;
+}
+#warnWindow a:hover {
+  opacity: 1;
+}
+body {
+  background-image: none !important;
+
+}
+#container {
+  min-width:1000px;
+  min-height:730px;
+  width:expression(document.body.clientWidth < 1000? "1000px": document.body.clientWidth );
+  background: url('../images/n_bg.jpg') no-repeat center 175px #201d18;
+}
+.subtext {
+  margin: 0 auto;
+  padding-top: 50px;
+  width: 185px;
+  height: 14px;
+  text-indent: -999999px;
+  background: url('../images/n_text.png') no-repeat bottom center transparent;
+}
+.flag {
+  float:left;
+  margin: 3px 17px 0px 0px;
+}
+.text-holder {
+  height: 310px;
+
+}
+.button-holder {
+  margin: 0 auto;
+  margin-right: -20px;
+
+}
+.button-holder a,
+.tx {
+  width: 146px;
+  float: left;
+  border-radius: 4px;
+  display: block;
+  height: 17px;
+  padding: 4px 5px;
+  text-align: center;
+  vertical-align: middle;
+  text-decoration: none;
+  font-size: 11px;
+  text-transform: uppercase;
+  text-shadow: 1px 1px 2px #000;
+  margin: 0 7px 7px 0;
+  text-align: left;
+  white-space: nowrap;
+
+}
+.tx {
+  -moz-transition: all 0.25s ease-in-out;
+  -ms-transition: all 0.25s ease-in-out;
+  -o-transition: all 0.25s ease-in-out;
+  -webkit-transition: all 0.25s ease-in-out;
+  transition: all 0.25s ease-in-out;
+}
+.button-holder .ext p {
+  font-size: 150%;
+  color: #ff7e7e;
+  margin-top: 0px;
+}
+.button-holder a span {
+  font-size: 12px;
+  text-transform: none;
+  white-space: nowrap;
+  text-shadow: 1px 1px 2px #000;
+}
+.button {
+  background: url('../images/n_btn.png') repeat-x center center #506930;
+  border: 2px solid #2d4210;
+  transition: border 300ms, background-color 250ms, box-shadow 500ms;
+  color: #c8c7c5;
+}
+.button:hover {
+  background-color: #7ad82d;
+  border-color: #49831a;
+  color: #fff;
+  box-shadow: 0 0 10px #49831a;/*#66A01E;*/
+}
+.tx {
+      background-color: #8BC34A;
+      border-color: #577b2c;
+      color: #fff;
+      box-shadow: 0 0 10px #4c692a;
+      display: none;
+}
+.tx:hover {
+      background-color: #cddc39;
+      border-color: #848e25;
+      color: #fff;
+      box-shadow: 0 0 10px #99a52c;
+      display: none;
+}
+.button:hover span {
+  color: #fff;
+}
+.disabled {
+  cursor: default;
+  background: url('../images/n_btn.png') repeat-x center center #868686;
+  border: 2px solid #525252;
+}
+.overloaded {
+  background: url('../images/n_btn.png') repeat-x center center #c94218;
+  border: 2px solid #68200e;
+  transition: border 300ms, background-color 250ms, box-shadow 500ms;
+  color: #c8c7c5;
+}
+.overloaded:hover {
+  background-color: #f54711;
+  border-color: #91270A;
+  color: #fff;
+  box-shadow: 0 0 10px #9E2D0B;/*#66A01E;*/
+}
+.overloaded:hover span {
+  color: #fff;
+}
+.ext {
+  width: 300px;
+  clear: both;
+  text-align: center
+}
+.ext a {
+  color: #eee;
+  transition: color 200ms;
+}
+.ext a:hover {
+  color: #fff;
+}

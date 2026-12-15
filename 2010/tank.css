@@ -1,0 +1,139 @@
+body,td {
+	font-family: arial;
+	font-size: 10pt;
+	color: #ffffff
+}
+
+a img {
+	border-width: 0px;
+}
+
+a {
+	color: #ffdc7d
+}
+
+.sm {
+	font-family: arial;
+	font-size: 9pt;
+	color: #ffffff
+}
+
+.warn {
+	font-family: arial;
+	font-size: 12pt;
+	color: #f2d54d;
+}
+
+.menu {
+	text-align: center;
+	vertical-align: middle;
+	padding-bottom: 18px;
+}
+
+.menu a {
+	padding-right: 20px;
+}
+
+.menu img {
+	vertical-align: middle;
+}
+
+#currentServer,.serverLine .progressbar,.serverLine .bars,#serverDropDown img,#serverButton {
+	behavior: url(js/iepngfix.htc);
+}
+
+#currentServer {
+	text-align: left;
+	display: inline-block;
+	vertical-align: middle;
+	height: 24px;
+	line-height: 24px;
+	width: 148px;
+	background: url(images/controller_bg.png);
+	cursor: pointer;
+}
+
+#currentServer .serverLine {
+	padding-left: 6px;
+}
+
+.serverLine * {
+	line-height: 24px;
+}
+
+.serverLine {
+	padding-left: 5px;
+	vertical-align: middle;
+	display: block;
+	cursor: pointer;
+	height: 24px;
+	clear: both;
+}
+
+.serverLine b {
+	font-size: 16px;
+	line-height: 25px;
+	float: left;
+}
+
+.serverLine small {
+	margin-left: 2px;
+	display: block;
+	line-height: 24px;
+	float: left;
+	font-size: 10px;
+}
+
+.serverLine .progressbar {
+	margin-left: 5px;
+	background: url(images/p_gray.png) repeat-x center;
+	float: left;
+	width: 35px;
+}
+
+.serverLine .bars {
+	background: url(images/p_green.png) left center repeat-x;
+	width: 0px;
+	float: left;
+}
+
+.disabled .progressbar,.disabled small,.disabled b {
+	opacity: 0.5;
+	filter: progid :DXImageTransform.Microsoft.Alpha (opacity=50 );
+	cursor: default;
+}
+
+.disabled .bars {
+	background: url(images/p_orange.png) left center repeat-x;
+}
+
+#currentServer #serverButton {
+	float: right;
+	vertical-align: middle;
+	margin-top: 3px ;
+	margin-right: 2px;
+}
+
+#serverDropDown {
+	width: 148px;
+	background: url(images/drop_bg.jpg) top center;
+	position: absolute;
+	padding: 0px;
+	margin: 0px;
+	display: none;
+}
+
+#serverDropDown div.border {
+	border-left: 1px solid #3a3a2f;
+	border-right: 1px solid #3a3a2f;
+}
+
+#serverDropDown img {
+	display: block;
+}
+
+.debug {
+	border: 1px dashed red;
+	padding: 0px;
+	margin: 0px;
+}

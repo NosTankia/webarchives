@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="500">
+	<hulls>
+		<model file="models/empty.3ds" lightmap="models/empty.jpg" details="models/empty.jpg"/>
+	</hulls>
+
+	<turrets>
+	
+		<model file="models/box.3ds" lightmap="colormaps/RK.jpg" details="colormaps/RK.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/DA.jpg" details="colormaps/DA.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/DD.jpg" details="colormaps/DD.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/SB.jpg" details="colormaps/SB.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/NE.jpg" details="colormaps/NE.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/10Kr.jpg" details="colormaps/10Kr.jpg"/>
+		
+		<!-- new year -->
+		<model file="models/box.3ds" lightmap="colormaps/RK_NewYear15.jpg" details="colormaps/RK_NewYear15.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/DA_NewYear15.jpg" details="colormaps/DA_NewYear15.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/DD_NewYear15.jpg" details="colormaps/DD_NewYear15.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/SB_NewYear15.jpg" details="colormaps/SB_NewYear15.jpg"/>
+		
+		<!-- golds -->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr.jpg" details="colormaps/golds/1000Kr.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_NewYear15.jpg" details="colormaps/golds/1000Kr_NewYear15.jpg"/> <!--NewYear15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Halloween15.jpg" details="colormaps/golds/1000Kr_Halloween15.jpg"/> <!--Halloween15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Br_Carnival17.jpg" details="colormaps/golds/1000Kr_Br_Carnival17.jpg"/> <!--Br_Carnival17-18_21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Br_Easter16.jpg" details="colormaps/golds/1000Kr_Br_Easter16.jpg"/> <!--Br_Easter16-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Birthday16.jpg" details="colormaps/golds/1000Kr_Birthday16.jpg"/> <!--Birthday16_18-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_NewYear17.jpg" details="colormaps/golds/1000Kr_NewYear17.jpg"/> <!--NewYear17-22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Def17.jpg" details="colormaps/golds/1000Kr_Def17.jpg"/> <!--Def17-20_May17-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Women'sDay17.jpg" details="colormaps/golds/1000Kr_Women'sDay17.jpg"/> <!--Women'sDay17-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_CosmonauticsDay17.jpg" details="colormaps/golds/1000Kr_CosmonauticsDay17.jpg"/> <!--CosmonauticsDay17-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Birthday17.jpg" details="colormaps/golds/1000Kr_Birthday17.jpg"/> <!--Birthday17-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_SummerSale17.jpg" details="colormaps/golds/1000Kr_SummerSale17.jpg"/> <!--SummerSale17-20-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Tanker'sDay17.jpg" details="colormaps/golds/1000Kr_Tanker'sDay17.jpg"/> <!--Tanker'sDay17-21_Def21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Valentine'sDay18.jpg" details="colormaps/golds/1000Kr_Valentine'sDay18.jpg"/> <!--Valentine'sDay18-22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_World_UFO_Day18.jpg" details="colormaps/golds/1000Kr_World_UFO_Day18.jpg"/> <!--World_UFO_Day18-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Dead_of_the_Dead21.jpg" details="colormaps/golds/1000Kr_Dead_of_the_Dead21.jpg"/> <!--Dead_of_the_Dead21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Chinese_NewYear22.jpg" details="colormaps/golds/1000Kr_Chinese_NewYear22.jpg"/> <!--Chinese_NewYear22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Def22.jpg" details="colormaps/golds/1000Kr_Def22.jpg"/> <!--Def22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Women'sDay22.jpg" details="colormaps/golds/1000Kr_Women'sDay22.jpg"/> <!--Women'sDay22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_St.Patrick'sDay22.jpg" details="colormaps/golds/1000Kr_St.Patrick'sDay22.jpg"/> <!--St.Patrick'sDay22-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/1000Kr_Weekend.jpg" details="colormaps/golds/1000Kr_Weekend.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/2000Kr_Tanker'sDay15.jpg" details="colormaps/golds/2000Kr_Tanker'sDay15.jpg"/> <!--Tanker'sDay15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/2000Kr_Br_IndependenceDay15.jpg" details="colormaps/golds/2000Kr_Br_IndependenceDay15.jpg"/> <!--Br_IndependenceDay15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/2015Kr_NewYear15.jpg" details="colormaps/golds/2015Kr_NewYear15.jpg"/> <!--NewYear15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/2016Kr_NewYear16.jpg" details="colormaps/golds/2016Kr_NewYear16.jpg"/> <!--NewYear16-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Valentine'sDay15.jpg" details="colormaps/golds/3000Kr_Valentine'sDay15.jpg"/> <!--Valentine'sDay15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Women'sDay15.jpg" details="colormaps/golds/3000Kr_Women'sDay15.jpg"/> <!--Women'sDay15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_StarLadder.jpg" details="colormaps/golds/3000Kr_StarLadder.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Br_Carnival16.jpg" details="colormaps/golds/3000Kr_Br_Carnival16.jpg"/> <!--Br_Carnival16-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Valentine'sDay16.jpg" details="colormaps/golds/3000Kr_Valentine'sDay16.jpg"/> <!--Valentine'sDay16-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Women'sDay16.jpg" details="colormaps/golds/3000Kr_Women'sDay16.jpg"/> <!--Women'sDay16-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/3000Kr_Valentine'sDay17.jpg" details="colormaps/golds/3000Kr_Valentine'sDay17.jpg"/> <!--Valentine'sDay17-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/4000Kr_Cn_Birthday15.jpg" details="colormaps/golds/4000Kr_Cn_Birthday15.jpg"/> <!--Cn_3DTankBirthday15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/4000Kr_Cn_NationalDay.jpg" details="colormaps/golds/4000Kr_Cn_NationalDay.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/6000Kr_Birthday15.jpg" details="colormaps/golds/6000Kr_Birthday15.jpg"/> <!--Birthday15-->
+		
+		<model file="models/pumpkin.3ds" lightmap="colormaps/golds/1000Kr_Halloween16.jpg" details="colormaps/golds/1000Kr_Halloween16.jpg"/> <!--Halloween16-21-->
+		<model file="models/pumpkin.3ds" lightmap="colormaps/golds/3000Kr_Halloween14.jpg" details="colormaps/golds/3000Kr_Halloween14.jpg"/> <!--Halloween14-->
+		
+		<model file="models/gold.3ds" lightmap="colormaps/golds/RndKr_AprilFools'Day15.jpg" details="colormaps/golds/RndKr_AprilFools'Day15.jpg"/> <!--AprilFools'Day15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Rnd_AprilFools'Day16.jpg" details="colormaps/golds/Rnd_AprilFools'Day16.jpg"/> <!--AprilFools'Day16_20-21-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Rnd_AprilFools'Day17.jpg" details="colormaps/golds/Rnd_AprilFools'Day17.jpg"/> <!--AprilFools'Day17-19-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/5000Kr_May15.jpg" details="colormaps/golds/5000Kr_May15.jpg"/> <!--May15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/6000Kr_May15.jpg" details="colormaps/golds/6000Kr_May15.jpg"/> <!--May15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/7000Kr_May15.jpg" details="colormaps/golds/7000Kr_May15.jpg"/> <!--May15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/8000Kr_May15.jpg" details="colormaps/golds/8000Kr_May15.jpg"/> <!--May15-->
+		<model file="models/gold.3ds" lightmap="colormaps/golds/9000Kr_May15.jpg" details="colormaps/golds/9000Kr_May15.jpg"/> <!--May15-->
+		<model file="models/cake.3ds" lightmap="colormaps/golds/Cake_Birthday19.jpg" details="colormaps/golds/Cake_Birthday19.jpg"/> <!--Birthday19-21-->
+		
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Container.jpg" details="colormaps/golds/Container.jpg"/>
+		
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Lolipop.jpg" details="colormaps/golds/Lolipop.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Energy.jpg" details="colormaps/golds/Energy.jpg"/>
+		<model file="models/gold.3ds" lightmap="colormaps/golds/Gingerbread.png" details="colormaps/golds/Gingerbread.png"/>
+		
+		<model file="models/egg_gold.3ds" lightmap="colormaps/golds/Egg_Easter21.jpg" details="colormaps/golds/Egg_Easter21.jpg"/> <!--Easter21-22-->
+		<model file="models/egg_cont.3ds" lightmap="colormaps/golds/Egg_Easter21.jpg" details="colormaps/golds/Egg_Easter21.jpg"/> <!--Easter21-22-->
+		
+		<model file="models/box.3ds" lightmap="colormaps/golds/1000Kr_Excluded.jpg" details="colormaps/golds/1000Kr_Excluded.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/golds/5000Kr_Unused.jpg" details="colormaps/golds/5000Kr_Unused.jpg"/>
+		
+		<!-- experimental -->
+		<model file="models/box.3ds" lightmap="colormaps/crystals/1Kr.jpg" details="colormaps/crystals/1Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/crystals/5Kr.jpg" details="colormaps/crystals/5Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/crystals/10Kr.jpg" details="colormaps/crystals/10Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/crystals/20Kr.jpg" details="colormaps/crystals/20Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/crystals/50Kr.jpg" details="colormaps/crystals/50Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/crystals/100Kr.jpg" details="colormaps/crystals/100Kr.jpg"/>
+		
+		<!-- old -->
+		<model file="models/box.3ds" lightmap="colormaps/old/Medkit.jpg" details="colormaps/old/Medkit.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DA.jpg" details="colormaps/old/DA.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DD.jpg" details="colormaps/old/DD.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DS.jpg" details="colormaps/old/DS.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/1Kr.jpg" details="colormaps/old/1Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/10Kr.jpg" details="colormaps/old/10Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/100Kr.jpg" details="colormaps/old/100Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/200Kr_NewYear13.jpg" details="colormaps/old/200Kr_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/305Kr_Halloween12.jpg" details="colormaps/old/305Kr_Halloween12.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/1000Kr.jpg" details="colormaps/old/1000Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/2000Kr.jpg" details="colormaps/old/2000Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/2000Kr_Gamescom14.jpg" details="colormaps/old/2000Kr_Gamescom14.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/2014Kr_NewYear14.jpg" details="colormaps/old/2014Kr_NewYear14.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr.jpg" details="colormaps/old/3000Kr.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr_Halloween.jpg" details="colormaps/old/3000Kr_Halloween.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr_Vlog.jpg" details="colormaps/old/3000Kr_Vlog.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr_MoonSilence.jpg" details="colormaps/old/3000Kr_MoonSilence.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr_NewYear14.jpg" details="colormaps/old/3000Kr_NewYear14.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/3000Kr_InternationalWorkers'Day14.jpg" details="colormaps/old/3000Kr_InternationalWorkers'Day14.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/5000Kr_Birthday14.jpg" details="colormaps/old/5000Kr_Birthday14.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/Rnd_AprilFools'Day13_Unused.jpg" details="colormaps/old/Rnd_AprilFools'Day13_Unused.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/Medkit_NewYear13.jpg" details="colormaps/old/Medkit_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DA_NewYear13.jpg" details="colormaps/old/DA_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DD_NewYear13.jpg" details="colormaps/old/DD_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/DS_NewYear13.jpg" details="colormaps/old/DS_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/1Kr_NewYear13.jpg" details="colormaps/old/1Kr_NewYear13.jpg"/>
+		<model file="models/box.3ds" lightmap="colormaps/old/100Kr_NewYear13.jpg" details="colormaps/old/100Kr_NewYear13.jpg"/>
+		
+	</turrets>
+
+	<colormaps>
+		<colormap file="models/empty.jpg"/>
+	</colormaps>
+</config>

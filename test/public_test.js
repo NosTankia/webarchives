@@ -1,0 +1,1 @@
+[{"Release":"deploy6-pubto","Domain":"public-deploy6.test-eu.tankionline.com","Url":"https://public-deploy6.test-eu.tankionline.com/desktop/index.html?resources=../resources&config=https://c1.public-deploy6.test-eu.tankionline.com/config.xml","UserCount":73}]

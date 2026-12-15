@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="938">
+	<hulls>
+		<model file="hulls/Wasp_0.3ds" lightmap="hulls/Wasp_0_lightmap.jpg" details="hulls/Wasp_0_details.png"/>
+		<model file="hulls/Hunter_0.3ds" lightmap="hulls/Hunter_0_lightmap.jpg" details="hulls/Hunter_0_details.png"/>
+		<model file="hulls/Titan_0.3ds" lightmap="hulls/Titan_0_lightmap.jpg" details="hulls/Titan_0_details.png"/>
+		<model file="hulls/Dictator_0.3ds" lightmap="hulls/Dictator_0_lightmap.jpg" details="hulls/Dictator_0_details.png"/>
+		<model file="hulls/Viking_0.3ds" lightmap="hulls/Viking_0_lightmap.jpg" details="hulls/Viking_0_details.png"/>
+	</hulls>
+
+	<turrets>
+		<model file="turrets/Smoky_0.3ds" lightmap="turrets/Smoky_0_lightmap.jpg" details="turrets/Smoky_0_details.png"/>
+		<model file="turrets/Smoky_1.3ds" lightmap="turrets/Smoky_1_lightmap.jpg" details="turrets/Smoky_1_details.png"/>
+		<model file="turrets/Smoky_2.3ds" lightmap="turrets/Smoky_2_lightmap.jpg" details="turrets/Smoky_2_details.png"/>
+		<model file="turrets/Smoky_3.3ds" lightmap="turrets/Smoky_3_lightmap.jpg" details="turrets/Smoky_3_details.png"/>
+		<model file="turrets/Firebird_0.3ds" lightmap="turrets/Firebird_0_lightmap.jpg" details="turrets/Firebird_0_details.png"/>
+		<model file="turrets/Firebird_1.3ds" lightmap="turrets/Firebird_1_lightmap.jpg" details="turrets/Firebird_1_details.png"/>
+		<model file="turrets/Firebird_2.3ds" lightmap="turrets/Firebird_2_lightmap.jpg" details="turrets/Firebird_2_details.png"/>
+		<model file="turrets/Firebird_3.3ds" lightmap="turrets/Firebird_3_lightmap.jpg" details="turrets/Firebird_3_details.png"/>
+		<model file="turrets/Railgun_0.3ds" lightmap="turrets/Railgun_0_lightmap.jpg" details="turrets/Railgun_0_details.png"/>
+		<model file="turrets/Railgun_1.3ds" lightmap="turrets/Railgun_1_lightmap.jpg" details="turrets/Railgun_1_details.png"/>
+		<model file="turrets/Railgun_2.3ds" lightmap="turrets/Railgun_2_lightmap.jpg" details="turrets/Railgun_2_details.png"/>
+		<model file="turrets/Railgun_3.3ds" lightmap="turrets/Railgun_3_lightmap.jpg" details="turrets/Railgun_3_details.png"/>
+		<model file="turrets/Thunder_0.3ds" lightmap="turrets/Thunder_0_lightmap.jpg" details="turrets/Thunder_0_details.png"/>
+		<model file="turrets/Thunder_1.3ds" lightmap="turrets/Thunder_1_lightmap.jpg" details="turrets/Thunder_1_details.png"/>
+		<model file="turrets/Thunder_2.3ds" lightmap="turrets/Thunder_2_lightmap.jpg" details="turrets/Thunder_2_details.png"/>
+		<model file="turrets/Thunder_3.3ds" lightmap="turrets/Thunder_3_lightmap.jpg" details="turrets/Thunder_3_details.png"/>
+	</turrets>
+
+	<colormaps>
+	
+		<colormap file="colormaps/Green.jpg"/>
+		<colormap file="colormaps/Red.jpg"/>
+		<colormap file="colormaps/Blue.jpg"/>
+		<colormap file="colormaps/Black.jpg"/>
+		<colormap file="colormaps/White.jpg"/>
+		<colormap file="colormaps/Orange.jpg"/>
+		<colormap file="colormaps/Flora.jpg"/>
+		<colormap file="colormaps/In_Love.jpg"/>		
+		<colormap file="colormaps/Metallic.jpg"/>
+		<colormap file="colormaps/Forester.jpg"/>
+		<colormap file="colormaps/Lava.jpg"/>
+		<colormap file="colormaps/Marine.jpg"/>
+		<colormap file="colormaps/Savanna.jpg"/>		
+		<colormap file="colormaps/Urban.jpg"/>
+		<colormap file="colormaps/Desert.jpg"/>
+		<colormap file="colormaps/Dirty.jpg"/>		
+		<colormap file="colormaps/Swamp.jpg"/>
+		<colormap file="colormaps/Carbon.jpg"/>
+		<colormap file="colormaps/Winter.jpg"/>
+		<colormap file="colormaps/Safari.jpg"/>
+		<colormap file="colormaps/Alien.jpg"/>
+		<colormap file="colormaps/Tundra.jpg"/>
+		<colormap file="colormaps/Dragon.jpg"/>
+		<colormap file="colormaps/Roger.jpg"/>		
+		<colormap file="colormaps/Digital.jpg"/>
+		<colormap file="colormaps/Jaguar.jpg"/>		
+		<colormap file="colormaps/Electra.jpg"/>
+
+
+		<colormap file="colormaps/custom/01.jpg"/>
+		<colormap file="colormaps/custom/02.jpg"/>
+		<colormap file="colormaps/custom/03.jpg"/>
+	</colormaps>
+</config>

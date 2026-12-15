@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <script type="text/javascript">
+      var _gaq = _gaq || [];
+      _gaq.push(['_setAccount', 'UA-2354052-9']);
+      _gaq.push(['_setDomainName', 'tankionline.com']);
+      _gaq.push(['_trackPageview']);
+      _gaq.push(['_setVisitorCookieTimeout', 10368000000]); //120 days
+      setTimeout('_gaq.push([\'_trackEvent\', \'NoBounce\', \'Over 15 seconds\'])', 15000);
+      (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'stats.g.doubleclick.net/dc.js';
+        /*ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';*/
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+      })();
+    </script>
+    <title>Tanki Online, free online game</title>
+    <meta name="description" content="Welcome to Tanki Online — the first multiplayer Flash 3D-action! Come join us in furious battles — destroy enemy tanks, help your team, improve your tank and skills, and make your own military career!" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="text/javascript" src="/js/servers.js?v=25"></script>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+    <style type="text/css" media="screen">
+      body {background-color: #000000;}
+      /*  html, body {height: 100%;}*/
+      body {margin: 0px; padding: 0px; color: #fff;}
+      a {color: #fff;}
+      #TutorialLoader {
+        text-align:center;
+        min-width:1000px;
+        min-height:600px;
+        width:expression(document.body.clientWidth < 1000? "1000px": document.body.clientWidth );
+        height:expression(document.body.clientHeight < 600? "600px": document.body.clientHeight );
+      }
+    </style>
+    <link rel="stylesheet" media="all" type="text/css" href="./i2/css/style3.css?v=12" />
+    <script type="text/javascript" src="/js/swfobject.js"></script>
+    <script type="text/javascript" src="./i2/js/jquery.colorbox-inner.js"></script>
+    <script type="text/javascript" src="./i2/js/common3.js?v=14"></script>
+    <script type="text/javascript">
+      Cookie.write('TNK_args', document.location.search.substr(1), 60*60*24, '/', '.tankionline.com');
+      var global_lang = 'en';
+      var noFlashText = ' You need <a href="http://get.adobe.com/flashplayer/" target="_blank">Adobe Flash Player</a> to play Tanki Online.<br/> \
+                          <a href="http://get.adobe.com/flashplayer/" target="_blank">Install it</a> and participate in battles with millions of other players.'; //en
+      var vidID = 'iopWmWQlzCk'; //en
+
+
+      var sOnPage  = 2;
+      var sSpeed   = 150;
+      var sStepPX  = 185;
+      var sCurrent = 0;
+      var sTotal   = 16;
+      var dh = 0;
+      var hh = "";
+      var params = {
+        menu: false,
+        seamlesstabbing: false,
+        wmode: "direct",
+        base: "./src/",
+        bgcolor: "#000000"
+      };
+      var flashvars = {};
+      var attributes = {};
+      $(document).ready(function(){
+        if (swfobject.hasFlashPlayerVersion("9")) {
+          jQuery('body').css({
+            'height':'100%'
+          });
+          jQuery('html').css({
+            'height':'100%'
+          });
+          swfobject.embedSWF("tutorial.swf?v=324", "TutorialLoader", "100%", "100%", "9", "expressInstall.swf",flashvars, params, attributes);
+        } else {
+          jQuery('body').css({
+            'background':'url("./i2/images/bg-paint.jpg") no-repeat scroll center top #000000'
+          });
+          initAll();
+        }
+      });
+
+    </script>
+  </head>
+  <body>
+
+    <div id="TutorialLoader">
+    </div>
+    <!-- Yandex.Metrika counter -->
+    <div style="display:none;"><img src="//code.directadvert.ru/track/167610.gif" width="1" height="1" /><script type="text/javascript">
+      (function(w, c) {
+        (w[c] = w[c] || []).push(function() {
+          try {
+            w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:false});
+          }
+          catch(e) { }
+        });
+      })(window, "yandex_metrika_callbacks");
+      </script> </div>
+    <script src="//mc.yandex.ru/metrika/watch.js" type="text/javascript" defer="defer"></script>
+    <noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+"//www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="//www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<title>Tanki Online</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="icon" type="image/ico" href="/favicon.ico" />
+<style type="text/css" media="screen">
+/*<![CDATA[*/
+* {
+	padding:0ox;
+	margin:0px;
+}
+
+html, body {
+	height: 100%;
+}
+body {
+	margin: 0px;
+	padding: 0px;
+	background-image: url(/images/bg.jpg);
+	color: #fff;
+}
+a {
+	color: #fff;
+}
+#AlternativaLoader {
+	text-align:center;
+	min-width:1000px;
+	min-height:600px;
+	width:expression(document.body.clientWidth < 1000? "1000px": document.body.clientWidth );
+	height:expression(document.body.clientHeight < 600? "600px": document.body.clientHeight );
+}
+
+#noflash {
+	width:600px;
+	margin:auto;
+	padding-top:240px;
+	text-align:left;
+	background-image:url(images/fp.gif);
+	background-repeat: no-repeat;
+	background-position: left bottom ;
+	height:120px;
+}
+
+#noflash p {
+	padding-left:120px;
+	padding-top:10px;
+}
+/*]]>*/
+</style>
+
+<script type="text/javascript" src="/js/swfobject.js">
+</script>
+<script type="text/javascript" src="/js/swfaddress.js">
+</script>
+<script type="text/javascript" src="//www.google-analytics.com/ga.js">
+</script>
+<script type="text/javascript">
+//<![CDATA[
+var flashvars = {};
+var params = {};
+params['menu'] = false;
+params['seamlesstabbing'] = false;
+var serverId=parseInt("<!--# echo var="arg_nodeId" default="1"-->");
+
+
+//var server="c"+(serverId)+".tankionline.com/config";
+var server="tankionline.com/config-c"+(serverId)+".xml";
+var lang="<!--# echo var="arg_lang" default="en" -->";
+var attributes = {};
+var debug="<!--# if expr="$arg_debug" -->&debug=true<!--# else --><!--# endif -->";
+swfobject.embedSWF("AlternativaLoader.swf?server="+server+"&lang="+lang+debug, "AlternativaLoader", "100%", "100%", "10.0.22.87", "expressInstall.swf",flashvars, params, attributes);
+
+try {
+var pageTracker = _gat._getTracker("UA-2354052-9");
+pageTracker._trackPageview();
+} catch(err) {}
+
+//]]>
+</script>
+</head>
+<body>
+<div id="AlternativaLoader">
+<div id="noflash">
+<p>Adobe Flash Player version 10.0.22.87 or higher is required. <br />Installation may take a minute. <a href="//www.adobe.com/go/getflashplayer">Install</a></p>
+<p>Для игры требуется Adobe Flash Player версии 10.0.22.87 или выше. <br />Установка займет около минуты. <a href="//www.adobe.com/go/getflashplayer">Установить</a></p>
+</div>
+ <noscript>Your browser does not support JavaScript!</noscript>
+</div>
+</body>
+</html>

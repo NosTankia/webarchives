@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config camera-radius="800">
+	<hulls>
+		<model file="model/empty.3ds" lightmap="model/empty.jpg" details="model/empty.jpg"/>
+	</hulls>
+
+	<turrets>
+		<model file="model/Medkit.3ds" lightmap="colormaps/Medkit.jpg" details="colormaps/Medkit.jpg"/>
+		<model file="model/Medkit_big.3ds" lightmap="colormaps/Medkit_big.jpg" details="colormaps/Medkit_big.jpg"/>
+		<model file="model/DA.3ds" lightmap="colormaps/DA.jpg" details="colormaps/DA.jpg"/>
+		<model file="model/DA_big.3ds" lightmap="colormaps/DA_big.jpg" details="colormaps/DA_big.jpg"/>
+		<model file="model/DD.3ds" lightmap="colormaps/DD.jpg" details="colormaps/DD.jpg"/>
+		<model file="model/DD_big.3ds" lightmap="colormaps/DD_big.jpg" details="colormaps/DD_big.jpg"/>
+		<model file="model/DS_big.3ds" lightmap="colormaps/DS_big.jpg" details="colormaps/DS_big.jpg"/>
+                             </turrets>
+
+	<colormaps>
+		<colormap file="model/empty.jpg"/>
+	</colormaps>
+</config>

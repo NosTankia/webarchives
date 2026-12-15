@@ -1,0 +1,164 @@
+<html>
+<head>
+
+<title>Танки Онлайн - первый браузерный многопользовательский экшн</title>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<link href="tank.css?v=5" rel="STYLESHEET" type="text/css">
+<script>
+var currentServer="";
+var stat = {"total":163169,"nodes":{"tankionline.com":{"load":"1","online":573},"c2.tankionline.com":{"load":"0","online":385},"c3.tankionline.com":{"load":"0","online":394}}};
+</script>
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.3.2/jquery.min.js"></script>
+<script type="text/javascript" src="js/site.js?v=11"></script>
+<script type="text/javascript" src="js/iepngfix_tilebg.js"></script>
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="icon" type="image/ico" href="favicon.ico">
+
+<script type="text/javascript">
+	var lang="ru";
+</script>
+</head>
+<body bgcolor="#000000" topmargin="0" background="images/pagebg.jpg" leftmargin="0" rightmargin="0" bottommargin="0" marginheight="0" marginwidth="0">
+<center>
+
+<table width="960" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td background="images/top.jpg">
+
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="1"><img src="images/spacer.gif" width="1" height="226"></td>
+<td valign="top" align="left">
+
+<table border="0" cellspacing="3" cellpadding="0">
+<tr>
+<td valign="top" align="left" style="padding-left:18px;"><a href="index_eng.html"><img class="hover" src="images/flag_eng.png" width="42" height="28" border="0"></a></td>
+<td valign="top" align="left"><img src="images/flag_rus_a.png" width="42" height="28" border="0"></td>
+</tr>
+</table>
+
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td rowspan="2" valign="top" align="left" style="padding-top:97px; padding-left:50px;"><img src="images/stat_rus.png" width="121" height="45"></td>
+<td width="117" valign="top" align="right" style="padding-top:100px;" id="stattotal"></td></tr>
+<tr><td width="117" valign="top" align="right" style="padding-top:10px;" id="statonline"></td></tr>
+</table>
+
+</td>
+<td valign="top" align="left" style="padding-top:129px; padding-left:377px;"><a id="startButton" href="battle-ru1.html"><img class="hover" src="images/startbutton_rus.jpg" width="220" height="52"></a><img id="startButtonLocked" src="images/startbutton_lock_rus.jpg" width="220" height="52" style="display:none"></td>
+</tr>
+</table>
+<div class="menu">
+	<a href="index_rus.html"><img src="images/but_about.gif" width="64" height="14"></a>
+	<a href="https://web.archive.org/web/20100131133036///forum.tankionline.com/posts/list/740.page"><img src="images/but_faq.gif" width="165" height="14"></a>
+	<a href="//forum.tankionline.com/"><img src="images/but_forum.gif" width="55" height="14"></a>
+	<a href="https://web.archive.org/web/20100131133036///blog.tankionline.com/"><img src="images/but_blog.gif" width="41" height="14"></a>
+	<a href="invite_rus.html"><img src="images/but_invite.gif" width="131" height="14"></a>
+	<img src="images/but_server.gif" class="serverLabel" border="0" width="64" height="14">
+	<span id="currentServer">
+        <div class="serverLine">
+            <b>1</b>
+            <div class="progressbar"><div class="bars">&nbsp;</div></div><small></small>
+			<img id="serverButton" class="hover" src="images/server_drop.png" width="20" height="19">
+		</div>
+    </span>
+	<div id="serverDropDown"><img src="images/pl_top.png"><div class="border"></div><img src="images/pl_bottom.png"></div>
+</div>
+</td></tr></table>
+<script>init()</script>
+<table width="960" height="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="30" background="images/bgleft.jpg"><img src="images/spacer.gif" width="30" height="1"></td>
+<td align="center" valign="top" background="images/bg.jpg">
+<table width="97%" border="0" cellspacing="0" cellpadding="0"><tr><td style="padding-top:5px;">
+<center><b>Танки Онлайн &#151; многопользовательский браузерный action на базе Adobe Flash.</b></center><p>
+Игроки сражаются на онлайновых аренах, зарабатывая деньги и продвигаясь вверх по карьерной лестнице. В игре доступны различные виды танков и оружия, десантируемые на поле боя и покупаемые перед сражением бонусы. Предусмотрено несколько режимов игры и система военных званий, функционирует чат.
+</td><tr></table>
+<br>
+
+<img src="images/line.jpg" width="891" height="7"><p style="font-size:18px;"><font color="#cc0000">Внимание!</font> Подключен новый агрегатор SMS платежей.<br>Теперь мы принимаем SMS платежи в 67 странах.</p>
+
+<img src="images/line.jpg" width="891" height="7"><p style="font-size:18px;">Попробуй новинку — битвы без расходников! Только ты и твой танк, без расходки.<br>Ищите в списке битв символ перечеркнутой аптечки.</p>
+<img src="images/line.jpg" width="891" height="7">
+<p><a href="https://web.archive.org/web/20100131133036///forum.tankionline.com/posts/list/3556.page">Устранены последствия проблемы с выдачей кристаллов при входе в платные битвы.</a></p>
+<img src="images/line.jpg" width="891" height="7">
+
+
+<table border="0" cellspacing="0" cellpadding="0"><tr><td width="54%" align="left" valign="top">
+<table border="0" cellspacing="0" cellpadding="0">
+      <tr>
+      <td><img src="images/krilogo_rus.gif" width="148" height="104"><td>
+      <td style="padding-left: 20px;"><div class="sm">КРИ Awards 2009<br>Победитель в номинациях:</div><br><a href="https://web.archive.org/web/20100131133036///kriconf.ru/2009/index.php?type=info&amp;doc=news">&laquo;Лучшая игра без издателя&raquo;</a><br><a href="https://web.archive.org/web/20100131133036///kriconf.ru/2009/index.php?type=info&amp;doc=news">&laquo;Лучшая технология&raquo;</a></td>
+      </table>
+</td><td width="6%"><img src="images/spacer.gif" width="30" height="1"><td width="40%" align="left" valign="top">
+<table border="0" cellspacing="0" cellpadding="0">
+      <tr>
+      <td><a href="https://web.archive.org/web/20100131133036///flashawards.ru/"><img src="images/rfa.gif" width="95" height="90" border="0"></a><td>
+      <td style="padding-left: 20px;"><div class="sm">Russian Flash Awards 2009<br>Победитель в номинации</div><br><a href="https://web.archive.org/web/20100131133036///flashawards.ru/">&laquo;Техническая заслуга&raquo;</a></td>
+      </table>
+</td></tr></table>
+<br>
+
+<img src="images/line.jpg" width="891" height="7"><p>
+Если твой ранг Штаб-Сержант и выше, ты готов терпеть баги и рестарты, хочешь помочь проекту и получить доступ к свежим фичам, которых ещё нет на основном сервере &#151; приходи на <a href="test/">тестовый сервер</a>. <a href="https://web.archive.org/web/20100131133036///forum.tankionline.com/posts/list/1380.page">Обсуждение работы тестового сервера</a>.
+</p>
+<img src="images/line.jpg" width="891" height="7">
+<table width="99%" border="0" cellspacing="10" cellpadding="0">
+<tr>
+<td align="center"><a href="images/tank_src5.jpg" target="_blank"><img src="images/tank_prev_5.jpg" border="0" width="200" height="150"></td>
+<td align="center"><a href="images/tank_src6.jpg" target="_blank"><img src="images/tank_prev_6.jpg" border="0" width="200" height="150"></td>
+<td align="center"><a href="images/tank_src7.jpg" target="_blank"><img src="images/tank_prev_7.jpg" border="0" width="200" height="150"></td>
+<td align="center"><a href="images/tank_src8.jpg" target="_blank"><img src="images/tank_prev_8.jpg" border="0" width="200" height="150"></td>
+</tr>
+</table>
+
+<img src="images/line.jpg" width="891" height="7">
+<center>
+<table border="0" cellspacing="10" cellpadding="0"><tr><td><b>&laquo;Танки Онлайн&raquo; на &laquo;<a href="https://web.archive.org/web/20100131133036///www.1gtv.ru/">Первом Игровом</a>&raquo;</b><br><br>
+<object width="425" height="344"><param name="movie" value="//www.youtube.com/v/7oSytYkO_9w&amp;hl=ru_RU&amp;fs=1&amp;"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="//www.youtube.com/v/7oSytYkO_9w&amp;hl=ru_RU&amp;fs=1&amp;" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
+</td><td><b>Фрагмент передачи "<a href="https://web.archive.org/web/20100131133036///mtv.ru/air/programs/teleport/teleport.wbp">Телепорт</a>" про Танки Онлайн</b><br><br>
+<object width="425" height="344"><param name="movie" value="//www.youtube.com/v/GSAbzjC6jNM&amp;hl=ru&amp;fs=1&amp;"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="//www.youtube.com/v/GSAbzjC6jNM&amp;hl=ru&amp;fs=1&amp;" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344"></embed></object>
+</td></tr></table>
+</center><img src="images/line.jpg" width="891" height="7">
+
+<table width="100%" border="0" cellspacing="20" cellpadding="0">
+<tr>
+<td width="50%" valign="top" align="left">
+<i>&laquo;Ну а больше всего из найденного понравился проект Tanki Online. Выглядит непритязательно, реализьму никакого, игровой процесс однообразный, оторваться невозможно. Просто арена с пандусами, домиками, деревцами и т.п. По ней просто ездят несколько онлайн-танкистов и просто стреляют друг в друга &#151; либо беспорядочно, либо в составах неорганизованных групп. Сверху на парашютиках просто падают рулезы. Башенно-гусеничный Quake...&raquo;</i><p>
+<div align="right" class="sm"><b><a href="//games.oper.ru/news/">Опергеймер</a><br><a href="//games.oper.ru/news/read.php?t=1051604378">Про Конференцию Разработчиков Игр</a></b><br><a href="//games.oper.ru/news/read.php?t=1051604378">//games.oper.ru/news/read.php?t=1051604378</a></div>
+</td>
+<td width="50%" valign="top" align="left">
+<i>&laquo;Живой пример, от которого до сих пор пребываю в легком шоке: как вам полноценная 3D MMORPG, сделанная полностью на Flash, включая физику и 3D движок, вплоть до скелетной анимации, не говоря уже о текстурах, импостерах, и так далее? Скажете, что это &laquo;шуруп, забитый молотком&raquo;? Перед тем как делать выводы &#151; посмотрите проект www.tankionline.com  совершенно гениальных ребят Alternativaplatform...&raquo;</i><p>
+<div align="right" class="sm"><b><a href="https://web.archive.org/web/20100131133036///software.intel.com/ru-ru/blogs/author/dmitry-oganezov/">Dmitry Oganezov (Intel)</a><br><a href="https://web.archive.org/web/20100131133036///software.intel.com/ru-ru/blogs/2009/05/16/2001362/">Танчики онлайн, или &laquo;шуруп, забитый молотком…&raquo;</a></b><br><a href="https://web.archive.org/web/20100131133036///software.intel.com/ru-ru/blogs/2009/05/16/2001362/">//software.intel.com/ru-ru/blogs/2009/05/16/2001362/</a></div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left">
+<i>&laquo;В середине июня началось открытое бета-тестирование новой браузерной экшн-MMO Tanki Online. Ключевой особенностью игры является тот факт, что в её основе лежит трёхмерный движок, построенный в среде Flash. В рамках недавно прошедшего интервью с Gamestar разработчики Alternativa Platform поделились своими взглядами на настоящее и планами на будущее.&raquo;</i><p>
+<div align="right" class="sm"><b><a href="//gamestar.ru/">GameStar.ru</a><br><a href="https://web.archive.org/web/20100131133036///gamestar.ru/article/1047.html">Интервью с разработчиками &laquo;Танков Онлайн&raquo;</a></b><br><a href="https://web.archive.org/web/20100131133036///gamestar.ru/article/1047.html">//gamestar.ru/article/1047.html</a></div>
+</td>
+<td width="50%" valign="top" align="left">
+</td>
+</tr>
+</table>
+
+<img src="images/line.jpg" width="891" height="7">
+
+<table width="100%" border="0" cellspacing="20" cellpadding="0">
+<tr><td><a href="//alternativaplatform.com/ru/"><img src="images/alt_logo.gif" width="273" height="40" border="0"></a></td>
+<td valign="top" align="left" class="sm"><a href="//alternativaplatform.com/ru/">AlternativaPlatform</a> &#151; компания, создающая и поддерживающая инновационные решения для разработчиков многопользовательских браузерных проектов.</td>
+<td valign="top" class="sm"><b><a href="adv.html">Реклама&nbsp;в&nbsp;проекте</a></b></td>
+<td valign="top" class="sm"><b><a href="presskit_rus.zip">Пресс-пакет
+проекта &laquo;Танки&nbsp;Онлайн&raquo;</a></b></td>
+</tr>
+</table>
+
+</td>
+<td width="30" background="images/bgright.jpg"><img src="images/spacer.gif" width="30" height="1"></td>
+</tr>
+</table>
+
+
+</center>
+</body>
+</html>

@@ -16,6 +16,12 @@
     <title> Tanki Online &#8211; Free MMO game</title>
     <link rel="pingback" href="xmlrpc.php"/>
     <link href="wp-content/themes/tanki_new/css/all.css?v=29" rel="stylesheet" type="text/css" media="all"/>
+    <script type="module" src="https://unpkg.com/swf2es"></script>
+    <script type="module">
+      import { watchFlash } from "https://unpkg.com/swf2es";
+
+      watchFlash();
+    </script>
     <!--[if lt IE 8]>
       <style type="text/css" media="screen">@import "wp-content/themes/tanki_new/css/ie.css";</style>
       <script type="text/javascript" src="wp-content/themes/tanki_new/js/png-fix.js"></script>
@@ -156,11 +162,11 @@
             <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="596" height="88">
 					<param name="movie" value="wp-content/uploads/2012/08/chrome_en.swf"/>
 					<param value="Transparent" name="wmode"/>
-          <param name="flashvars" value="link1=//forum.tankionline.com/posts/list/146003.page"/>
+          <param name="flashvars" value="link1=//google.com/chrome/"/>
 					<!--[if !IE]>-->
 						<object data="wp-content/uploads/2012/08/chrome_en.swf" width="596" height="88" type="application/x-shockwave-flash">
 							<param value="Transparent" name="wmode"/>
-              <param name="flashvars" value="link1=//forum.tankionline.com/posts/list/146003.page"/>
+              <param name="flashvars" value="link1=//google.com/chrome/"/>
 						</object>
 					<!--<![endif]-->
 					</object>
@@ -238,7 +244,7 @@
     <div class="video-box">
 
       <div class="photo" align="center" valign="middle">
-        <iframe width="587" height="368" src="//www.youtube.com/embed/n7wtxEYHyEI?rel=0&amp;wmode=opaque&amp;vq=hd1080&amp;autoplay=0" frameborder="0" allowfullscreen></iframe>        
+        <iframe width="587" height="368" src="//www.youtube.com/embed/n7wtxEYHyEI?rel=0&amp;wmode=opaque&amp;vq=hd1080&amp;autoplay=0" frameborder="0" allowfullscreen></iframe>
               </div>
     </div>
 
@@ -393,13 +399,13 @@ Hello Tankmen!Its that time of the week again, to catch up on Tanki news! This w
             <div id="p-load" style="height:20px;  background: url('wp-content/plugins/wp-polls/images/loading.gif') no-repeat scroll 50% 50% transparent;"></div>
             <div class="clear"></div>
             <p class="archiveURL"><a href="polls">View all polls</a></p>          </div>
-          <script type="text/javascript">                
+          <script type="text/javascript">
             jQuery(document).ready(function(){
               jQuery('#p-load').fadeOut(300, function(){
                 tnk_polls_process();
                 jQuery('#polls-box').find('.wp-polls-ans:first').attr('style', 'display:block').parent().find('.pollQuestion').addClass('active');
                 customInputsF(20);
-                if (bDAMN){      
+                if (bDAMN){
                   DD_belatedPNG.fix('*');
                 }
                 polls_slide();
@@ -456,31 +462,5 @@ var pollsL10n = {
 /* ]]> */
 </script>
 <script type="text/javascript" src="wp-content/plugins/wp-polls/polls-js.js?ver=2.65"></script>
-<script type="text/javascript">
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-2354052-9']);
-  _gaq.push(['_setDomainName', '.tankionline.com']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : '//www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-</script>
-<!-- Yandex.Metrika counter -->
-<div style="display:none;"><script type="text/javascript">
-  (function(w, c) {
-    (w[c] = w[c] || []).push(function() {
-      try {
-        w.yaCounter10288858 = new Ya.Metrika({id:10288858, enableAll: true, trackHash:true, webvisor:true});
-      }
-      catch(e) { }
-    });
-  })(window, "yandex_metrika_callbacks");
-  </script></div>
-<script src="//mc.yandex.ru/metrika/watch_visor.js" type="text/javascript" defer="defer"></script>
-<noscript><div><img src="//mc.yandex.ru/watch/10288858" style="position:absolute; left:-9999px;" alt=""/></div></noscript>
-<!-- /Yandex.Metrika counter -->
 </body>
 </html>
