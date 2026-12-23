@@ -1,7 +1,7 @@
 <meta http-equiv="refresh" content="1; URL=en/">
 <script type="text/javascript">
 console.log(navigator.language);
-if (navigator.language = "en") { document.location = "en/" }
-if (navigator.language = "ru") { document.location = "ru/" }
-if (navigator.language = "de") { document.location = "de/" }
+if (navigator.language.includes("en")) { document.location = "en/" }
+if (navigator.language.includes("ru")) { document.location = "ru/" }
+if (navigator.language.includes("de")) { document.location = "de/" }
 </script>
