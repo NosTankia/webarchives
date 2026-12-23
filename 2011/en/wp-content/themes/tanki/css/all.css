@@ -28,6 +28,9 @@ img {border-style:none}
   width:100%;
   overflow:hidden;
 }
+
+#main.winter {background:url(../images/bg-main-winter.jpg) no-repeat 50% 0}
+#main.fall {background:url(../images/bg-main-fall.jpg) no-repeat 50% 0}
 h1.logo {
   float:left;
   /*	background:url(../images/logo.png) no-repeat;*/

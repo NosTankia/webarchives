@@ -28,6 +28,8 @@ img {border-style:none}
 	width:100%;
 	overflow:hidden;
 }
+#main.winter { background:url("../wp-content/themes/tanki/images/bg-main_winter.jpg") }
+#main.fall { background:url("../wp-content/themes/tanki/images/bg-main_fall.jpg") }
 h1.logo {
 	float:left;
 	/*background:url("../wp-content/themes/tanki/images/logo.png")tpa=//web.archive.org/web/20110329142754///tankionline.com/ru/wp-content/themes/tanki/images/logo.png no-repeat;*/
@@ -355,7 +357,7 @@ h1.logo {
 
 }
 .inner .content table td {
-	
+
 	* border-width:1px 1px 0 0;
 	* padding:6px 10px;
 }
@@ -767,7 +769,7 @@ h2.blog {
 .boxes .box p {margin:0 0 10px 4px}
 .boxes .klan p {margin:0}
 .boxes .important .photo {
-	
+
 	background:url("../wp-content/themes/tanki/images/bg-graph.png")/*tpa=//web.archive.org/web/20110329142754///tankionline.com/ru/wp-content/themes/tanki/images/bg-graph.png*/ no-repeat;
 	width:296px;
 	height:260px;
@@ -1058,7 +1060,7 @@ h2.blog {
 	margin:3px 0 0;
 	font-weight:normal;
 	text-align:left;
-	
+
 }
 
 #serversList .part {
